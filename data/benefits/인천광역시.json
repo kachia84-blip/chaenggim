@@ -418,6 +418,33 @@
     }
   },
   {
+    "id": "352000000121",
+    "name": "[2026년 마감][연수구] 한의약 난임치료 지원사업",
+    "org": "인천광역시 연수구",
+    "summary": "한의약 난임치료 대상자 3개월간 한약재 치료(1인당 150만원 범위)",
+    "target": "○ 관내 난임진단을 받은 부부",
+    "amount": "○ 한의약 난임 치료 지원 : 3개월간 한방 난임 치료 지원(1인 150만원 한도)+3개월 사후관리\r\n○ 선",
+    "how": "정부24온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2119606&bnefType=all&svcId=352000000121",
+    "amountWon": 1500000,
+    "amountText": "150만 원",
+    "plain": "한의약 난임치료 대상자 3개월간 한약재 치료(1인당 150만원 범위)",
+    "who": "관내 난임진단을 받은 부부",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "연수구",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 48,
+      "income": null,
+      "need": [
+        "예비부모/난임"
+      ]
+    }
+  },
+  {
     "id": "355000000123",
     "name": "[계양구]산모신생아 건강관리서비스 본인부담금 지원",
     "org": "인천광역시 계양구",
