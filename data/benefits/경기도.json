@@ -12066,6 +12066,33 @@
     }
   },
   {
+    "id": "401000000485",
+    "name": "시흥시 구직 청년 면접정장 대여사업「면접 흥하시흥」 운영",
+    "org": "경기도 시흥시",
+    "summary": "시흥시 청년들에게 면접정장 무료대여 서비스 제공",
+    "target": "신청일 현재 주민등록 상 시흥시에 거주 중인 19~39세 청년 구직자 [관내 고등학교 졸업생, 관내 대학교 재(휴)학생 및 졸",
+    "amount": "1. 신청개요\r\n  ○ 신청기간 : 2026년 2월 중 ~ 12. 31.(예산 소진 시까지)\r\n  ○ 신청자",
+    "how": "기타 온라인신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128449&bnefType=all&svcId=401000000485",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "시흥시 청년들에게 면접정장 무료대여 서비스 제공",
+    "who": "신청일 현재 주민등록 상 시흥시에 거주 중인 19~39세 청년 구직자 [관내 고등학교 졸업생",
+    "deadline": null,
+    "deadlineText": "2026년 2월 중(정확한 시기 미정) ~ 12월 / (예산 소진 시 사업 종료)",
+    "field": "고용·창업",
+    "emoji": "💼",
+    "sigungu": "시흥시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 39,
+      "income": null,
+      "need": [
+        "구직자/실업자"
+      ]
+    }
+  },
+  {
     "id": "401000000121",
     "name": "시흥시 국가보훈대상자 사망위로금",
     "org": "경기도 시흥시",
@@ -25605,6 +25632,33 @@
       "need": [
         "질병/질환자",
         "1인가구"
+      ]
+    }
+  },
+  {
+    "id": "406000000532",
+    "name": "파주시 초등학교 입학축하금 지원",
+    "org": "경기도 파주시",
+    "summary": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
+    "target": "2026. 3. 1. 기준으로 파주시에 주민등록을 두고 초등학교 등에 최초로 입학하는 신입생(대안교육기관 초등과정 포함)\r\n*",
+    "amount": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168940&bnefType=all&svcId=406000000532",
+    "amountWon": 100000,
+    "amountText": "10만 원",
+    "plain": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
+    "who": "2026",
+    "deadline": null,
+    "deadlineText": "온라인: 2026. 3. 1. ~ 8. 31. 오프라인: 2026.4. 16. ~ 8. 31.",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "파주시",
+    "cond": {
+      "ageMin": 7,
+      "ageMax": 8,
+      "income": null,
+      "need": [
+        "초등학생"
       ]
     }
   },
