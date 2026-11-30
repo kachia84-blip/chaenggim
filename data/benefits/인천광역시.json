@@ -1,32 +1,5 @@
 [
   {
-    "id": "628000000754",
-    "name": "인천 청년 자격증 응시료 지원",
-    "org": "인천광역시",
-    "summary": "1인 1회, 연 10만원 한도 자격증 응시료 실비 지원",
-    "target": "○ 인천 청년 중, 신청일 현재 주민등록상 인천시 거주 중이며 응시일 현재 미취업자",
-    "amount": "◦ 사업기간 : 2026. 2. 1. ~ 11. 30.    ※ '25. 12. 1.~'26. 11. 30.",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2129021&bnefType=all&svcId=628000000754",
-    "amountWon": 100000,
-    "amountText": "연 10만 원",
-    "plain": "1인 1회, 연 10만원 한도 자격증 응시료 실비 지원",
-    "who": "인천 청년 중",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.02.01~2026.11.30",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "628000000160",
     "name": "고령운전자 운전면허 자진반납 지원",
     "org": "인천광역시",

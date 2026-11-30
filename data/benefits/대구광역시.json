@@ -1,32 +1,5 @@
 [
   {
-    "id": "344000000116",
-    "name": "미취업 청년 자격증 응시료 지원",
-    "org": "대구광역시 남구",
-    "summary": "남구 거주 미취업 청년 자격증 응시료 신청",
-    "target": "대구광역시 남구에 1년 이상 거주한 18세에서 39세 사이의 미취업 청년",
-    "amount": "남구 거주 미취업 청년 (18~39세) 이 자격증 시험에 응시할 경우 1인 10만원 이내 자격증 응시료 지원",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150816&bnefType=all&svcId=344000000116",
-    "amountWon": 100000,
-    "amountText": "10만 원",
-    "plain": "남구 거주 미취업 청년 자격증 응시료 신청",
-    "who": "대구광역시 남구에 1년 이상 거주한 18세에서 39세 사이의 미취업 청년",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.02.02~2026.11.30",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "남구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "627000000140",
     "name": "농기계구입비지원",
     "org": "대구광역시",

@@ -1,109 +1,28 @@
 [
   {
-    "id": "400000000125",
-    "name": "오산시 초등학교 입학축하금 지원",
-    "org": "경기도 오산시",
-    "summary": "입학일부터 신청일 현재까지 오산시에 거주하는 초등 1학년 신입생 입학축하금 지급",
-    "target": "26년도 입학일부터 신청일 현재까지 계속하여 오산시에 주민등록(외국인등록)을 두고 초등학교 및 이에 준하는 교육과정의 학교에 ",
-    "amount": "○ 지원대상 : 입학일부터 신청일 현재까지 계속하여 오산시에 주민등록을 두고 초등학교 및 이에 준하는 교육과",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2133217&bnefType=all&svcId=400000000125",
-    "amountWon": 100000,
-    "amountText": "10만 원",
-    "plain": "입학일부터 신청일 현재까지 오산시에 거주하는 초등 1학년 신입생 입학축하금 지급",
-    "who": "26년도 입학일부터 신청일 현재까지 계속하여 오산시에 주민등록(외국인등록)을 두고 초등학교 및 이에 준하는",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.07.13~2026.11.30",
+    "id": "O00043900003",
+    "name": "2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집)",
+    "org": "경기도평생교육진흥원",
+    "summary": "장애인 평생교육이용권 포인트 추가 지원(1인 35만원)",
+    "target": "< 지원대상 >\r\n ○ 신청자격 : 2026년 경기도 장애인 평생교육이용권 이용자* 로 2026.11.27.(금)까지 이용권 ",
+    "amount": "< 2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집) 개요 >\r\n\r\n○ 신청기간 : 20",
+    "how": "직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2138326&bnefType=all&svcId=O00043900003",
+    "amountWon": 350000,
+    "amountText": "35만 원",
+    "plain": "장애인 평생교육이용권 포인트 추가 지원(1인 35만원)",
+    "who": "< 지원대상 >",
+    "deadline": "2026-12-03",
+    "deadlineText": "2026.12.01~2026.12.03",
     "field": "보육·교육",
     "emoji": "🎒",
-    "sigungu": "오산시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 8,
-      "income": null,
-      "need": [
-        "초등학생"
-      ]
-    }
-  },
-  {
-    "id": "403000000142",
-    "name": "의왕시 초등학교 입학축하금 지원",
-    "org": "경기도 의왕시",
-    "summary": "의왕시 초등학생 1학년 신입생에 입학축하금 10만원 지원",
-    "target": "○ 지원대상: 입학일(3. 3.) 또는 전학일부터 신청일까지 의왕시에 주민등록을 둔 초등학교 1학년 입학생(학교 이외의 교육기",
-    "amount": "○ 지원대상: 입학(전학)일로부터 신청일 현재까지 의왕시에 거주하는 초등학교(학교 이외의 교육기관) 1학년 ",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2106403&bnefType=all&svcId=403000000142",
-    "amountWon": 100000,
-    "amountText": "10만 원",
-    "plain": "의왕시 초등학생 1학년 신입생에 입학축하금 10만원 지원",
-    "who": "지원대상: 입학일(3",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.3.1.~2026.11.30.",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "의왕시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 13,
-      "income": null,
-      "need": [
-        "초등학생"
-      ]
-    }
-  },
-  {
-    "id": "409000000145",
-    "name": "청년 1:1 맞춤형 취업 멘토링 지원",
-    "org": "경기도 김포시",
-    "summary": "개인별 맞춤형 서비스 제공(총 5회)",
-    "target": "김포시 거주 청년(19~39세)",
-    "amount": "개인별 맞춤형 서비스 제공(총 5회) \r\n  - 취업진로 설계, 자기소개서 작성, 면접준비 등 취업과정 전반",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169690&bnefType=all&svcId=409000000145",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "개인별 맞춤형 서비스 제공(총 5회)",
-    "who": "김포시 거주 청년(19~39세)",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.01.28~2026.11.30",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "김포시",
+    "sigungu": "",
     "cond": {
       "ageMin": 19,
-      "ageMax": 39,
+      "ageMax": 120,
       "income": null,
       "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
-    "id": "397000000111",
-    "name": "초등학교 입학축하금 지원",
-    "org": "경기도 과천시",
-    "summary": "초등교육기관 입학생에게 입학축하금 지역화폐(카드형)로 지원",
-    "target": "○ 과천시 주민등록이 되어 있는 당해연도 초등교육기관 입학생",
-    "amount": "○ 과천시에 주민등록이 되어있는 초등학교 입학생에게 입학축하금을 과천시 지역화폐(카드형)로 지원",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002116&bnefType=all&svcId=397000000111",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "초등교육기관 입학생에게 입학축하금 지역화폐(카드형)로 지원",
-    "who": "과천시 주민등록이 되어 있는 당해연도 초등교육기관 입학생",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.3.1 ~ 2026.11.30.",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "과천시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 13,
-      "income": null,
-      "need": [
-        "초등학생"
+        "장애인"
       ]
     }
   },
@@ -158,6 +77,33 @@
       "income": null,
       "need": [
         "구직자/실업자"
+      ]
+    }
+  },
+  {
+    "id": "560000000145",
+    "name": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(기 선정자 신청)",
+    "org": "경기도 포천시",
+    "summary": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
+    "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인",
+    "amount": "○ 대상주택: 청년, 신혼부부 대상으로 공급하는 공공임대주택(송우파인빌, 포애뜰·신읍동 행복주택)\r\n  ※ ",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191620&bnefType=all&svcId=560000000145",
+    "amountWon": 100000,
+    "amountText": "최대 10만 원",
+    "plain": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
+    "who": "지원대상: 아래 2가지 조건 모두 충족하는 자",
+    "deadline": "2026-12-10",
+    "deadlineText": "2026.12.01~2026.12.10",
+    "field": "주거·자립",
+    "emoji": "🏠",
+    "sigungu": "포천시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "무주택세대"
       ]
     }
   },
@@ -14694,6 +14640,38 @@
     }
   },
   {
+    "id": "570000000104",
+    "name": "여주시 아빠 육아휴직 장려금 지원",
+    "org": "경기도 여주시",
+    "summary": "육아휴직 중인 남성근로자에게 장려금 지원",
+    "target": "○ 신청일 기준 1년 이상 여주시에 주민등록이 되어있는 3개월 이상 육아휴직 중인 남성근로자로 가구 기준중위소득 150% 이하",
+    "amount": "○ 지원대상 : 신청일 기준 여주시에 1년 이상 거주하고 있으며, 가구 기준중위소득이 150% 이하인 여주시",
+    "how": "정부24온라인신청||직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001290&bnefType=all&svcId=570000000104",
+    "amountWon": 1500000,
+    "amountText": "월 30만 원 · 최대 5개월",
+    "plain": "육아휴직 중인 남성근로자에게 장려금 지원",
+    "who": "신청일 기준 1년 이상 여주시에 주민등록이 되어있는 3개월 이상 육아휴직 중인 남성근로자로 가구 기준중위소득",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "여주시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 64,
+      "income": [
+        "JA0201",
+        "JA0202",
+        "JA0203",
+        "JA0204"
+      ],
+      "need": [
+        "근로자/직장인"
+      ]
+    }
+  },
+  {
     "id": "570000000142",
     "name": "여주시 영유아 다자녀 가정 난방비 지원",
     "org": "경기도 여주시",
@@ -25636,33 +25614,6 @@
     }
   },
   {
-    "id": "406000000532",
-    "name": "파주시 초등학교 입학축하금 지원",
-    "org": "경기도 파주시",
-    "summary": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
-    "target": "2026. 3. 1. 기준으로 파주시에 주민등록을 두고 초등학교 등에 최초로 입학하는 신입생(대안교육기관 초등과정 포함)\r\n*",
-    "amount": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168940&bnefType=all&svcId=406000000532",
-    "amountWon": 100000,
-    "amountText": "10만 원",
-    "plain": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
-    "who": "2026",
-    "deadline": null,
-    "deadlineText": "온라인: 2026. 3. 1. ~ 8. 31. 오프라인: 2026.4. 16. ~ 8. 31.",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "파주시",
-    "cond": {
-      "ageMin": 7,
-      "ageMax": 8,
-      "income": null,
-      "need": [
-        "초등학생"
-      ]
-    }
-  },
-  {
     "id": "753000000228",
     "name": "평생교육시설 저소득층 자녀 급식비 지원",
     "org": "경기도교육청",
@@ -26087,7 +26038,7 @@
     "summary": "입학일로부터 신청일 현재까지 하남시에 거주하는 초등학교 1학년 신입생 입학지원금 지급",
     "target": "○ 지원대상: 입학일부터 신청일까지 하남시에 주민등록(외국인등록)을 둔 초등학교 1학년 입학생\r\n *초·중등교육법 제2조에 따",
     "amount": "○ 지원대상 : 입학일부터 신청일 현재까지 계속하여 하남시에 주민등록을 둔 초등학교 1학년 신입생\\\r\n○ 신",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168531&bnefType=all&svcId=404000000132",
     "amountWon": 100000,
     "amountText": "10만 원",

@@ -1,37 +1,5 @@
 [
   {
-    "id": "304000000148",
-    "name": "건강취약자 인플루엔자 예방접종 지원",
-    "org": "서울특별시 광진구",
-    "summary": "건강취약자 인플루엔자 예방접종 지원",
-    "target": "광진구민 15 ~ 64세(1962.1.1. ~ 2011.12.31.) 중 심한장애(1~3급), 의료급여수급권자(기초생활보장법)",
-    "amount": "건강취약자(심한장애, 의료급여수급자) 인플루엔자 예방접종 1회 지원",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803596&bnefType=all&svcId=304000000148",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "건강취약자 인플루엔자 예방접종 지원",
-    "who": "광진구민 15 ~ 64세(1962.1.1",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.10.6.(화) ~ 2026.11.30.(월)",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "광진구",
-    "cond": {
-      "ageMin": 15,
-      "ageMax": 64,
-      "income": [
-        "JA0201",
-        "JA0202",
-        "JA0203",
-        "JA0204"
-      ],
-      "need": [
-        "장애인"
-      ]
-    }
-  },
-  {
     "id": "313000000127",
     "name": "(마포구)청년 취업준비 비용 지원사업",
     "org": "서울특별시 마포구",
@@ -2358,31 +2326,6 @@
         "고등학생",
         "대학생"
       ]
-    }
-  },
-  {
-    "id": "315000000263",
-    "name": "강서 생활민원기동대 서비스",
-    "org": "서울특별시 강서구",
-    "summary": "지원내용: 소규모 주거불편사항 수리 및 교체\r\n지원규모: 1가구당 연4회 이내(1회 5만원)",
-    "target": "○ 지원대상: 사회적 취약계층 지원\r\n\r\n    - 재료비 지원대상자: 국민기초생활보장법에 따른 수급자. 법정차상위계층, 장애",
-    "amount": "○ 지원대상: 사회적 취약계층 지원\r\n\r\n    - 재료비 지원대상자: 국민기초생활보장법에 따른 수급자. 법",
-    "how": "기타 온라인신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2112702&bnefType=all&svcId=315000000263",
-    "amountWon": 50000,
-    "amountText": "5만 원 상당",
-    "plain": "지원내용: 소규모 주거불편사항 수리 및 교체 지원규모: 1가구당 연4회 이내(1회 5만원)",
-    "who": "지원대상: 사회적 취약계층 지원",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "강서구",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": []
     }
   },
   {
@@ -14789,7 +14732,7 @@
     "summary": "주민을 대상으로 민사, 형사, 가사, 행정 및 생활관련 법률상담 제공",
     "target": "법률서비스 접근이 취약한 구민 누구나",
     "amount": "주민생활에서 발생하는 각종 법률문제에 있어 주민의 이익과 권리를 보호하기 위하여 법률상담을 무료로 제공하는 ",
-    "how": "방문신청||직접입력",
+    "how": "기타 온라인신청||방문신청||직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2100998&bnefType=all&svcId=311000000146",
     "amountWon": null,
     "amountText": "",

@@ -1,30 +1,5 @@
 [
   {
-    "id": "537000001435",
-    "name": "거제시 유치원생 및 초등학생 입학축하금 지원",
-    "org": "경상남도 거제시",
-    "summary": "거제시에 주소를 두고 유치원 및 초등학교에 최초 입학하는 아동의 가정에 입학축하금 지원",
-    "target": "입학일 기준 거제시에 주소를 두고 유치원 및 초등학교에 최초 입학하는 학생",
-    "amount": "입학 아동 가정의 교육비 경감\r\n - 초등학생 1인당 10만원 / 유치원생 1인당 9만5천원 현금 지원",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113708&bnefType=all&svcId=537000001435",
-    "amountWon": 100000,
-    "amountText": "1인당 10만 원",
-    "plain": "거제시에 주소를 두고 유치원 및 초등학교에 최초 입학하는 아동의 가정에 입학축하금 지원",
-    "who": "입학일 기준 거제시에 주소를 두고 유치원 및 초등학교에 최초 입학하는 학생",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.03.03~2026.11.30",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "거제시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 8,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "542000000130",
     "name": "친환경 벼 재배농가 보전금 지원",
     "org": "경상남도 고성군",
@@ -1710,6 +1685,33 @@
       "income": null,
       "need": [
         "출산/입양"
+      ]
+    }
+  },
+  {
+    "id": "537000001450",
+    "name": "거제시 중장년 재취업 자격증 응시료 지원사업",
+    "org": "경상남도 거제시",
+    "summary": "○중장년층 자격증 응시료 지원",
+    "target": "○ 주민등록상 거제시 거주 40~64세 이하 중장년층(1962~86년생)",
+    "amount": "○중장년층 자격증 응시료 지원\r\n - 지원기간: 2026. 1월 ~ 12월    ※ 접수기간: 2026. ",
+    "how": "직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173643&bnefType=all&svcId=537000001450",
+    "amountWon": 100000,
+    "amountText": "연 최대 10만 원",
+    "plain": "중장년층 자격증 응시료 지원",
+    "who": "주민등록상 거제시 거주 40~64세 이하 중장년층(1962~86년생)",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "거제시",
+    "cond": {
+      "ageMin": 40,
+      "ageMax": 64,
+      "income": null,
+      "need": [
+        "구직자/실업자"
       ]
     }
   },

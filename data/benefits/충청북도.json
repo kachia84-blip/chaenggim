@@ -1,59 +1,5 @@
 [
   {
-    "id": "447000000145",
-    "name": "2026년 음성군 청년 면접수당 지원사업",
-    "org": "충청북도 음성군",
-    "summary": "구직자에게 면접비 지원",
-    "target": "① 신청자의 주민등록상 주소지가 음성군으로 등록되어 있는 자(신청일 기준)\r\n② 19~39세(출생년월일 : 1986. 1. 1",
-    "amount": "면접 1회당 5만원 지역화폐(음성행복페이) 지급",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128432&bnefType=all&svcId=447000000145",
-    "amountWon": 50000,
-    "amountText": "5만 원",
-    "plain": "구직자에게 면접비 지원",
-    "who": "① 신청자의 주민등록상 주소지가 음성군으로 등록되어 있는 자(신청일 기준)",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.02.02~2026.11.30",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "음성군",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
-    "id": "439000000882",
-    "name": "미취업 청년 어학·자격증 취득 지원",
-    "org": "충청북도 충주시",
-    "summary": "충주시 거주 19~39세 미취업 청년 어학·자격증 취득 지원",
-    "target": "□ 지원조건 : 아래의 요건을 모두 충족하는 자\r\n (연령기준) 19~39세(1987.1.1.~2007.12.31.)\r\n\r\n ",
-    "amount": "○ 충주시 거주 19~39세 미취업 청년들의 어학·자격증 취득을 위한 수강료 1인 연 최대 30만원 지원\r\n",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170430&bnefType=all&svcId=439000000882",
-    "amountWon": 300000,
-    "amountText": "연 최대 30만 원",
-    "plain": "충주시 거주 19~39세 미취업 청년 어학·자격증 취득 지원",
-    "who": "지원조건 : 아래의 요건을 모두 충족하는 자",
-    "deadline": "2026-11-30",
-    "deadlineText": "2026.01.01~2026.11.30",
-    "field": "행정·안전",
-    "emoji": "🏛️",
-    "sigungu": "충주시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "643000000752",
     "name": "인구감소지역 결혼지원금",
     "org": "충청북도",
