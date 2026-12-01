@@ -1440,7 +1440,7 @@
     "summary": "첫째 자녀 출생 시, 20만원 상당의 육아용품 지원",
     "target": "○ 지원대상 : 달서구에 출생신고(입양 포함)한 첫째 자녀의 부 또는 모\r\n\r\n○ 지원기준 \r\n  - 부모(부 또는 모)가 신",
     "amount": "○ 지원내용: 20만원 상당 육아용품 지원\r\n○ 지원시점: 신청일 다음달 말일경",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109107&bnefType=all&svcId=347000000118",
     "amountWon": 200000,
     "amountText": "20만 원 상당",

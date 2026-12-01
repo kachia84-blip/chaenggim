@@ -1,30 +1,5 @@
 [
   {
-    "id": "484000000408",
-    "name": "광양시 북스타트 사업",
-    "org": "전남광주통합특별시 광양시",
-    "summary": "광양시 13개월~초등1학년 대상 도서 지원",
-    "target": "광양시 거주 어린이(생후 13개월 ~ 초등 1학년)",
-    "amount": "❍ 지원대상: 광양시에 거주하는 어린이(13개월~초등1학년)\r\n ❍ 지원내용: 발달단계별 책꾸러미 지원\r\n ",
-    "how": "방문신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2173116&bnefType=all&svcId=484000000408",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "광양시 13개월~초등1학년 대상 도서 지원",
-    "who": "광양시 거주 어린이(생후 13개월 ~ 초등 1학년)",
-    "deadline": "2026-12-01",
-    "deadlineText": "2026.03.25~2026.12.01",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "광양시",
-    "cond": {
-      "ageMin": 1,
-      "ageMax": 8,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "490000000280",
     "name": "화순군 청년하우스 입주 신청",
     "org": "전남광주통합특별시 화순군",
@@ -16584,12 +16559,12 @@
     "name": "장례식장 이용요금 감면",
     "org": "전남광주통합특별시강진의료원",
     "summary": "사회적 취약계층 대상 장례식장 이용요금 감면(대상별 상이)",
-    "target": "○ 국가유공자, 참전유공자, 5·18 민주유공자\r\n\r\n○ 행려사망자\r\n\r\n○ 임직원 및 조합원 그가족 (배우자, 직계존비속)",
-    "amount": "○ 장례식장 이용시 사용료 감면 \r\n - 국가유공자, 참전유공자, 5·18 민주유공자 장례식장  시설사용료 ",
+    "target": "○ 국가유공자, 참전유공자, 5·18 민주유공자\r\n\r\n○ 기초생활수급자\r\n\r\n○ 행려·무연고사망자등",
+    "amount": "○ 장례식장 이용시 시설사용료 감면 \r\n - 국가유공자, 참전유공자, 5·18 민주유공자 (30%)\r\n - ",
     "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2000773&bnefType=all&svcId=O00092900002",
-    "amountWon": 20000,
-    "amountText": "20천 원",
+    "amountWon": null,
+    "amountText": "",
     "plain": "사회적 취약계층 대상 장례식장 이용요금 감면(대상별 상이)",
     "who": "국가유공자",
     "deadline": null,
@@ -16600,7 +16575,9 @@
     "cond": {
       "ageMin": 0,
       "ageMax": 120,
-      "income": null,
+      "income": [
+        "JA0201"
+      ],
       "need": [
         "국가보훈대상자"
       ]

@@ -2178,31 +2178,6 @@
     }
   },
   {
-    "id": "364000000448",
-    "name": "임신부 및 배우자 백일해 접종비 지원",
-    "org": "대전광역시 동구",
-    "summary": "백일해 접종비 지원",
-    "target": "주민등록상 대전광역시 동구에 주소지가 있는 임신부 및 거주자",
-    "amount": "대전광역시 동구에 등본상 주소지가 있는 임신부 및 배우자 백일해 접종비 지원",
-    "how": "직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2115109&bnefType=all&svcId=364000000448",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "백일해 접종비 지원",
-    "who": "주민등록상 대전광역시 동구에 주소지가 있는 임신부 및 거주자",
-    "deadline": null,
-    "deadlineText": "접수불가",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "동구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 55,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "365000000390",
     "name": "임신부 및 배우자 백일해 접종비 지원",
     "org": "대전광역시 중구",

@@ -1,32 +1,5 @@
 [
   {
-    "id": "542000000130",
-    "name": "친환경 벼 재배농가 보전금 지원",
-    "org": "경상남도 고성군",
-    "summary": "친환경농업 벼 재배농가에 보전금 지원",
-    "target": "○ 고성군 친환경농업 육성 조례에 따라 친환경농업을 실천하는 친환경농업 벼 재배단지 수매농가",
-    "amount": "○ 2026년산 친환경농업 벼 재배단지 산물벼 미곡처리장에 친환경 벼  수매농가 보전금 지원",
-    "how": "신청불필요",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006200&bnefType=all&svcId=542000000130",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "친환경농업 벼 재배농가에 보전금 지원",
-    "who": "고성군 친환경농업 육성 조례에 따라 친환경농업을 실천하는 친환경농업 벼 재배단지 수매농가",
-    "deadline": "2026-12-01",
-    "deadlineText": "2026.12.01.",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "고성군",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "농업인"
-      ]
-    }
-  },
-  {
     "id": "648000001141",
     "name": "경력보유여성 면접 정장 대여 지원",
     "org": "경상남도",
@@ -75,6 +48,58 @@
       "ageMin": 18,
       "ageMax": 120,
       "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "536000000617",
+    "name": "4~6세 아동 대상 수두 추가 예방접종 무료 지원",
+    "org": "경상남도 밀양시",
+    "summary": "밀양시 4-6세 아동 대상, 수두 추가 무료 접종 1회 지원",
+    "target": "밀양시 4-6세 아동(생후 48개월 이상~)",
+    "amount": "지원대상: 밀양시에 주소를 둔 4~6세 아동(생후 48개월 이상~)\r\n지원내용: 수두 추가 무료 접종 1회 ",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190920&bnefType=all&svcId=536000000617",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "밀양시 4-6세 아동 대상, 수두 추가 무료 접종 1회 지원",
+    "who": "밀양시 4-6세 아동(생후 48개월 이상~)",
+    "deadline": "2027-12-31",
+    "deadlineText": "2027.01.01~2027.12.31",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "밀양시",
+    "cond": {
+      "ageMin": 4,
+      "ageMax": 6,
+      "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "536000000618",
+    "name": "밀양시 55세 이상 저소득층 대상포진 예방접종비용 일부 지원",
+    "org": "경상남도 밀양시",
+    "summary": "밀양시 55세 이상 저소득층 대상 대상포진 사백신 접종비 일부 지원",
+    "target": "밀양시에 주소를 둔 55세 이상 기초생활수급자 또는 차상위계층",
+    "amount": "지원대상: 밀양시 55세 이상 기초생활수급자 또는 차상위계층\r\n지원내용: 대상포진 사백신 접종비용 일부 지원",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190921&bnefType=all&svcId=536000000618",
+    "amountWon": 100000,
+    "amountText": "10만 원",
+    "plain": "밀양시 55세 이상 저소득층 대상 대상포진 사백신 접종비 일부 지원",
+    "who": "밀양시에 주소를 둔 55세 이상 기초생활수급자 또는 차상위계층",
+    "deadline": "2027-12-31",
+    "deadlineText": "2027.02.01~2027.12.31",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "밀양시",
+    "cond": {
+      "ageMin": 55,
+      "ageMax": 120,
+      "income": [
+        "JA0201"
+      ],
       "need": []
     }
   },
@@ -646,7 +671,7 @@
     "summary": "임산부에게 산모신생아 건강관리 서비스 지원",
     "target": "○ 남해군에 주소를 두고 산모신생아 건강관리서비스를 제공받으려는 중위소득 180%이하인 가정",
     "amount": "○ 기준중위소득 180% 이하인  출산가정의 산모신생아서비스 본인부담금의 90%지원\r\n(산모신생아 건강관리 ",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006021&bnefType=all&svcId=543000000123",
     "amountWon": null,
     "amountText": "",
@@ -1856,7 +1881,7 @@
     "summary": "결혼이민자 자격증 취득 수강료 등 비용 지원",
     "target": "○ 결혼이민자 중 요양보호사, 운전면허증, 한국어능력시험, 컴퓨터관련자격증, 기능사자격증 등 취·창업에 필요한 자격증 취득을 ",
     "amount": "○ 사업내용 : 결혼이민자의 능력개발을 촉진하여 기능자격증 취득을 지원\r\n \r\n○ 지원자격증 및 지원예상인원",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000198&bnefType=all&svcId=547000000102",
     "amountWon": 600000,
     "amountText": "600,000 원",
@@ -1883,7 +1908,7 @@
     "summary": "다문화가족 고향방문 왕복항공료 및 여행경비 일부 지원",
     "target": "❍ 한국에 거주한지 3년이상 된 다문화가정 중 2년이상 해외 방문 경험이 없는 결혼이민자와 다문화가족 \r\n❍ 사업공고일 현재 ",
     "amount": "다문화가족 고향방문 왕복항공료 및 여행경비 일부 지원",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000298&bnefType=all&svcId=547000000103",
     "amountWon": null,
     "amountText": "",
@@ -4550,7 +4575,7 @@
     "summary": "다문화가족 자녀를 대상으로 한 언어발달 지도 및 이와 관련된 부모상담 제공",
     "target": "언어평가 및 언어교육이 필요한 12세 이하 다문화가족 자녀･중도입국자녀, 외국인가족･재외동포･난민가족 자녀, 북한이탈 아동･청",
     "amount": "○다문화가족 자녀 언어평가\r\n - 대상 아동에게 적합한 평가도구를 활용하여 아동의 언어발달정도를 평가\r\n○다",
-    "how": "방문신청||직접입력",
+    "how": "기타 온라인신청||방문신청||직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2188718&bnefType=all&svcId=547000000529",
     "amountWon": null,
     "amountText": "",

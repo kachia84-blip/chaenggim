@@ -6,7 +6,7 @@
     "summary": "장애인 평생교육이용권 포인트 추가 지원(1인 35만원)",
     "target": "< 지원대상 >\r\n ○ 신청자격 : 2026년 경기도 장애인 평생교육이용권 이용자* 로 2026.11.27.(금)까지 이용권 ",
     "amount": "< 2026년 경기도 장애인 평생교육이용권 지원(우수이용자[2차] 모집) 개요 >\r\n\r\n○ 신청기간 : 20",
-    "how": "직접입력",
+    "how": "정부24온라인신청||직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2138326&bnefType=all&svcId=O00043900003",
     "amountWon": 350000,
     "amountText": "35만 원",
@@ -87,7 +87,7 @@
     "summary": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
     "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인",
     "amount": "○ 대상주택: 청년, 신혼부부 대상으로 공급하는 공공임대주택(송우파인빌, 포애뜰·신읍동 행복주택)\r\n  ※ ",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191620&bnefType=all&svcId=560000000145",
     "amountWon": 100000,
     "amountText": "최대 10만 원",
@@ -114,7 +114,7 @@
     "summary": "관내공공임대주택(송우파인빌, 행복주택)에 거주하는 청년·신혼부부에게 주거비 지원",
     "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n    - 신청 공고일 기준 공공임대주택(포애뜰·신읍동 행복주택, 송우파인",
     "amount": "○ 대상주택: 청년, 신혼부부 대상으로 공급하는 공공임대주택(송우파인빌, 포애뜰·신읍동 행복주택)\r\n  ※ ",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2179119&bnefType=all&svcId=560000000144",
     "amountWon": 100000,
     "amountText": "최대 10만 원",
@@ -14530,37 +14530,6 @@
     }
   },
   {
-    "id": "570000000116",
-    "name": "여주시 다자녀 가정 입학축하금 지원",
-    "org": "경기도 여주시",
-    "summary": "다자녀 가정에 초중고 입학축하금 지원",
-    "target": "○ 입학일 현재 시에 주민등록을 두고, 초중고에 입학하는 자녀와 함께 실제 시에 거주하는 다자녀 가정의 부 또는 모(신청 익월",
-    "amount": "2자녀 이상 가정의 초·중·고 입학 자녀 1인당 입학축하금 지원",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003308&bnefType=all&svcId=570000000116",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "다자녀 가정에 초중고 입학축하금 지원",
-    "who": "입학일 현재 시에 주민등록을 두고",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "여주시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 40,
-      "income": null,
-      "need": [
-        "초등학생",
-        "중학생",
-        "고등학생",
-        "대학생",
-        "다자녀가구"
-      ]
-    }
-  },
-  {
     "id": "570000000126",
     "name": "여주시 다자녀장려금 지원",
     "org": "경기도 여주시",
@@ -23164,61 +23133,6 @@
       "ageMin": 19,
       "ageMax": 39,
       "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "402000000147",
-    "name": "청년 학자금대출 장기연체자 신용회복 지원",
-    "org": "경기도 군포시",
-    "summary": "청년 학자금대출 장기연체자 신용회복을 지원합니다.",
-    "target": "□ 장기연체자 신용회복 지원\r\n  - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n  - 학",
-    "amount": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170519&bnefType=all&svcId=402000000147",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "청년 학자금대출 장기연체자 신용회복을 지원합니다.",
-    "who": "장기연체자 신용회복 지원",
-    "deadline": null,
-    "deadlineText": "2026년 상반기 예정",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "군포시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "402000000146",
-    "name": "청년 학자금대출 장기연체자 학자금상환 지원",
-    "org": "경기도 군포시",
-    "summary": "학자금대출 조기상환을 위한 납입금 일부를 지원합니다.",
-    "target": "□ 장기연체자 학자금상환 지원\r\n - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n - 분활",
-    "amount": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170518&bnefType=all&svcId=402000000146",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "학자금대출 조기상환을 위한 납입금 일부를 지원합니다.",
-    "who": "장기연체자 학자금상환 지원",
-    "deadline": null,
-    "deadlineText": "2026년 상반기 예정",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "군포시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": [
-        "JA0201",
-        "JA0202",
-        "JA0203",
-        "JA0204"
-      ],
       "need": []
     }
   },
