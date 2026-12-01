@@ -197,11 +197,18 @@ a { color: inherit; }
   flex-wrap: wrap;
   align-items: center;
   gap: 0 4px;
+  margin-bottom: 8px;
   color: var(--secondary);
   font-size: var(--meta-size);
 }
 .home-location .text-button { font-size: inherit; }
 .home-event-groups { display: grid; gap: 16px; }
+.home-section-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
 .section-label {
   color: var(--secondary);
   font-size: var(--meta-size);
@@ -230,6 +237,7 @@ a { color: inherit; }
 }
 .home-event-image img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .home-event-image .row-icon { display: grid; place-items: center; height: 100%; font-size: 24px; }
+.home-event-row .status { max-width: 112px; text-align: right; white-space: normal; }
 .home-event-row .status, .quiet-row .status { align-self: center; }
 .home-extras { margin-top: 20px; }
 .quiet-row { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }

@@ -28,9 +28,12 @@ def main(data_dir=DATA_DIR, only=None):
     data_dir = Path(data_dir)
     today = kst_now().date()
     sources = {}
+    full_updated = None
     if only:  # 낮 시간 갱신은 자리가 빨리 차는 서울 예약만 다시 받고, 나머지 건수는 그대로 둔다
         try:
-            sources = json.loads((data_dir / "meta.json").read_text(encoding="utf-8")).get("sources", {})
+            previous = json.loads((data_dir / "meta.json").read_text(encoding="utf-8"))
+            sources = previous.get("sources", {})
+            full_updated = previous.get("fullUpdated") or previous.get("updated")
         except (OSError, ValueError, AttributeError):
             sources = {}
     messages = []
@@ -50,8 +53,9 @@ def main(data_dir=DATA_DIR, only=None):
     failed = not all(sources[name]["ok"] for name in (only or sources))
     if any(source["ok"] for source in sources.values()):
         try:
+            now = kst_now().isoformat(timespec="seconds")
             atomic_write_json(data_dir / "meta.json", {
-                "updated": kst_now().isoformat(timespec="seconds"), "sources": sources,
+                "updated": now, "fullUpdated": full_updated if only else now, "sources": sources,
             })
         except OSError as error:
             failed = True
