@@ -208,6 +208,29 @@ function childStatus(person) {
   return person.child ?? (person.household === "자녀있음" ? "있음" : "모름");
 }
 
+function schoolYear(today = seoulDay()) {
+  const [year, month] = dateParts(today);
+  return month >= 3 ? year : year - 1;
+}
+
+function childGrade(birthYear, year = schoolYear()) {
+  const grade = year - birthYear - 6;
+  return grade > 12 || !Number.isFinite(grade) ? null : Math.max(0, grade);
+}
+
+function gradeLabel(grade) {
+  if (grade === 0) return "미취학";
+  if (grade <= 6) return "초" + grade;
+  if (grade <= 9) return "중" + (grade - 6);
+  return "고" + (grade - 9);
+}
+
+const childGradeOptions = [
+  [0, "미취학"],
+  ...[["초등", 1, 6], ["중학", 7, 3], ["고등", 10, 3]].flatMap(([school, first, length]) =>
+    Array.from({ length }, (_, index) => [first + index, `${school} ${index + 1}학년`]))
+];
+
 function field(label, input) {
   return el("label", "field", el("span", null, label), input);
 }
@@ -246,12 +269,24 @@ function profileFields(step, draft) {
     ];
   }
   if (step === 1) {
+    const childField = selectField("자녀", "child", childStatus(draft), childOptions);
+    const child = childField.querySelector("select");
+    const [first, second] = draft.childBirthYears ?? [];
+    const grades = [
+      selectField("첫째 학년", "childGrade1", childGrade(first), childGradeOptions),
+      selectField("둘째 학년 (선택)", "childGrade2", childGrade(second), childGradeOptions, "없음")
+    ];
+    const showGrades = () => {
+      for (const field of grades) field.hidden = child.value !== "있음";
+    };
+    child.addEventListener("change", showGrades);
+    showGrades();
     return [
       selectField("가구 형태", "household", draft.household, [
         ["1인", "1인 가구"], ["부부", "부부"], ["자녀있음", "자녀와 함께"], ["부모님과", "부모님과 함께"]
       ]),
       selectField("집", "housing", draft.housing, housingOptions),
-      selectField("자녀", "child", childStatus(draft), childOptions),
+      childField, ...grades,
       selectField("가구 소득", "incomeBand", draft.incomeBand, [
         ["모름", "모름"], ["중위50이하", "중위소득 50% 이하"], ["중위100이하", "중위소득 100% 이하"],
         ["중위150이하", "중위소득 150% 이하"], ["그이상", "중위소득 150% 초과"]
@@ -267,7 +302,17 @@ function profileFields(step, draft) {
 }
 
 function updateDraft(form, draft) {
-  for (const [key, raw] of new FormData(form)) {
+  const values = new FormData(form);
+  if (values.has("child")) {
+    if (values.get("child") === "있음") {
+      const year = schoolYear();
+      draft.childBirthYears = [values.get("childGrade1"), values.get("childGrade2")]
+        .filter(value => value).map(value => value === "0" ? year - 4 : year - Number(value) - 6);
+    } else delete draft.childBirthYears;
+    values.delete("childGrade1");
+    values.delete("childGrade2");
+  }
+  for (const [key, raw] of values) {
     const value = raw.trim();
     if (key === "lowIncome") draft[key] = value ? value === "true" : null;
     else if (!value) delete draft[key];
@@ -527,12 +572,84 @@ function weekEnd(today) {
   return today + (7 - dayDate(today).getUTCDay()) % 7;
 }
 
-function targetFits(item, age) {
-  const text = item.target ?? "";
-  if (!text || /성인|누구나|제한\s*없음|일반|전체|시민|구민|가족|부모|보호자|어른|직장인|누구/.test(text)) return true;
-  if (age >= 20 && /어린이|유아|아동|초등|청소년|중학|고등|학생|키즈|영유아/.test(text)) return false;
-  if (age > 39 && /청년/.test(text)) return false;
-  return !/외국인|다문화/.test(text);
+function targetGrades(text) {
+  const grades = text.match(/(?:초\s*등(?:\s*학\s*[교생])?|초)\s*([1-6])\s*(?:학\s*년\s*)?(?:[~-]\s*([1-6])|이\s*상)|(고\s*학\s*년)|(저\s*학\s*년)|(\(\s*전\s*학\s*년\s*\))/);
+  if (grades?.[1]) return [Number(grades[1]), Number(grades[2] ?? 6)];
+  if (grades?.[3]) return [4, 6];
+  if (grades?.[4]) return [1, 3];
+  if (grades?.[5]) return [1, 6];
+  const group = text.match(/(초\s*등)|청\s*소\s*년|중\s*학|고\s*등/);
+  return group && (group[1] ? [1, 6] : [7, 12]);
+}
+
+function targetAges(text) {
+  const ages = text.match(/(\d+)\s*[~-]\s*(\d+)\s*세|(\d+)\s*세\s*(이\s*상|미\s*만|이\s*하)/);
+  if (!ages) return null;
+  if (ages[1]) return [Number(ages[1]), Number(ages[2])];
+  const age = Number(ages[3]);
+  const limit = ages[4].replace(/\s/g, "");
+  if (limit === "이상") return [age, Infinity];
+  return [0, limit === "미만" ? age - 1 : age];
+}
+
+function inAudienceRange(value, range) {
+  return !range || (value >= range[0] && value <= range[1]);
+}
+
+function familyFit(item, person, today = seoulDay()) {
+  let target = (item.target ?? "").trim();
+  if (/^(?:제한\s*없음|누\s*구\s*나)/.test(target)) {
+    target = target.replace(/\([^()]*\d[^()]*\)/g, "");
+  }
+  const prefix = item.title?.match(/^\s*(\([^()]*\))/)?.[1] ?? "";
+  const text = (target + " " + prefix).trim();
+  if (!text) return { fits: true, child: null };
+
+  const adult = /성\s*인|누\s*구|제한\s*없음|일\s*반|전\s*체|시\s*민|구\s*민|어\s*른|직\s*장\s*인/.test(text);
+  if (!adult && /외\s*국\s*인|다\s*문\s*화/.test(text)) return { fits: false, child: null };
+
+  const grades = targetGrades(text);
+  const ages = targetAges(text);
+  const birthMatch = text.match(/(\d{4})\s*년\s*생\s*[~-]\s*(\d{4})\s*년\s*생/);
+  const births = birthMatch && [Number(birthMatch[1]), Number(birthMatch[2])].sort((a, b) => a - b);
+  const preschool = /유\s*아|미\s*취\s*학|키\s*즈\s*카\s*페/.test(text);
+  const children = /어\s*린\s*이|아\s*동/.test(text);
+  const family = /가\s*족/.test(text);
+  const youth = /청\s*년/.test(text);
+  const childOnly = grades || births || preschool || children;
+  let eligibleAges = ages;
+  if (preschool) eligibleAges = [ages?.[0] ?? 0, Math.min(ages?.[1] ?? 7, 7)];
+  else if (!ages && children && !/\d/.test(text)) eligibleAges = [0, 13];
+  else if (youth) eligibleAges = [Math.max(ages?.[0] ?? 19, 19), Math.min(ages?.[1] ?? 39, 39)];
+
+  const year = dateParts(today)[0];
+  const birthYears = person.child === "없음" ? [] : person.childBirthYears ?? [];
+  const parentAge = person.birthYear ? year - person.birthYear : undefined;
+  if (parentAge === undefined && !birthYears.length && (person.child !== "없음" || !childOnly)) {
+    return { fits: true, child: null };
+  }
+
+  const adultFits = adult && (parentAge === undefined || inAudienceRange(parentAge, ages));
+  const parentFits = adultFits || (!childOnly && inAudienceRange(parentAge, eligibleAges));
+  const mentionChildren = family || children || /초\s*등/.test(text);
+  if (adultFits ? mentionChildren : childOnly || eligibleAges || family) {
+    const school = schoolYear(today);
+    for (const birthYear of birthYears) {
+      const grade = childGrade(birthYear, school);
+      if (grade !== null && inAudienceRange(grade, grades) &&
+          inAudienceRange(year - birthYear, eligibleAges) && inAudienceRange(birthYear, births)) {
+        const together = adultFits || /가\s*족|보\s*호\s*자|부\s*모|동\s*반/.test(text);
+        return { fits: true, child: { label: gradeLabel(grade), together } };
+      }
+    }
+  }
+  return { fits: parentFits, child: null };
+}
+
+function childFitText(child) {
+  // 일·삼·육·칠·팔(1·3·6·7·8)과 '미취학'은 받침이 있어 "과", 나머지는 "와"를 붙인다.
+  const particle = /[13678학]$/.test(child?.label ?? "") ? "과" : "와";
+  return child ? child.label + (child.together ? particle + " 함께" : " 가능") : "";
 }
 
 function yearLongEvent(item) {
@@ -541,10 +658,9 @@ function yearLongEvent(item) {
 
 function weeklyEvents(today, now, sido, sigungu, near) {
   const sunday = weekEnd(today);
-  const age = profile.birthYear ? dateParts(today)[0] - profile.birthYear : undefined;
   const events = upcomingEvents(today)
     .filter(item => item.free === true && (!sido || item.sido === sido) &&
-      (!near || Number.isFinite(districtRank(item, near))) && (homeShowAll || targetFits(item, age)) &&
+      (!near || Number.isFinite(districtRank(item, near))) && (homeShowAll || familyFit(item, profile, today).fits) &&
       (item.applyDay >= today || (item.endDay >= today && item.startDay <= sunday) ||
         (item.applyOpening?.day <= today + 14 && applicationStartsLater(item.applyOpening, today, now))))
     .map(item => ({ ...item, day: Math.max(today, item.startDay) }))
@@ -588,8 +704,11 @@ function homeEventRow(item, sigungu, status) {
   const nearby = (sigungu || item.source === "seoul") && !inDistrict(item, sigungu) ? item.sigungu : "";
   const target = shortTarget(item.target ?? "");
   const meta = [item.time, item.venue || item.placeAddr, multiDay, nearby, target].filter(Boolean).join(" · ");
+  const child = childFitText(familyFit(item, profile).child);
+  const metaLine = meta || child ? el("span", "row-meta", meta, child &&
+    el("span", "child-fit", (meta ? " · " : "") + child)) : null;
   const row = rowControl({ open: () => openEvent(item) }, "row home-event-row", thumbnail,
-    el("span", "row-text", el("span", "row-title", item.title), meta && el("span", "row-meta", meta), sampleLabel(item)),
+    el("span", "row-text", el("span", "row-title", item.title), metaLine, sampleLabel(item)),
     status);
   row.id = eventRowId(item);
   return row;
@@ -1095,6 +1214,7 @@ const eventRealms = {
   "청년": ["청년정보"]
 };
 let eventFilter = "all";
+let eventFamilyFilter;
 let eventCategory = "전체";
 const nearbyEventRegion = ["서울특별시", "", true];
 let eventRegion;
@@ -1259,9 +1379,10 @@ function openEvent(item) {
   const openings = eventOpenings(item, today, now).filter(opening => !start || opening.label === "티켓 오픈")
     .map(opening => opening.label + " " + dateLabel(opening.day) +
       (opening.time === null ? "" : " " + koreanTime.format(opening.time))).join("\n");
+  const target = [item.target, childFitText(familyFit(item, profile, today).child)].filter(Boolean).join(" · ");
   const details = [["기간", period], ["장소", [item.venue, item.placeAddr].filter(Boolean).join("\n")],
     ["지역", [item.sido ? shortEventRegion(item.sido) : "", item.sigungu].filter(Boolean).join(" ")],
-    ["대상", item.target], ["요금", item.free ? "무료" : item.price], ["신청", application],
+    ["대상", target], ["요금", item.free ? "무료" : item.price], ["신청", application],
     ["티켓 오픈", openings], ["분야", item.realm], ["주최", item.host]];
   const list = el("dl", null, ...details.filter(([, content]) => content)
     .map(([term, content]) => el("div", "sheet-section", el("dt", null, term), el("dd", null, content))));
@@ -1302,8 +1423,10 @@ function eventRow(item, today, now) {
   const deadline = Number.isFinite(item.applyDay)
     ? el("span", "row-meta", "신청 마감 " + dateLabel(item.applyDay) + (item.applyEndTime ? " " + item.applyEndTime : ""))
     : null;
+  const child = childFitText(familyFit(item, profile, today).child);
   const row = rowControl({ open: () => openEvent(item) }, "row event-row", emoji(item.emoji), el("span", "row-text",
     el("span", "row-title", item.title), el("span", "row-sub", item.venue),
+    child ? el("span", "row-meta child-fit", child) : null,
     el("span", "row-meta", periodLabel(item.startDay, item.endDay)), price, deadline,
     ...eventOpenings(item, today, now).map(opening => openingLine(opening, today, now)), sampleLabel(item)));
   row.id = eventRowId(item);
@@ -1318,6 +1441,10 @@ function renderEvents(today, now) {
   const filters = el("div", "filters event-condition-filters");
   filters.setAttribute("role", "group");
   filters.setAttribute("aria-label", "공연 조건");
+  const family = eventFamilyFilter ?? Boolean(profile.birthYear || profile.childBirthYears?.length);
+  filters.append(eventChip("우리 가족", "event-condition-family", family, () => {
+    eventFamilyFilter = !family;
+  }));
   for (const [key, label] of Object.entries(eventFilters)) {
     filters.append(eventChip(label, "event-condition-" + key, eventFilter === key, () => {
       eventFilter = key;
@@ -1327,18 +1454,18 @@ function renderEvents(today, now) {
   const savedCount = new Set(events.filter(item => savedEvents.has(item.id)).map(item => item.id)).size;
   if (savedCount || eventFilter === "saved") filters.append(eventChip(`관심 ${savedCount}`, "event-condition-saved",
     eventFilter === "saved", () => { eventFilter = "saved"; }));
-  const results = el("div", null, ...eventResults(events, today, now, region, activeNear));
+  const results = el("div", null, ...eventResults(events, today, now, region, activeNear, family));
   const search = inputField("행사 검색", "event-search", eventQuery, {
     id: "event-search", type: "search", placeholder: "행사 이름, 장소"
   });
   search.addEventListener("input", event => {
     eventQuery = event.target.value;
-    results.replaceChildren(...eventResults(events, today, now, region, activeNear));
+    results.replaceChildren(...eventResults(events, today, now, region, activeNear, family));
   });
   return [pageHead("공연"), search, filters, dataNotice(eventDataKeys), results];
 }
 
-function eventResults(events, today, now, region, near) {
+function eventResults(events, today, now, region, near, family) {
   const [sido, sigungu] = region;
   const terms = eventQuery.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const counts = new Map();
@@ -1350,6 +1477,7 @@ function eventResults(events, today, now, region, near) {
     if (!eventMatches(item, today, now)) continue;
     const searchable = [item.title, item.venue, item.host, item.placeAddr, item.realm, item.sigungu].join(" ").toLowerCase();
     if (!terms.every(term => searchable.includes(term))) continue;
+    if (family && !familyFit(item, profile, today).fits) continue;
     total++;
     const categories = eventCategories(item);
     for (const category of categories) counts.set(category, (counts.get(category) ?? 0) + 1);
@@ -1386,6 +1514,7 @@ function eventResults(events, today, now, region, near) {
     : el("div", "state", el("p", null, terms.length ? "검색 결과가 없어요" : "조건에 맞는 행사가 없어요"),
       button("조건 초기화", "quiet-button text-button", () => {
         eventFilter = "all";
+        eventFamilyFilter = true;
         eventCategory = "전체";
         eventRegion = ["", ""];
         eventQuery = "";
