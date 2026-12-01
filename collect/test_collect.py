@@ -348,7 +348,7 @@ class SeoulReservationTests(unittest.TestCase):
             "id": "seoul-S001", "title": "어린이 공예", "host": "서울공예박물관", "venue": "교육실",
             "sido": "서울특별시", "sigungu": "종로구", "start": "2026-12-01", "end": "2026-12-02",
             "free": True, "price": "무료", "entry": "예약 필요", "ticketOpen": None,
-            "applyStart": "2026-11-20", "applyEnd": "2026-11-25", "applyEndTime": "17:30",
+            "applyStart": "2026-11-20", "applyEnd": "2026-11-25", "applyStartTime": "09:00", "applyEndTime": "17:30",
             "status": "접수중", "target": "초등 1~3학년", "realm": "교육체험", "emoji": "🧩",
             "image": "https://images.invalid/poster.jpg", "url": "https://yeyak.seoul.go.kr/reservation",
             "source": "seoul",

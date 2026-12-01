@@ -33,10 +33,25 @@ def _date_time(value):
         return None
 
 
+def _location(row):
+    # 좌표로 구마다 중심점을 잡아 "가까운 구"를 정한다. 서울 밖이거나 비어 있으면 넣지 않는다.
+    try:
+        lat, lng = float(row.get("Y")), float(row.get("X"))
+    except (TypeError, ValueError):
+        return {}
+    return {"lat": round(lat, 5), "lng": round(lng, 5)} if 37.4 < lat < 37.75 and 126.7 < lng < 127.2 else {}
+
+
 def map_event(row, today):
     def field(name):
         # 제목에 "&lt;"나 두 번 덧씌운 "&amp;lt;" 같은 기호가 섞여 온다
-        return html.unescape(html.unescape(str(row.get(name) or ""))).strip()
+        text = str(row.get(name) or "")
+        for _ in range(4):  # "&amp;amp;middot;"처럼 세 겹까지 싸여 오기도 한다
+            plain = html.unescape(text)
+            if plain == text:
+                break
+            text = plain
+        return text.strip()
 
     status = field("SVCSTATNM")
     if field("PAYATNM") != "무료" or status not in ("접수중", "안내중"):
@@ -81,11 +96,13 @@ def map_event(row, today):
         "free": True, "price": "무료", "entry": "예약 필요", "ticketOpen": None,
         "applyStart": receipt_start.date().isoformat() if receipt_start else None,
         "applyEnd": receipt_end.date().isoformat() if receipt_end else None,
+        # 인기 강좌는 열리자마자 차므로 앱은 마감보다 "언제 열리는지"를 보여 준다.
+        "applyStartTime": receipt_start.strftime("%H:%M") if receipt_start and (receipt_start.hour or receipt_start.minute) else None,
         "applyEndTime": receipt_end.strftime("%H:%M") if receipt_end and len(receipt_end_text) > 10 and not midnight else None,
         "status": status, "target": field("USETGTINFO"), "realm": realm,
         "emoji": REALM_EMOJI.get(realm, "🎟️"),
         "image": image if image.lower().startswith("https://") else "",
-        "url": url, "source": "seoul",
+        "url": url, "source": "seoul", **_location(row),
     }
 
 

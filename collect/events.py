@@ -62,7 +62,8 @@ def _date(value):
 def _plain_text(value):
     text = unescape(str(value or ""))
     text = re.sub(r"<(?:br\b[^>]*|/?(?:p|li|div|tr|td|th)\b[^>]*)>", "\n", text, flags=re.I)
-    return re.sub(r"<[^>]+>", "", text).strip()
+    # 태그를 걷어낸 뒤에 한 번 더 푼다. 먼저 풀면 "&amp;lt;흉터&amp;gt;"가 태그처럼 지워지고, 안 풀면 "&lt;"가 화면에 남는다.
+    return unescape(re.sub(r"<[^>]+>", "", text)).strip()
 
 
 def _normalize_sigungu(value, sido):
@@ -118,7 +119,8 @@ def _matched_date(match):
 
 def map_event(item, detail):
     def field(name):
-        return str(item.get(name) or detail.get(name) or "").strip()
+        # 제목·장소에 "&lt;흉터&gt;"처럼 기호 이름이 그대로 와서 화면에 보인다
+        return unescape(unescape(str(item.get(name) or detail.get(name) or ""))).strip()
 
     price = str(detail.get("price") or "").strip()
     sido = normalize_sido(field("area"))

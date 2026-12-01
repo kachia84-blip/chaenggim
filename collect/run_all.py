@@ -24,13 +24,20 @@ def _previous_count(data_dir, source):
         return 0
 
 
-def main(data_dir=DATA_DIR):
+def main(data_dir=DATA_DIR, only=None):
     data_dir = Path(data_dir)
     today = kst_now().date()
     sources = {}
+    if only:  # 낮 시간 갱신은 자리가 빨리 차는 서울 예약만 다시 받고, 나머지 건수는 그대로 둔다
+        try:
+            sources = json.loads((data_dir / "meta.json").read_text(encoding="utf-8")).get("sources", {})
+        except (OSError, ValueError, AttributeError):
+            sources = {}
     messages = []
     for name, collector in (("benefits", benefits.collect), ("events", events.collect),
                             ("seoul", seoul_reserve.collect)):
+        if only and name not in only:
+            continue
         try:
             count = collector(data_dir, today)
         except Exception as error:
@@ -40,7 +47,7 @@ def main(data_dir=DATA_DIR):
             sources[name] = {"count": count, "ok": True}
             messages.append(f"{name}: collected {count}")
 
-    failed = not all(source["ok"] for source in sources.values())
+    failed = not all(sources[name]["ok"] for name in (only or sources))
     if any(source["ok"] for source in sources.values()):
         try:
             atomic_write_json(data_dir / "meta.json", {
@@ -59,4 +66,5 @@ def main(data_dir=DATA_DIR):
 
 
 if __name__ == "__main__":
-    raise SystemExit(main())
+    # 사용: python collect/run_all.py [--only seoul]
+    raise SystemExit(main(only=sys.argv[2:] if sys.argv[1:2] == ["--only"] else None))
