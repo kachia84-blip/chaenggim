@@ -192,6 +192,10 @@ a { color: inherit; }
 .check-target { display: grid; place-items: center; min-height: 44px; cursor: pointer; }
 .check-target input { width: 20px; height: 20px; margin: 0; accent-color: var(--secondary); }
 .dormant-detail { grid-template-columns: minmax(0, 1fr); padding-block: 12px; }
+.yearend-detail { padding: 12px 0 12px 8px; }
+.yearend-detail .row-icon { margin-inline-end: 4px; line-height: inherit; }
+.yearend-detail .quiet-button { justify-self: start; margin-inline-start: -8px; }
+.yearend-row:has(input:checked) .row-title { color: var(--secondary); }
 
 .home-location {
   display: flex;

@@ -79,7 +79,7 @@ function compareApplicationStarts(first, second) {
 
 // 데이터 불러오기 · 일부 파일이 실패해도 받은 일정은 표시한다.
 const eventDataKeys = ["events", "seoul_events"];
-const dataKeys = ["picks", "benefits", "taxes", ...eventDataKeys, "tips", "dormant"];
+const dataKeys = ["picks", "benefits", "taxes", ...eventDataKeys, "tips", "dormant", "yearend"];
 const data = Object.fromEntries(dataKeys.map(key => [key, []]));
 const failed = new Set();
 let pendingLoads = 0;
@@ -141,7 +141,7 @@ async function loadData(keys = dataKeys) {
   eventMetaLoad ??= readEventMeta();
   const [results] = await Promise.all([
     Promise.allSettled(keys.map(key =>
-      key === "benefits" ? readBenefits(sido) : readData(key, key === "seoul_events"))),
+      key === "benefits" ? readBenefits(sido) : readData(key, key === "seoul_events" || key === "yearend"))),
     eventMetaLoad
   ]);
   results.forEach((result, index) => {
@@ -169,6 +169,7 @@ function dataNotice(keys) {
 // 프로필 · 선택한 조건만 기기에 저장한다.
 const PROFILE_KEY = "chaenggim.profile";
 const DORMANT_KEY = "chaenggim.dormant";
+const YEAREND_KEY = "chaenggim.yearend";
 const regions = [
   "서울특별시", "부산광역시", "대구광역시", "인천광역시", "대전광역시",
   "울산광역시", "세종특별자치시", "경기도", "강원특별자치도", "충청북도", "충청남도",
@@ -180,6 +181,7 @@ const housingOptions = ["자가", ...nonOwnerHousing, "모름"];
 const childOptions = ["있음", "없음", "모름"];
 let profile = readSavedObject(PROFILE_KEY);
 let dormantChecks = readSavedObject(DORMANT_KEY);
+let yearendChecks = readSavedObject(YEAREND_KEY);
 // 잠자는 돈은 해마다 새로 생기므로, 확인한 지 1년이 지나면 체크를 풀고 다시 알린다.
 const dormantDue = new Set();
 for (const [id, day] of Object.entries(dormantChecks)) {
@@ -216,6 +218,14 @@ function schoolYear(today = seoulDay()) {
 function childGrade(birthYear, year = schoolYear()) {
   const grade = year - birthYear - 6;
   return grade > 12 || !Number.isFinite(grade) ? null : Math.max(0, grade);
+}
+
+function hasChildGrade(today, first, last) {
+  const year = schoolYear(today);
+  return profile.childBirthYears?.some(birthYear => {
+    const grade = childGrade(birthYear, year);
+    return grade >= first && grade <= last;
+  }) ?? false;
 }
 
 function gradeLabel(grade) {
@@ -522,6 +532,78 @@ function openDormant() {
     rows.length ? listing(rows) : el("p", "state", "확인할 목록을 불러오지 못했어요"));
 }
 
+function yearendFits(who, today) {
+  const worker = profile.worker;
+  if (who === "worker") return worker == null || worker === "직장인" || worker === "공무원";
+  if (who === "officer") return worker == null || worker === "공무원";
+  if (who === "homeless") return profile.homeless == null || profile.homeless === true;
+  if (who === "child") return hasChildGrade(today, 1, 6);
+  return who === "all";
+}
+
+function saveYearendChecks(year, checked) {
+  yearendChecks = { [year]: [...checked] };
+  try { localStorage.setItem(YEAREND_KEY, JSON.stringify(yearendChecks)); } catch {}
+}
+
+function yearendChecklist(today) {
+  const year = String(dateParts(today)[0]);
+  const checked = new Set(Array.isArray(yearendChecks[year]) ? yearendChecks[year] : []);
+  if (Object.keys(yearendChecks).some(key => key !== year)) saveYearendChecks(year, checked);
+
+  const monthDay = dayDate(today).toISOString().slice(5, 10);
+  const items = data.yearend.filter(item =>
+    item.from <= monthDay && monthDay <= item.until && yearendFits(item.who, today));
+  if (!items.length) return null;
+
+  const heading = el("h2", "section-label");
+  heading.setAttribute("aria-live", "polite");
+  const list = listing([]);
+  let expanded = false;
+  const more = button("", "quiet-button text-button", () => {
+    const firstNew = list.children.length;
+    expanded = true;
+    update();
+    list.children[firstNew]?.querySelector("input").focus();
+  });
+  const moreControl = el("div", null, more);
+  const rows = items.map(item => {
+    const check = el("input");
+    check.type = "checkbox";
+    check.checked = checked.has(item.id);
+    check.setAttribute("aria-label", item.title);
+    const detail = el("div", "row-text yearend-detail",
+      el("span", "row-title", item.emoji ? emoji(item.emoji) : null, item.title),
+      el("span", "row-meta", item.note), officialLink(item.url, "바로가기", "quiet-button text-button"));
+    const row = { check, node: el("li", null,
+      el("div", "dormant-row yearend-row", el("label", "check-target", check), detail)) };
+    check.addEventListener("change", () => {
+      if (check.checked) checked.add(item.id);
+      else checked.delete(item.id);
+      saveYearendChecks(year, checked);
+      if (rows.every(({ check }) => check.checked)) expanded = false;
+      update(row);
+    });
+    return row;
+  });
+
+  function update(focused) {
+    const pending = rows.filter(({ check }) => !check.checked);
+    const done = rows.length - pending.length;
+    const allDone = done === rows.length;
+    const ordered = [...pending, ...rows.filter(({ check }) => check.checked)];
+    const visible = expanded ? ordered : ordered.slice(0, allDone ? 0 : 3);
+    heading.textContent = "12월에 끝나는 것 · " + (allDone ? "다 했어요" : `${done}/${rows.length} 했음`);
+    list.replaceChildren(...visible.map(({ node }) => node));
+    moreControl.hidden = visible.length === rows.length;
+    more.textContent = allDone ? "다시 보기" : `나머지 ${rows.length - visible.length}개 보기`;
+    if (focused) (visible.includes(focused) ? focused.check : visible.at(-1)?.check ?? more).focus();
+  }
+
+  update();
+  return el("section", null, heading, list, moreControl);
+}
+
 let homeEventDay = null;
 let homeShowAll = false;
 
@@ -609,6 +691,7 @@ function familyFit(item, person, today = seoulDay()) {
   if (!adult && /외\s*국\s*인|다\s*문\s*화/.test(text)) return { fits: false, child: null };
 
   const grades = targetGrades(text);
+  const gradeOffset = grades && /예비/.test(text) ? 1 : 0;
   const ages = targetAges(text);
   const birthMatch = text.match(/(\d{4})\s*년\s*생\s*[~-]\s*(\d{4})\s*년\s*생/);
   const births = birthMatch && [Number(birthMatch[1]), Number(birthMatch[2])].sort((a, b) => a - b);
@@ -636,7 +719,7 @@ function familyFit(item, person, today = seoulDay()) {
     const school = schoolYear(today);
     for (const birthYear of birthYears) {
       const grade = childGrade(birthYear, school);
-      if (grade !== null && inAudienceRange(grade, grades) &&
+      if (grade !== null && grade + gradeOffset <= 12 && inAudienceRange(grade + gradeOffset, grades) &&
           inAudienceRange(year - birthYear, eligibleAges) && inAudienceRange(birthYear, births)) {
         const together = adultFits || /가\s*족|보\s*호\s*자|부\s*모|동\s*반/.test(text);
         return { fits: true, child: { label: gradeLabel(grade), together } };
@@ -646,10 +729,13 @@ function familyFit(item, person, today = seoulDay()) {
   return { fits: parentFits, child: null };
 }
 
-function childFitText(child) {
+function childParticle(label) {
   // 일·삼·육·칠·팔(1·3·6·7·8)과 '미취학'은 받침이 있어 "과", 나머지는 "와"를 붙인다.
-  const particle = /[13678학]$/.test(child?.label ?? "") ? "과" : "와";
-  return child ? child.label + (child.together ? particle + " 함께" : " 가능") : "";
+  return /[13678학]$/.test(label) ? "과" : "와";
+}
+
+function childFitText(child) {
+  return child ? child.label + (child.together ? childParticle(child.label) + " 함께" : " 가능") : "";
 }
 
 function yearLongEvent(item) {
@@ -742,6 +828,50 @@ function homeDayStatus(item, today, now) {
   return item.entry ? statusText(item.entry) : null;
 }
 
+function showVacation(today) {
+  const monthDay = dayDate(today).toISOString().slice(5, 10);
+  return (monthDay >= "11-15" || monthDay <= "02-15") && hasChildGrade(today, 1, 9);
+}
+
+function vacationMatches(item, today) {
+  const keywords = /방학|캠프|겨울\s*학교/;
+  if (keywords.test(item.title ?? "") || keywords.test(item.target ?? "")) return true;
+  const [year, month] = dateParts(today);
+  const startYear = month <= 2 ? year - 1 : year;
+  const endYear = startYear + 1;
+  return item.startDay >= dayNumber(startYear + "-12-22") && item.startDay <= dayNumber(endYear + "-02-28");
+}
+
+function homeVacation(today, now, sigungu, shown) {
+  if (!showVacation(today)) return null;
+  const events = upcomingEvents(today).flatMap(item => {
+    if (item.sido !== "서울특별시" || shown.has(item.id) || !vacationMatches(item, today)) return [];
+    const opensLater = Boolean(applicationStartsLater(item.applyOpening, today, now));
+    const noApplicationDates = !item.applyStart && !item.applyEnd && !item.applyOpen && !item.apply_open;
+    if (!opensLater && !applyOpen(item, today, now) && !(noApplicationDates && item.endDay >= today)) return [];
+    const child = familyFit(item, profile, today).child;
+    return child ? [{ item, child, opensLater }] : [];
+  }).sort((a, b) => Number(b.opensLater) - Number(a.opensLater) ||
+    (a.opensLater ? compareApplicationStarts(a.item, b.item) : a.item.startDay - b.item.startDay));
+  if (!events.length) return null;
+
+  const { label } = events[0].child;
+  const rows = events.slice(0, 3).map(({ item, opensLater }) => {
+    shown.add(item.id);
+    return homeEventRow(item, sigungu, opensLater ? homeOpeningStatus(item.applyOpening, today) : homeDayStatus(item, today, now));
+  });
+  const more = events.length > rows.length ? tabLink("events", `방학 프로그램 ${events.length}건 모두 보기`,
+    "quiet-button text-button") : null;
+  more?.addEventListener("click", () => {
+    eventFilter = "vacation";
+    eventCategory = "전체";
+    eventQuery = "";
+    eventRegion = ["", ""];
+    eventFamilyFilter = true;
+  });
+  return el("section", null, el("h2", "section-label", `겨울방학 · ${label}${childParticle(label)} 갈 곳`), listing(rows), more);
+}
+
 function takeHomeEvents(items, limit) {
   // 한 장소가 목록을 채우지 않도록 섹션마다 장소당 2건까지만 보인다.
   const perVenue = new Map();
@@ -828,8 +958,10 @@ function homeEvents(today, now, sido, sigungu) {
     sections.push(el("section", null, heading,
       listing(opened.map(item => homeEventRow(item, sigungu, homeRecentStatus(item, today)))), applyMore));
   }
-  const shown = new Set([...soon, ...opened]);
-  const selected = events.filter(item => !shown.has(item) && (homeEventDay === null || item.day === homeEventDay));
+  const shown = new Set([...soon, ...opened].map(item => item.id));
+  const vacation = homeVacation(today, now, sigungu, shown);
+  if (vacation) sections.push(vacation);
+  const selected = events.filter(item => !shown.has(item.id) && (homeEventDay === null || item.day === homeEventDay));
   const groups = new Map();
   for (const item of takeHomeEvents(selected, 12)) {
     if (!groups.has(item.day)) groups.set(item.day, []);
@@ -898,6 +1030,7 @@ function renderToday(today, now) {
   date.dateTime = dayDate(today).toISOString().slice(0, 10);
   return [pageHead("이번 주 무료 행사", el("p", null, (sigungu || sido || "전국") + " · ", date)),
     ...homeEvents(today, now, sido, sigungu), el("div", "stack home-extras",
+      yearendChecklist(today),
       el("section", null, el("h2", "section-label", "그 밖에 챙길 것"),
         listing([savedRow, dueLink, dormant, picks, taxRow].filter(Boolean)),
         dataNotice(dataKeys.filter(key => !eventDataKeys.includes(key)))), tipCard(today))];
@@ -1202,7 +1335,7 @@ function renderTaxes(today) {
 }
 
 // 공연 · 공연 기간과 티켓·신청 시작은 각각 표시한다.
-const eventFilters = { all: "전체", free: "무료", apply: "신청 가능", tickets: "티켓 오픈" };
+const eventFilters = { all: "전체", free: "무료", apply: "신청 가능", tickets: "티켓 오픈", vacation: "방학" };
 const eventRealms = {
   "음악": ["음악/콘서트", "국악"],
   "연극·뮤지컬": ["연극", "뮤지컬/오페라", "무용/발레"],
@@ -1257,6 +1390,7 @@ function upcomingEvents(today) {
 function eventMatches(item, today, now) {
   if (eventFilter === "saved") return savedEvents.has(item.id);
   if (eventFilter === "free") return item.free === true;
+  if (eventFilter === "vacation") return vacationMatches(item, today);
   if (eventFilter === "apply") return !applicationStartsLater(item.applyOpening, today, now) && applyOpen(item, today, now);
   if (eventFilter === "tickets") {
     return eventOpenings(item, today, now).some(opening => opening.label === "티켓 오픈" && opensLater(opening, today, now));
@@ -1446,6 +1580,7 @@ function renderEvents(today, now) {
     eventFamilyFilter = !family;
   }));
   for (const [key, label] of Object.entries(eventFilters)) {
+    if (key === "vacation" && eventFilter !== key && !showVacation(today)) continue;
     filters.append(eventChip(label, "event-condition-" + key, eventFilter === key, () => {
       eventFilter = key;
     }));
@@ -1477,7 +1612,10 @@ function eventResults(events, today, now, region, near, family) {
     if (!eventMatches(item, today, now)) continue;
     const searchable = [item.title, item.venue, item.host, item.placeAddr, item.realm, item.sigungu].join(" ").toLowerCase();
     if (!terms.every(term => searchable.includes(term))) continue;
-    if (family && !familyFit(item, profile, today).fits) continue;
+    if (family) {
+      const fit = familyFit(item, profile, today);
+      if (eventFilter === "vacation" ? !fit.child : !fit.fits) continue;
+    }
     total++;
     const categories = eventCategories(item);
     for (const category of categories) counts.set(category, (counts.get(category) ?? 0) + 1);
