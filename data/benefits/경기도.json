@@ -348,6 +348,33 @@
     }
   },
   {
+    "id": "554000000209",
+    "name": "광주시 산후조리비 지원",
+    "org": "경기도 광주시",
+    "summary": "2027년 이후 출산 가정에 산후조리비 50만원을 광주사랑카드로 지원",
+    "target": "○ 기본지원: 2027년 1월 1일 이후 출산한 광주시 가정\r\n -영아의 출생일부터 신청일까지 계속하여 광주시에 주민등록이 되",
+    "amount": "○ 광주시 산후조리비 지원\r\n -광주시 출산가정 대상으로 2027년 1월 1일 이후 출산 1회에 대하여 산후",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191426&bnefType=all&svcId=554000000209",
+    "amountWon": 500000,
+    "amountText": "50만 원",
+    "plain": "2027년 이후 출산 가정에 산후조리비 50만원을 광주사랑카드로 지원",
+    "who": "기본지원: 2027년 1월 1일 이후 출산한 광주시 가정",
+    "deadline": "2047-12-31",
+    "deadlineText": "2027.01.01~2047.12.31",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "광주시",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "출산/입양"
+      ]
+    }
+  },
+  {
     "id": "374000000566",
     "name": "(수원시 권선구) 유축기 대여 지원 서비스",
     "org": "경기도 수원시",
@@ -4523,6 +4550,33 @@
       "need": [
         "대학생",
         "구직자/실업자"
+      ]
+    }
+  },
+  {
+    "id": "554000000208",
+    "name": "광주시 임신축하금 지원",
+    "org": "경기도 광주시",
+    "summary": "관내 임산부에게 임신축하금을 임신 1회당 20만원(광주사랑카드:지역화폐) 지원",
+    "target": "○ 신청일 현재 광주시에 주민등록이 되어 있고 실제 거주하는 임산부\r\n○ 신청일 현재 결혼이민자로서 광주시에 외국인등록이 되어",
+    "amount": "○ 광주시 임신축하금 지원\r\n - 신청기간 : 임신확인 시~출산 전까지 \r\n - 지  원  액 : 임신 1회",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191425&bnefType=all&svcId=554000000208",
+    "amountWon": 200000,
+    "amountText": "20만 원",
+    "plain": "관내 임산부에게 임신축하금을 임신 1회당 20만원(광주사랑카드:지역화폐) 지원",
+    "who": "신청일 현재 광주시에 주민등록이 되어 있고 실제 거주하는 임산부",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "임신·출산",
+    "emoji": "🍼",
+    "sigungu": "광주시",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 54,
+      "income": null,
+      "need": [
+        "임산부"
       ]
     }
   },
@@ -22038,14 +22092,14 @@
     "name": "중장년 마음돌봄 전화상담",
     "org": "재단법인경기도사회서비스원",
     "summary": "경기도 내 중장년 대상 전화 상담, 온라인 심리검사, 마음돌봄 프로그램 제공",
-    "target": "경기도민 만40~65세미만  중장년 및 중장년 가족",
+    "target": "경기도민 40~65세미만  중장년 및 중장년 가족",
     "amount": "○ 경기도 거주 중장년 대상 심리∙정서지원 전화심리상담, 온라인 심리검사, 찾아가는 집단상담, 사례관리 등 ",
     "how": "직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001380&bnefType=all&svcId=O00045800003",
     "amountWon": null,
     "amountText": "",
     "plain": "경기도 내 중장년 대상 전화 상담, 온라인 심리검사, 마음돌봄 프로그램 제공",
-    "who": "경기도민 만40~65세미만 중장년 및 중장년 가족",
+    "who": "경기도민 40~65세미만 중장년 및 중장년 가족",
     "deadline": null,
     "deadlineText": "상시신청",
     "field": "보호·돌봄",

@@ -1378,6 +1378,33 @@
     }
   },
   {
+    "id": "558000000309",
+    "name": "계룡시 다자녀가정 입학지원금",
+    "org": "충청남도 계룡시",
+    "summary": "계룡시에 주민등록을 둔 다자녀 가정의 둘째 이상 자녀(다자녀 가정이라도 첫째 자녀는 지원대",
+    "target": "계룡시에 주민등록을 둔 다자녀 가정의 둘째 이상 자녀(다자녀 가정이라도 첫째 자녀는 지원대상 아님)",
+    "amount": "계룡시에 주민등록을 둔 다자녀 가정의 둘째 이상 자녀(다자녀 가정이라도 첫째 자녀는 지원대상 아님)에게 입학",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191421&bnefType=all&svcId=558000000309",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "계룡시에 주민등록을 둔 다자녀 가정의 둘째 이상 자녀(다자녀 가정이라도 첫째 자녀는 지원대",
+    "who": "계룡시에 주민등록을 둔 다자녀 가정의 둘째 이상 자녀(다자녀 가정이라도 첫째 자녀는 지원대상 아님)",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "계룡시",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "다자녀가구"
+      ]
+    }
+  },
+  {
     "id": "558000000304",
     "name": "계룡시 대학생 행정인턴",
     "org": "충청남도 계룡시",
@@ -1402,6 +1429,31 @@
       "need": [
         "대학생"
       ]
+    }
+  },
+  {
+    "id": "558000000308",
+    "name": "계룡시 미혼남녀 결혼지원금 지원",
+    "org": "충청남도 계룡시",
+    "summary": "市에서 결혼한 부부에게 1차 100만원, 2차 400만원 지원",
+    "target": "혼인신고일 기준 18세 이상 49세 이하인 부부 모두가 혼인신고일로부터 1년 이내에 시에 주민등록을 두고 1차 지원은 부부 모",
+    "amount": "연령 : 혼인신고일 기준 만18세 이상 ~ 49세 이하인 부부\r\n혼인 : 2022. 1. 1. 이후 혼인신고",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191420&bnefType=all&svcId=558000000308",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "市에서 결혼한 부부에게 1차 100만원, 2차 400만원 지원",
+    "who": "혼인신고일 기준 18세 이상 49세 이하인 부부 모두가 혼인신고일로부터 1년 이내에 시에 주민등록을 두고",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "계룡시",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 49,
+      "income": null,
+      "need": []
     }
   },
   {
@@ -1450,6 +1502,31 @@
     "cond": {
       "ageMin": 18,
       "ageMax": 39,
+      "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "558000000310",
+    "name": "계룡시 제대군인 정착지원금 지원",
+    "org": "충청남도 계룡시",
+    "summary": "5년 이상 현역으로 복무하다 장교 또는 부사관으로 전역하여 관내에 정착 또는 전입하는 사람",
+    "target": "5년 이상 현역으로 복무하다 장교 또는 부사관으로 전역하여 관내에 정착 또는 전입하는 사람(이하 제대군인)",
+    "amount": "5년 이상 현역으로 복무하다 장교 또는 부사관으로 전역하여 관내에 정착 또는 전입하는 사람(이하 제대군인)에",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191422&bnefType=all&svcId=558000000310",
+    "amountWon": 200000,
+    "amountText": "20만 원",
+    "plain": "5년 이상 현역으로 복무하다 장교 또는 부사관으로 전역하여 관내에 정착 또는 전입하는 사람",
+    "who": "5년 이상 현역으로 복무하다 장교 또는 부사관으로 전역하여 관내에 정착 또는 전입하는 사람(이하 제대군인)",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "계룡시",
+    "cond": {
+      "ageMin": 23,
+      "ageMax": 120,
       "income": null,
       "need": []
     }
@@ -14900,7 +14977,7 @@
     "summary": "청년들의 시정체험 기회 제공",
     "target": "주민등록상 천안시에 거주하는 18세~39세 청년",
     "amount": "시기 : 동계 하계 연2회운영\r\n내용: 청년들에게 시청, 사업소, 구청 등 행정체험 기회 제공(약 한달간 진",
-    "how": "직접입력",
+    "how": "기타 온라인신청||직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170437&bnefType=all&svcId=449000000523",
     "amountWon": null,
     "amountText": "",
