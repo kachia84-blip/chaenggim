@@ -1,10 +1,10 @@
 # Task 9 — "only what fits me": nearby districts, application-opening first, age fit
 
-User feedback (the real user lives in 구로구, Seoul, is in their 40s):
+User feedback (an adult user living in a Seoul district):
 1. "D-n until the deadline" is useless: good courses fill up minutes after applications open. What matters is WHEN an
    application opens and what JUST opened (still has seats). Seoul items are only kept while status is 접수중/안내중,
    so a listed 접수중 item still has seats.
-2. "Nearby" must mean geographically near: for 구로구 show 양천·금천·영등포·관악-like neighbours, never 송파구.
+2. "Nearby" must mean geographically near: for a south-west 구 show its neighbouring 구, never one across the city.
    Today a Seoul user sees all of Seoul because `weeklyEvents` returns every Seoul event.
 3. Home shows mostly year-long programmes ("~12.31까지") and programmes for 청년/어린이/외국인 the user can't join.
 

@@ -1,6 +1,6 @@
 # Task 10 — children's school grade: show events my child can join, hide ones nobody in my family can join
 
-The real user is in their 40s and has a son in 초등 5학년. Task 9 added `targetFits(item, age)` which hides every
+Families with school-age children are common users. Task 9 added `targetFits(item, age)` which hides every
 child-targeted event — wrong for this family. Fix it with a family-aware audience check, on home AND the 공연 tab.
 
 Read SPEC.md first (design rules: paper neutrals, one navy accent, dashed dividers, weights 400/500, no new emoji,
