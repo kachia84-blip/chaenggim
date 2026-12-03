@@ -719,7 +719,7 @@
     "summary": "월 50만원씩 최대 6개월 간 지원(총 300만원)",
     "target": "(거주) 공고일 기준 세종시 거주(주민등록)된 자\r\n(연령) 19~39세(청년) 구직(미취업)자\r\n※ 관내 직업계고 졸업예정자",
     "amount": "월 50만원씩 최대 6개월 간 지원(총 300만원)\r\n※ 지원금 총액 300만원 한도 내에서 조기취업성공금(",
-    "how": "기타 온라인신청",
+    "how": "정부24온라인신청||기타 온라인신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128546&bnefType=all&svcId=569000000390",
     "amountWon": 3000000,
     "amountText": "월 50만 원 · 최대 6개월",

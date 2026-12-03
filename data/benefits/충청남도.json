@@ -1,30 +1,5 @@
 [
   {
-    "id": "644000000864",
-    "name": "2026년 하반기 충청남도 청년 주택임차보증금 이자 지원(2025년 선정자 대상)",
-    "org": "충청남도",
-    "summary": "충청남도 청년 주택임차보증금 이자 지원",
-    "target": "충청남도 청년 주택임차보증금 이자 지원 2025년 선정자",
-    "amount": "충청남도 청년 주택임차보증금 이자 지원사업 2025년 선정자를 대상으로 2026년 하반기분 이자 지원",
-    "how": "정부24온라인신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190223&bnefType=all&svcId=644000000864",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "충청남도 청년 주택임차보증금 이자 지원",
-    "who": "충청남도 청년 주택임차보증금 이자 지원 2025년 선정자",
-    "deadline": "2026-12-03",
-    "deadlineText": "2026.11.01~2026.12.03",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 40,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "451000000143",
     "name": "다자녀가정·임신부 바우처카드 발급",
     "org": "충청남도 보령시",

@@ -4265,33 +4265,6 @@
     }
   },
   {
-    "id": "320000000121",
-    "name": "국가보훈대상자 사망위로금",
-    "org": "서울특별시 관악구",
-    "summary": "(구)국가보훈대상자 사망위로금 지급, (시)국가유공자 사망조의금 지급",
-    "target": "- 지급대상: 보훈대상자 유족\r\n- 지급액: 20만원",
-    "amount": "○ (구)사망위로금 지급\r\n   - 관악구에 1년 이상 거주한 국가보훈대상자 사망시 유족에서 사망위로금 지급",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110223&bnefType=all&svcId=320000000121",
-    "amountWon": 200000,
-    "amountText": "20만 원",
-    "plain": "(구)국가보훈대상자 사망위로금 지급, (시)국가유공자 사망조의금 지급",
-    "who": "지급대상: 보훈대상자 유족",
-    "deadline": null,
-    "deadlineText": "사망 후 1년 이내 신청가능",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "관악구",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "국가보훈대상자"
-      ]
-    }
-  },
-  {
     "id": "302000000107",
     "name": "국가보훈대상자 사망위로금 지급",
     "org": "서울특별시 용산구",
@@ -22436,6 +22409,33 @@
         "JA0201"
       ],
       "need": []
+    }
+  },
+  {
+    "id": "304000000108",
+    "name": "첫돌(출산)축하금 지원",
+    "org": "서울특별시 광진구",
+    "summary": "2025. 1. 1.이후 출생아, 1년 뒤 첫돌축하금 신청.",
+    "target": "2025. 1. 1.이후 출생아로 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구 거주하고 있는 부모 또는 보호자",
+    "amount": "첫돌축하금 지원\r\n지원연령 : 2025. 1. 1.이후 출생아\r\n지원대상 : 출생일 포함하여 지원일까지 계속",
+    "how": "정부24온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001591&bnefType=all&svcId=304000000108",
+    "amountWon": 3000000,
+    "amountText": "300만 원",
+    "plain": "2025. 1. 1.이후 출생아, 1년 뒤 첫돌축하금 신청.",
+    "who": "2025",
+    "deadline": null,
+    "deadlineText": "출생일 기준 1년 경과 후 6개월 이내",
+    "field": "임신·출산",
+    "emoji": "🍼",
+    "sigungu": "광진구",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 44,
+      "income": null,
+      "need": [
+        "출산/입양"
+      ]
     }
   },
   {

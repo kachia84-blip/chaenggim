@@ -242,33 +242,6 @@
     }
   },
   {
-    "id": "337000000484",
-    "name": "연제구 면접사진 촬영비 지원",
-    "org": "부산광역시 연제구",
-    "summary": "구직활동을 하고 있는 주민의 면접사진 촬영비 지원",
-    "target": "○ 지원대상\r\n - 연령기준: 18세 이상 ~ 65세 미만(연나이 기준) \r\n - 거주기준: 신청일 기준 연제구에 6개월 이상",
-    "amount": "○ 지원대상\r\n - 연령기준: 18세 이상 ~ 65세 미만(연나이 기준)\r\n - 거주기준: 신청일 기준 연제",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2132621&bnefType=all&svcId=337000000484",
-    "amountWon": 30000,
-    "amountText": "3만 원",
-    "plain": "구직활동을 하고 있는 주민의 면접사진 촬영비 지원",
-    "who": "지원대상",
-    "deadline": "2026-12-16",
-    "deadlineText": "2026.01.01~2026.12.16",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "연제구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 64,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "335000000105",
     "name": "금정구 신입생 교복구입비 현금 지원",
     "org": "부산광역시 금정구",
