@@ -1,59 +1,5 @@
 [
   {
-    "id": "408000000557",
-    "name": "안성농특산물 택배비 지원",
-    "org": "경기도 안성시",
-    "summary": "관외 소비자에게 직접 배송되는 안성 농특산물에 대한 택배 물류비 지원",
-    "target": "○ 개별농가\r\n  - 관할주소 및 농산물 재배 농지가 안성시인 농가에서 재배한 1차 농산물\r\n  - 소비자에게 직거래로 배송한",
-    "amount": "○지원기준\r\n  - 택배 배송 1건당 3,000원 지원\r\n  - 택배비 8,000원 이상 시 2건으로 처리하",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109911&bnefType=all&svcId=408000000557",
-    "amountWon": 1500000,
-    "amountText": "연간 1,500천 원",
-    "plain": "관외 소비자에게 직접 배송되는 안성 농특산물에 대한 택배 물류비 지원",
-    "who": "개별농가",
-    "deadline": "2026-12-04",
-    "deadlineText": "2026-01-01 ~ 2026-12-04",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "안성시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "농업인"
-      ]
-    }
-  },
-  {
-    "id": "559000000429",
-    "name": "양주시 경기청년 역량강화 기회지원",
-    "org": "경기도 양주시",
-    "summary": "□ (신청방법) 잡아바 어플라이를 통한 신청\r\n□ (사업내용) 어학·자격증 응시료 지원",
-    "target": "양주시 거주 미취업 청년(19~39세)",
-    "amount": "□ (신청기간) 2026-05-11 09:00 ~ 2026-12-04 18:00\r\n※ 단, 예산 소진 시, ",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128517&bnefType=all&svcId=559000000429",
-    "amountWon": 68100000,
-    "amountText": "68,100천 원",
-    "plain": "(신청방법) 잡아바 어플라이를 통한 신청 (사업내용) 어학·자격증 응시료 지원",
-    "who": "양주시 거주 미취업 청년(19~39세)",
-    "deadline": "2026-12-04",
-    "deadlineText": "2026.05.11~2026.12.04",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "양주시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "560000000145",
     "name": "포천시 청년·신혼부부 공공임대주택 주거비 지원(월 임대료)(기 선정자 신청)",
     "org": "경기도 포천시",
@@ -317,33 +263,6 @@
       "income": null,
       "need": [
         "임산부"
-      ]
-    }
-  },
-  {
-    "id": "554000000209",
-    "name": "광주시 산후조리비 지원",
-    "org": "경기도 광주시",
-    "summary": "2027년 이후 출산 가정에 산후조리비 50만원을 광주사랑카드로 지원",
-    "target": "○ 기본지원: 2027년 1월 1일 이후 출산한 광주시 가정\r\n -영아의 출생일부터 신청일까지 계속하여 광주시에 주민등록이 되",
-    "amount": "○ 광주시 산후조리비 지원\r\n -광주시 출산가정 대상으로 2027년 1월 1일 이후 출산 1회에 대하여 산후",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191426&bnefType=all&svcId=554000000209",
-    "amountWon": 500000,
-    "amountText": "50만 원",
-    "plain": "2027년 이후 출산 가정에 산후조리비 50만원을 광주사랑카드로 지원",
-    "who": "기본지원: 2027년 1월 1일 이후 출산한 광주시 가정",
-    "deadline": "2047-12-31",
-    "deadlineText": "2027.01.01~2047.12.31",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "광주시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "출산/입양"
       ]
     }
   },
@@ -4552,20 +4471,47 @@
     }
   },
   {
+    "id": "554000000209",
+    "name": "광주시 산후조리비 지원",
+    "org": "경기도 광주시",
+    "summary": "2027년 이후 출산 가정에 산후조리비 50만원을 광주사랑카드로 지원",
+    "target": "○ 기본지원: 2027년 1월 1일 이후 출산한 광주시 가정\r\n -영아의 출생일부터 신청일까지 계속하여 광주시에 주민등록이 되",
+    "amount": "○ 광주시 산후조리비 지원\r\n -광주시 출산가정 대상으로 2027년 1월 1일 이후 출산 1회에 대하여 산후",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191426&bnefType=all&svcId=554000000209",
+    "amountWon": 500000,
+    "amountText": "50만 원",
+    "plain": "2027년 이후 출산 가정에 산후조리비 50만원을 광주사랑카드로 지원",
+    "who": "기본지원: 2027년 1월 1일 이후 출산한 광주시 가정",
+    "deadline": null,
+    "deadlineText": "2027년 1월 1일 ~",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "광주시",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "출산/입양"
+      ]
+    }
+  },
+  {
     "id": "554000000208",
     "name": "광주시 임신축하금 지원",
     "org": "경기도 광주시",
-    "summary": "관내 임산부에게 임신축하금을 임신 1회당 20만원(광주사랑카드:지역화폐) 지원",
-    "target": "○ 신청일 현재 광주시에 주민등록이 되어 있고 실제 거주하는 임산부\r\n○ 신청일 현재 결혼이민자로서 광주시에 외국인등록이 되어",
-    "amount": "○ 광주시 임신축하금 지원\r\n - 신청기간 : 임신확인 시~출산 전까지 \r\n - 지  원  액 : 임신 1회",
+    "summary": "2027.1.1 이후 임신확인한 관내 임산부에게  임신 1회당 20만원(광주사랑카드) 지원",
+    "target": "○ 기본지원: 2027년 1월 1일 이후 임신확인을 받은 광주시 임산부\r\n  -신청일 현재 광주시에 주민등록이 되어 있고 실제",
+    "amount": "○ 지  원  액 : 임신 1회당 20만원\r\n   \r\n○ 지급방식 : 광주사랑카드(지역화폐)로 지급\r\n\r\n○",
     "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191425&bnefType=all&svcId=554000000208",
     "amountWon": 200000,
     "amountText": "20만 원",
-    "plain": "관내 임산부에게 임신축하금을 임신 1회당 20만원(광주사랑카드:지역화폐) 지원",
-    "who": "신청일 현재 광주시에 주민등록이 되어 있고 실제 거주하는 임산부",
+    "plain": "2027.1.1 이후 임신확인한 관내 임산부에게 임신 1회당 20만원(광주사랑카드) 지원",
+    "who": "기본지원: 2027년 1월 1일 이후 임신확인을 받은 광주시 임산부",
     "deadline": null,
-    "deadlineText": "상시신청",
+    "deadlineText": "2027. 1. 1. 부터",
     "field": "임신·출산",
     "emoji": "🍼",
     "sigungu": "광주시",

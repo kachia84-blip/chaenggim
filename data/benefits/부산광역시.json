@@ -1,60 +1,5 @@
 [
   {
-    "id": "329000000109",
-    "name": "부산진구 교복구입비 지원",
-    "org": "부산광역시 부산진구",
-    "summary": "고등학교 신입생 교복구입비 지원",
-    "target": "○ 2026. 3. 1. 현재 부산진구에 주민등록이 되어있고 교복을 입는 고등학교, 타 시·도 소재 중학교 및 학교 이외의 교",
-    "amount": "○ 지원내용 : 2026. 3. 1. 기준 부산진구에 주민등록을 두고, 교복을 입는 고등학교 및 부산시 외 ",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006524&bnefType=all&svcId=329000000109",
-    "amountWon": 300000,
-    "amountText": "1인당 300,000 원",
-    "plain": "고등학교 신입생 교복구입비 지원",
-    "who": "2026",
-    "deadline": "2026-12-04",
-    "deadlineText": "2026.03.03~2026.12.04",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "부산진구",
-    "cond": {
-      "ageMin": 16,
-      "ageMax": 19,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
-    "id": "329000000113",
-    "name": "부산진구 초등학교 입학지원금 지원",
-    "org": "부산광역시 부산진구",
-    "summary": "〇 부산진구에 주민등록이 되어 있고, 초등학교에 입학하는 신입생 입학지원금 지원",
-    "target": "〇 입학일(2026. 3. 3.) 기준 부산진구에 주민등록이 되어 있고, 초등학교에 최초 입학하는 신입생",
-    "amount": "○ 지원대상 : 입학일(2026. 3. 3.) 기준 부산진구에 주민등록이 되어있고, 초등학교에 최초 입학하는",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2119403&bnefType=all&svcId=329000000113",
-    "amountWon": 300000,
-    "amountText": "300,000 원",
-    "plain": "〇 부산진구에 주민등록이 되어 있고, 초등학교에 입학하는 신입생 입학지원금 지원",
-    "who": "〇 입학일(2026",
-    "deadline": "2026-12-04",
-    "deadlineText": "2026.03.03~2026.12.04",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "부산진구",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 13,
-      "income": null,
-      "need": [
-        "초등학생"
-      ]
-    }
-  },
-  {
     "id": "340000000130",
     "name": "기장군 청년 면접수당 지원",
     "org": "부산광역시 기장군",
@@ -2781,33 +2726,6 @@
       "ageMax": 120,
       "income": null,
       "need": []
-    }
-  },
-  {
-    "id": "325000000103",
-    "name": "부산 중구 교복구입비 지원",
-    "org": "부산광역시 중구",
-    "summary": "고등학교 신입생 등에게 교복구입비 지원",
-    "target": "○ 기준일(2026.3.1.) 현재 중구 주민등록 되어있는 고등학교 입학생 등",
-    "amount": "* 대상자 1인당 1회, 30만원 지급\r\n- 신청인(부모 및 보호자) 통장사본 제출 필요\r\n\r\n○ 고등학교 ",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001748&bnefType=all&svcId=325000000103",
-    "amountWon": 300000,
-    "amountText": "30만 원",
-    "plain": "고등학교 신입생 등에게 교복구입비 지원",
-    "who": "기준일(2026.3.1.) 현재 중구 주민등록 되어있는 고등학교 입학생 등",
-    "deadline": null,
-    "deadlineText": "2026.3.3.~11.30.",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "중구",
-    "cond": {
-      "ageMin": 16,
-      "ageMax": 19,
-      "income": null,
-      "need": [
-        "고등학생"
-      ]
     }
   },
   {
