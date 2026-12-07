@@ -4368,7 +4368,7 @@
     "emoji": "💰",
     "sigungu": "여수시",
     "cond": {
-      "ageMin": 65,
+      "ageMin": 0,
       "ageMax": 120,
       "income": null,
       "need": [

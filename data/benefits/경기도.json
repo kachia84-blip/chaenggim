@@ -215,6 +215,31 @@
     }
   },
   {
+    "id": "402000000142",
+    "name": "취약계층 무료 독감 예방접종 서비스",
+    "org": "경기도 군포시",
+    "summary": "군포시 주민등록을 둔 50~64세 기초생활수급자, 15~64세 중증장애인에 무독감접종",
+    "target": "- 군포시에 주민등록을 둔 50~64세 기초생활수급자\r\n- 군포시에 주민등록을 둔 15~64세 중증 장애인(1~3급)",
+    "amount": "취약계층 무료독감 예방접종\r\n\r\n-대상 \r\n  1. 군포시에 주민등록을 둔 50~64세 기초생활수급자\r\n  ",
+    "how": "신청불필요",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169696&bnefType=all&svcId=402000000142",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "군포시 주민등록을 둔 50~64세 기초생활수급자, 15~64세 중증장애인에 무독감접종",
+    "who": "군포시에 주민등록을 둔 50~64세 기초생활수급자",
+    "deadline": "2027-04-30",
+    "deadlineText": "2026.10.15~2027.04.30",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "군포시",
+    "cond": {
+      "ageMin": 15,
+      "ageMax": 64,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "409000000160",
     "name": "김포시 백일해 예방접종 지원",
     "org": "경기도 김포시",
@@ -5532,33 +5557,6 @@
     "cond": {
       "ageMin": 10,
       "ageMax": 12,
-      "income": null,
-      "need": [
-        "초등학생"
-      ]
-    }
-  },
-  {
-    "id": "402000000123",
-    "name": "군포시 초등학교 입학축하금 지원",
-    "org": "경기도 군포시",
-    "summary": "입학일로부터 신청일 현재까지 군포시에 거주하는 초등 1학년 신입생 입학축하금 지급",
-    "target": "입학일(3. 3.)부터 신청일까지 군포시에 주민등록(외국인은 체류지등록)을 둔 초등학교 1학년 입학생(초‧중등교육법 상 학교 ",
-    "amount": "○ 지원대상: 입학일로부터 신청일 현재까지 군포시에 거주하는 초등학교(초‧중등교육법 상 학교 및 이와 유사한",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2110602&bnefType=all&svcId=402000000123",
-    "amountWon": 100000,
-    "amountText": "10만 원",
-    "plain": "입학일로부터 신청일 현재까지 군포시에 거주하는 초등 1학년 신입생 입학축하금 지급",
-    "who": "입학일(3",
-    "deadline": null,
-    "deadlineText": "2026. 3. 3. ~ 2026. 11. 30.",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "군포시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 13,
       "income": null,
       "need": [
         "초등학생"
@@ -21193,37 +21191,6 @@
         "JA0201"
       ],
       "need": []
-    }
-  },
-  {
-    "id": "402000000122",
-    "name": "저소득층 교육바우처 지원",
-    "org": "경기도 군포시",
-    "summary": "저소득층 학생수요에 맞는 각종 교과목 및 예체능, 평생교육 등 학원수강료및 도서비 지원",
-    "target": "- 군포시 주민등록이 되어 있는 초,중,고등학생\r\n- 국민기초생활수급자, 차상위계층, 한부모가족\r\n- 1세대 1명 지원, 전년",
-    "amount": "❍ 사업기간 : 2026. 1. ~ 12.\r\n  ❍ 대    상 : 300명 (초·중·고 각 100명)\r\n ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810367&bnefType=all&svcId=402000000122",
-    "amountWon": 432000000,
-    "amountText": "432백만 원",
-    "plain": "저소득층 학생수요에 맞는 각종 교과목 및 예체능, 평생교육 등 학원수강료및 도서비 지원",
-    "who": "군포시 주민등록이 되어 있는 초",
-    "deadline": null,
-    "deadlineText": "2026.1.2. ~ 2026. 1. 9.",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "군포시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 19,
-      "income": [
-        "JA0201"
-      ],
-      "need": [
-        "초등학생",
-        "중학생",
-        "고등학생"
-      ]
     }
   },
   {

@@ -6,7 +6,7 @@
     "summary": "세종시 거주 19세 이상 장애인 대상으로 평생교육이용권 지원(1인 연간 35만원)",
     "target": "○ (신청자격) 신청일 기준 주민등록상 주소지가 세종시에 있는 19세 이상 성인 중 등록장애인\r\n     ※ 기초생활수급자, ",
     "amount": "○ (신청자격) 신청일 기준 세종시에 주민등록상 주소지를 두고있는 19세 이상 등록장애인(2007년 12월 ",
-    "how": "직접입력",
+    "how": "방문신청||직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122102&bnefType=all&svcId=569000000384",
     "amountWon": 350000,
     "amountText": "1인당 연간 35만 원",

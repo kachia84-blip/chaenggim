@@ -3101,33 +3101,6 @@
     }
   },
   {
-    "id": "650000001132",
-    "name": "제주특별자치도 산후조리비 지원",
-    "org": "제주특별자치도",
-    "summary": "출산 후 도내 산후조리원을 이용한 경우 지출한 금액의 최대 40만원 이내 지원",
-    "target": "○ 「제주특별자치도 산후조리비 지원 조례」 제7조(지원대상)의 각 호의 요건을 모두 충족하는 자\r\n  1. 부 또는 모가 영아",
-    "amount": "출산 후 제주특별자치도내 산후조리원을 이용한 경우 지출한 금액의 최대 40만원 이내 지원",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2154326&bnefType=all&svcId=650000001132",
-    "amountWon": 400000,
-    "amountText": "최대 40만 원",
-    "plain": "출산 후 도내 산후조리원을 이용한 경우 지출한 금액의 최대 40만원 이내 지원",
-    "who": "「제주특별자치도 산후조리비 지원 조례」 제7조(지원대상)의 각 호의 요건을 모두 충족하는 자",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "출산/입양"
-      ]
-    }
-  },
-  {
     "id": "650000001139",
     "name": "제주특별자치도 손주돌봄수당 지원",
     "org": "제주특별자치도",
@@ -3260,58 +3233,6 @@
       "income": null,
       "need": [
         "출산/입양"
-      ]
-    }
-  },
-  {
-    "id": "650000001095",
-    "name": "제주특별자치도 학자금 대출 신용회복 지원",
-    "org": "제주특별자치도",
-    "summary": "신용유의자 해제를 위한 분할상환 약정 체결  시 필요한 초입금(채무금액의 10%)지원",
-    "target": "○ 신청일 기준 6개월 이전부터 제주도에 주민등록이 되어 있는 19세~39세 청년으로 한국장학재단 학자금 대출로 한국신용정보원",
-    "amount": "○ 한국장학재단과의 분할상환약정체결을 위한 초입금(채무금액의 10%) 지원\r\n○ 초입금 지원으로 완제 여부와",
-    "how": "정부24온라인신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121707&bnefType=all&svcId=650000001095",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "신용유의자 해제를 위한 분할상환 약정 체결 시 필요한 초입금(채무금액의 10%)지원",
-    "who": "신청일 기준 6개월 이전부터 제주도에 주민등록이 되어 있는 19세~39세 청년으로 한국장학재단 학자금 대출로",
-    "deadline": null,
-    "deadlineText": "접수기관 별 상이",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "650000000259",
-    "name": "제주특별자치도 학자금 대출이자 지원",
-    "org": "제주특별자치도",
-    "summary": "대학(원)생 및 졸업생 학자금 대출이자 지원",
-    "target": "ㅇ 지원대상\r\n  - 공고일 기준 국내 대학(원)* 재학 중이거나 휴학 중인 자\r\n  - 공고일 기준 국내 대학(원)* 졸업자",
-    "amount": "<2026년 제주특별자치도 하반기 학자금 대출이자 지원사업>\r\n - 2010년 이후부터 한국장학재단을 통해 ",
-    "how": "직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002534&bnefType=all&svcId=650000000259",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "대학(원)생 및 졸업생 학자금 대출이자 지원",
-    "who": "ㅇ 지원대상",
-    "deadline": null,
-    "deadlineText": "상반기: 1~4월, 하반기: 7~9월",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 40,
-      "income": null,
-      "need": [
-        "대학생"
       ]
     }
   },
