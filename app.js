@@ -1695,7 +1695,8 @@ sheet.addEventListener("close", () => {
   (sheetOpener?.isConnected ? sheetOpener : fallback)?.focus({ preventScroll: true });
   sheetOpener = null;
 });
-sheet.addEventListener("click", event => {
+// 바깥 누르기 닫기는 closedby="any"가 맡고, 이를 모르는 브라우저에서만 직접 닫는다.
+if (!("closedBy" in HTMLDialogElement.prototype)) sheet.addEventListener("click", event => {
   if (event.target !== sheet) return;
   const bounds = sheet.getBoundingClientRect();
   if (event.clientX < bounds.left || event.clientX > bounds.right || event.clientY < bounds.top) sheet.close();
