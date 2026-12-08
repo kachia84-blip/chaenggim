@@ -2605,7 +2605,7 @@
     "summary": "부산광역시 강서구 입학 및 학습지원비 지원",
     "target": "○ 지원대상 : 2026. 3. 3. 현재 강서구에 주민등록이 되어있는 초·중·고등학생 및 교육활동 중인 18세 이하 학교 밖",
     "amount": "<부산 강서구 입학 및 학습지원비 지원>\r\n\r\n  ○ 지원개요\r\n    - 지원금액 : (초·중 1학년) 1",
-    "how": "정부24온라인신청||직접입력",
+    "how": "직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124002&bnefType=all&svcId=336000000280",
     "amountWon": 400000,
     "amountText": "400,000 원",
@@ -2619,31 +2619,6 @@
     "cond": {
       "ageMin": 0,
       "ageMax": 19,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "626000000623",
-    "name": "부산 공공예식장 작은 결혼식 지원",
-    "org": "부산광역시",
-    "summary": "검소한 결혼식 문화 확산과 공공예식장 활성화를 위해 <공공예식장 작은결혼식 지원사업> 추진",
-    "target": "ㅇ (지원대상) 공공예식장에서 예식을 올리는 예비부부 20쌍\r\n  - 예비부부 중 1명 이상이 부산광역시에 주민등록을 둔 자\r",
-    "amount": "ㅇ (지원금액) 1쌍당 최대 100만원 이내 - 결혼 예식 관련 부대비용 실비지원\r\n             ",
-    "how": "정부24온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2131316&bnefType=all&svcId=626000000623",
-    "amountWon": 1000000,
-    "amountText": "최대 100만 원",
-    "plain": "검소한 결혼식 문화 확산과 공공예식장 활성화를 위해 <공공예식장 작은결혼식 지원사업> 추진",
-    "who": "ㅇ (지원대상) 공공예식장에서 예식을 올리는 예비부부 20쌍",
-    "deadline": null,
-    "deadlineText": "2026년 1월~(예산 범위 내)",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 54,
       "income": null,
       "need": []
     }

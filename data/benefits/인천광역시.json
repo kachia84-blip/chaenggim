@@ -662,6 +662,35 @@
     }
   },
   {
+    "id": "628000000782",
+    "name": "[인천](보건복지부)영유아 발달 정밀검사비 지원",
+    "org": "인천광역시",
+    "summary": "영유아 건강검진 발달평가 결과 ‘심화평가 권고’ 대상자에 대한 발달 정밀검사비 지원",
+    "target": "영유아 건강검진 발달평가 결과 '심화평가 권고' 판정자",
+    "amount": "[지원내용]\r\n영유아 발달평가 결과 '심화평가 권고' 대상자에 대한 발달 정밀검사비 지원\r\n[지원금액]\r\n-",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192121&bnefType=all&svcId=628000000782",
+    "amountWon": 400000,
+    "amountText": "최대 40만 원",
+    "plain": "영유아 건강검진 발달평가 결과 ‘심화평가 권고’ 대상자에 대한 발달 정밀검사비 지원",
+    "who": "영유아 건강검진 발달평가 결과 '심화평가 권고' 판정자",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "임신·출산",
+    "emoji": "🍼",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 5,
+      "income": [
+        "JA0201",
+        "JA0202",
+        "JA0203"
+      ],
+      "need": []
+    }
+  },
+  {
     "id": "352000000119",
     "name": "★[연수구] 산모·신생아 건강관리서비스 본인부담금 지원 신청",
     "org": "인천광역시 연수구",
