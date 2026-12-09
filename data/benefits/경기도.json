@@ -319,58 +319,6 @@
     }
   },
   {
-    "id": "374000000573",
-    "name": "(수원시 권선구) 임산부 및 예비·신혼부부 검사 지원",
-    "org": "경기도 수원시",
-    "summary": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "target": "○ 결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상 주소지가 수원시",
-    "amount": "○ 검사내용 : 흉부 X-ray, 일반혈액(CBC,신장기능,간기능,공복혈당), 소변 당/단백/PH/잠혈, B",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165319&bnefType=all&svcId=374000000573",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "who": "결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 55,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "374000000577",
-    "name": "(수원시 권선구) 임산부 우울 선별검사 지원",
-    "org": "경기도 수원시",
-    "summary": "○ 임산부의 산전, 산후 우울 선별검사 및 상담",
-    "target": "○ 보건소 등록 임산부",
-    "amount": "○ 임산부 우울 선별검사 지원 \r\n  - 대상: 관내 보건소에 등록된 임산부 \r\n  - 내용: 임산부 우울 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165324&bnefType=all&svcId=374000000577",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "임산부의 산전, 산후 우울 선별검사 및 상담",
-    "who": "보건소 등록 임산부",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 15,
-      "ageMax": 49,
-      "income": null,
-      "need": [
-        "임산부"
-      ]
-    }
-  },
-  {
     "id": "374000000592",
     "name": "(수원시 영통구) 아토피·천식 예방관리 서비스",
     "org": "경기도 수원시",
@@ -429,58 +377,6 @@
     }
   },
   {
-    "id": "374000000575",
-    "name": "(수원시 영통구) 임산부 및 예비·신혼부부 검사 지원",
-    "org": "경기도 수원시",
-    "summary": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "target": "○ 결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상 주소지가 수원시",
-    "amount": "○ 검사내용 : 흉부 X-ray, 일반혈액(CBC,신장기능,간기능,공복혈당), 소변 당/단백/PH/잠혈, B",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165322&bnefType=all&svcId=374000000575",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "who": "결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 55,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "374000000579",
-    "name": "(수원시 영통구) 임산부 우울 선별검사 지원",
-    "org": "경기도 수원시",
-    "summary": "○ 임산부의 산전, 산후 우울 선별검사 및 상담 연계",
-    "target": "○ 보건소 등록 임산부",
-    "amount": "○ 임산부 우울 선별검사 지원 \r\n  - 대상: 관내 보건소에 등록된 임산부 \r\n  - 내용: 임산부 우울 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165326&bnefType=all&svcId=374000000579",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "임산부의 산전, 산후 우울 선별검사 및 상담 연계",
-    "who": "보건소 등록 임산부",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 15,
-      "ageMax": 49,
-      "income": null,
-      "need": [
-        "임산부"
-      ]
-    }
-  },
-  {
     "id": "374000000565",
     "name": "(수원시 장안구) 유축기 대여 지원 서비스",
     "org": "경기도 수원시",
@@ -501,58 +397,6 @@
     "cond": {
       "ageMin": 18,
       "ageMax": 48,
-      "income": null,
-      "need": [
-        "출산/입양"
-      ]
-    }
-  },
-  {
-    "id": "374000000572",
-    "name": "(수원시 장안구) 임산부 및 예비·신혼부부 검사 지원",
-    "org": "경기도 수원시",
-    "summary": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "target": "○ 결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상 주소지가 수원시",
-    "amount": "○ 검사내용 : 흉부 X-ray, 일반혈액(CBC,신장기능,간기능,공복혈당), 소변 당/단백/PH/잠혈, B",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165318&bnefType=all&svcId=374000000572",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "who": "결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 55,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "374000000576",
-    "name": "(수원시 장안구) 임산부 우울 선별검사 지원",
-    "org": "경기도 수원시",
-    "summary": "○ 임산부의 산전, 산후 우울 선별검사 및 상담",
-    "target": "○ 보건소 등록 임산부",
-    "amount": "○ 임산부 우울 선별검사 지원 \r\n  - 대상: 관내 보건소에 등록된 임산부 \r\n  - 내용: 임산부 우울 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165323&bnefType=all&svcId=374000000576",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "임산부의 산전, 산후 우울 선별검사 및 상담",
-    "who": "보건소 등록 임산부",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 15,
-      "ageMax": 49,
       "income": null,
       "need": [
         "출산/입양"
@@ -584,86 +428,6 @@
       "need": [
         "출산/입양"
       ]
-    }
-  },
-  {
-    "id": "374000000574",
-    "name": "(수원시 팔달구) 임산부 및 예비·신혼부부 검사 지원",
-    "org": "경기도 수원시",
-    "summary": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "target": "○ 결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상 주소지가 수원시",
-    "amount": "○ 검사내용 : 흉부 X-ray, 일반혈액(CBC,신장기능,간기능,공복혈당), 소변 당/단백/PH/잠혈, B",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165321&bnefType=all&svcId=374000000574",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "수원시에 거주하는 예비·신혼부부부터 임산부까지 기본검사를 지원하는 서비스",
-    "who": "결혼예정자 및 신혼부부로 첫 자녀가 없고 혼인신고일로부터 3년 이내인 부부(신청인 중 1인 이상 주민등록상",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 55,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "374000000578",
-    "name": "(수원시 팔달구) 임산부 우울 선별검사 지원",
-    "org": "경기도 수원시",
-    "summary": "○ 임산부의 산전, 산후 우울 선별검사 및 상담",
-    "target": "○ 보건소 등록 임산부",
-    "amount": "○ 임산부 우울 선별검사 지원 \r\n  - 대상: 관내 보건소에 등록된 임산부 \r\n  - 내용: 임산부 우울 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2165325&bnefType=all&svcId=374000000578",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "임산부의 산전, 산후 우울 선별검사 및 상담",
-    "who": "보건소 등록 임산부",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 49,
-      "income": null,
-      "need": [
-        "임산부"
-      ]
-    }
-  },
-  {
-    "id": "374000000563",
-    "name": "(수원시) 가사홈서비스",
-    "org": "경기도 수원시",
-    "summary": "사회취약계층 가정에 전기, 배관, 소규모 집수리 등 주거환경 개선",
-    "target": "○ 지원대상 : 기초생활수급자, 차상위 계층, 저소득 홀몸 노인, 네자녀 이상 가구",
-    "amount": "○ 전기설비 분야\r\n  ⦁ 전구·콘센트·스위치·안정기 교체, 전기선 연결 등\r\n○ 전자기기 분야\r\n  ⦁ 가",
-    "how": "직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2161857&bnefType=all&svcId=374000000563",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "사회취약계층 가정에 전기, 배관, 소규모 집수리 등 주거환경 개선",
-    "who": "지원대상 : 기초생활수급자",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201",
-        "JA0202"
-      ],
-      "need": []
     }
   },
   {
@@ -718,60 +482,6 @@
         "JA0201"
       ],
       "need": []
-    }
-  },
-  {
-    "id": "374000000595",
-    "name": "(수원시) 어학·자격시험 응시료 지원",
-    "org": "경기도 수원시",
-    "summary": "수원시에 거주하는 취업준비 청년 (19세 ~ 39세)에게 어학, 자격시험 응시료 지원",
-    "target": "수원시에 거주하는 19세 ~ 39세인 취업준비 청년",
-    "amount": "수원시에 거주하는 취업준비 청년 (19세 ~ 39세)에게 어학, 자격시험 응시료 지원",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170143&bnefType=all&svcId=374000000595",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "수원시에 거주하는 취업준비 청년 (19세 ~ 39세)에게 어학, 자격시험 응시료 지원",
-    "who": "수원시에 거주하는 19세 ~ 39세인 취업준비 청년",
-    "deadline": null,
-    "deadlineText": "2026. 5. 11.(월) ~ 12. 4.(금)",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
-    "id": "374000000594",
-    "name": "(수원시) 청나래",
-    "org": "경기도 수원시",
-    "summary": "취업 면접 예정인 19세 ~ 39세 수원시 청년에게 정장을 무료로 대여해 드립니다.",
-    "target": "수원시에 거주하는 취업 면접 예정인 19 ~ 39세 청년\r\n※ 모의면접, 대학(원) 진학 면접, 교육 참석, 체험형 인턴 등 ",
-    "amount": "취업 면접 예정인 19세 ~ 39세 수원시 청년에게 정장을 무료로 대여해 드립니다.",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170142&bnefType=all&svcId=374000000594",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "취업 면접 예정인 19세 ~ 39세 수원시 청년에게 정장을 무료로 대여해 드립니다.",
-    "who": "수원시에 거주하는 취업 면접 예정인 19 ~ 39세 청년",
-    "deadline": null,
-    "deadlineText": "2026. 2. 2. ~ 12. 4. (예산 한도 내)",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
     }
   },
   {
@@ -13036,14 +12746,14 @@
     "name": "아이좋아 행복꾸러미 지원",
     "org": "경기도 안양시",
     "summary": "출생아를 위해 육아용품 지원",
-    "target": "○ 안양시에 태어나는 모든 출생아",
+    "target": "○ 안양시에 태어나는 모든 출생아(2026년도 출생아)",
     "amount": "○ 부모 중 한명이 안양시에 주소를 두고 안양시에 출생신고 하는 모든 가정에 20~40만원 상당의 육아용품을",
     "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000520&bnefType=all&svcId=383000000103",
     "amountWon": 400000,
     "amountText": "40만 원 상당",
     "plain": "출생아를 위해 육아용품 지원",
-    "who": "안양시에 태어나는 모든 출생아",
+    "who": "안양시에 태어나는 모든 출생아(2026년도 출생아)",
     "deadline": null,
     "deadlineText": "출산예정일 30일 전부터, 출생신고 시",
     "field": "임신·출산",

@@ -5505,33 +5505,6 @@
     }
   },
   {
-    "id": "627000000136",
-    "name": "청년희망적금",
-    "org": "대구광역시",
-    "summary": "지원금 지급조건을 갖춘 청년에게 최대 120만원 지급",
-    "target": "○ 2025년 모집내용 (2026년 지원완료 예정)\r\n - 대구시 주소 19세~39세 근로(고용보험 가입) 청년\r\n - (본인",
-    "amount": "청년 근로유지 및 120만원(적금적립 기간내 8개월 이상 근로, 10만원 x 12개월) 저축 시 120만원 ",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003734&bnefType=all&svcId=627000000136",
-    "amountWon": 1200000,
-    "amountText": "120만 원",
-    "plain": "지원금 지급조건을 갖춘 청년에게 최대 120만원 지급",
-    "who": "2025년 모집내용 (2026년 지원완료 예정)",
-    "deadline": null,
-    "deadlineText": "연1회, 신청시기는 4월~6월 사이",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 34,
-      "income": null,
-      "need": [
-        "근로자/직장인"
-      ]
-    }
-  },
-  {
     "id": "O00075000001",
     "name": "청소년 심리상담",
     "org": "대구광역시행복진흥사회서비스원",

@@ -162,33 +162,6 @@
     }
   },
   {
-    "id": "569000000350",
-    "name": "국민임대주택 공동전기료 지원",
-    "org": "세종특별자치시",
-    "summary": "국민임대주택에 거주하는 수급자 가구에 공동전기료 지원",
-    "target": "○ 국민임대주택에 거주하는 수급자 가구",
-    "amount": "○ 국민임대주택에 거주하는 수급자 가구에 공동전기료 지원",
-    "how": "신청불필요",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004090&bnefType=all&svcId=569000000350",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "국민임대주택에 거주하는 수급자 가구에 공동전기료 지원",
-    "who": "국민임대주택에 거주하는 수급자 가구",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보호·돌봄",
-    "emoji": "🤝",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201"
-      ],
-      "need": []
-    }
-  },
-  {
     "id": "O00088400012",
     "name": "긴급복지지원 장학금",
     "org": "재단법인세종특별자치시인재육성평생교육진흥원",

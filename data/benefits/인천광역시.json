@@ -668,7 +668,7 @@
     "summary": "영유아 건강검진 발달평가 결과 ‘심화평가 권고’ 대상자에 대한 발달 정밀검사비 지원",
     "target": "영유아 건강검진 발달평가 결과 '심화평가 권고' 판정자",
     "amount": "[지원내용]\r\n영유아 발달평가 결과 '심화평가 권고' 대상자에 대한 발달 정밀검사비 지원\r\n[지원금액]\r\n-",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192121&bnefType=all&svcId=628000000782",
     "amountWon": 400000,
     "amountText": "최대 40만 원",
