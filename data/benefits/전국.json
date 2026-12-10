@@ -1,32 +1,5 @@
 [
   {
-    "id": "119200000044",
-    "name": "수산경영인회생자금",
-    "org": "해양수산부",
-    "summary": "어려움에 빠진 어업경영체를 대상으로 수산경영회생자금 지원",
-    "target": "○ 어업경영체(어업인, 어업법인 등)",
-    "amount": "○ 수산업경영회생자금 지원(5년 거치, 7년 균분 상환/ 융자금리 1%)\r\n -  지원대상자금: 상환기일이 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=518656&bnefType=all&svcId=119200000044",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "어려움에 빠진 어업경영체를 대상으로 수산경영회생자금 지원",
-    "who": "어업경영체(어업인",
-    "deadline": "2026-12-10",
-    "deadlineText": "2026.1.1.~2026.12.10.",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "어업인"
-      ]
-    }
-  },
-  {
     "id": "B55252100002",
     "name": "발전소 주변지역 장학금 지원(신서천)",
     "org": "한국중부발전(주)",

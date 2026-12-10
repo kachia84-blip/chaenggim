@@ -1,30 +1,5 @@
 [
   {
-    "id": "510000000122",
-    "name": "가정위탁아동 양육보조금 지원",
-    "org": "경상북도 영천시",
-    "summary": "가정위탁아동  지원",
-    "target": "○ 만18세미만 가정위탁아동 및 만24세미만 보호연장 아동 포함",
-    "amount": "○ 가정위탁아동 양육보조금\r\n  - 사업기간: 2026.1.~12 \r\n  - 지원대상: 보호를 필요로 하는 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=806392&bnefType=all&svcId=510000000122",
-    "amountWon": 4800000,
-    "amountText": "월 40만 원",
-    "plain": "가정위탁아동 지원",
-    "who": "만18세미만 가정위탁아동 및 만24세미만 보호연장 아동 포함",
-    "deadline": "2026-12-10",
-    "deadlineText": "2026-01-01~2026-12-10",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "영천시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 17,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "502000000216",
     "name": "중·고등학교 신입생 교복 지원",
     "org": "경상북도 포항시",
@@ -1214,7 +1189,7 @@
     "summary": "○ 경상북도  주소를 둔 35세 이상 산모의 임신 기간 중 외래 진료 및 검사비 지원",
     "target": "* 허위 내용 및 부정한 방법으로 보조금을 신청하고 지원받은 경우, 지원된 보조금은 「지방자치단체 보조금 관리에 관한 법률」및",
     "amount": "○ 지원내용 : 임신 기간 중 외래 진료 및 검사비 지원 \r\n                *진료 및 검사일 ",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2144118&bnefType=all&svcId=647000000186",
     "amountWon": 500000,
     "amountText": "최대 50만 원",

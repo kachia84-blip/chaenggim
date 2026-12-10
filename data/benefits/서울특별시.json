@@ -13807,6 +13807,33 @@
     }
   },
   {
+    "id": "311000000115",
+    "name": "어르신 보행보조차 지원",
+    "org": "서울특별시 은평구",
+    "summary": "복지용구를 지원 받지 못하는 거동이 불편한 취약계층 어르신께 보행보조차를 지원하여 활기찬",
+    "target": "○ 만65세 이상 생계·의료급여수급권자 또는 차상위계층\r\n○ 대상판정 기준(※ 아래 순서에 의함)\r\n    1. 장기요양등급외",
+    "amount": "복지용구를 지원 받지 못하는 거동이 불편한 취약계층 어르신께 보행보조차를 지원하여 활기찬 노후생활 및 사회참",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004799&bnefType=all&svcId=311000000115",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "복지용구를 지원 받지 못하는 거동이 불편한 취약계층 어르신께 보행보조차를 지원하여 활기찬",
+    "who": "만65세 이상 생계·의료급여수급권자 또는 차상위계층",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "은평구",
+    "cond": {
+      "ageMin": 65,
+      "ageMax": 120,
+      "income": [
+        "JA0201"
+      ],
+      "need": []
+    }
+  },
+  {
     "id": "312000000112",
     "name": "어르신 생일축하 및 저소득 국민건강보험료 지원",
     "org": "서울특별시 서대문구",

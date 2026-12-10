@@ -5541,31 +5541,6 @@
     }
   },
   {
-    "id": "536000000603",
-    "name": "밀양시 시민안전보험",
-    "org": "경상남도 밀양시",
-    "summary": "보장항목에 포함된 재난이나 각종 사고로 피해 발생 시, 자치단체가 제공하는 손해배상 보험",
-    "target": "밀양시에 주민등록을 둔 모든 시민(등록외국인 포함)",
-    "amount": "시민이 자연재해(일사병, 열사병, 저체온증 포함)로 사망한 경우(만 15세미만자 제외) 2000만원\r\n시민이",
-    "how": "방문신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128462&bnefType=all&svcId=536000000603",
-    "amountWon": 20000000,
-    "amountText": "2000만 원",
-    "plain": "보장항목에 포함된 재난이나 각종 사고로 피해 발생 시, 자치단체가 제공하는 손해배상 보험",
-    "who": "밀양시에 주민등록을 둔 모든 시민(등록외국인 포함)",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "밀양시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "536000000610",
     "name": "밀양시 임신지원금 지급",
     "org": "경상남도 밀양시",
@@ -12349,7 +12324,7 @@
     "summary": "전입세대에 전입축하기념품 지원",
     "target": "○ 전입일 기준 2년이상 다른 시군구에 주민등록을 두고 있다가 3개월이상 군내에 정착하기 위하여 전입하는 세대",
     "amount": "○ 전입축하기념품 2만원 상당 지원",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000097&bnefType=all&svcId=547000000101",
     "amountWon": 20000,
     "amountText": "2만 원 상당",
@@ -12563,7 +12538,7 @@
     "summary": "전입세대 구분없이 1인당 전입 정착지원",
     "target": "○ 전입일 기준 2년이상 다른 시군구에 주민등록을 두고 있다가 3개월이상 군내에 정착하기 위하여 전입하는 세대",
     "amount": "○ 전입정착금 1인당 50만원 지원",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005220&bnefType=all&svcId=547000000132",
     "amountWon": 500000,
     "amountText": "1인당 50만 원",
@@ -14303,33 +14278,6 @@
     }
   },
   {
-    "id": "536000000606",
-    "name": "출산 축하용품 지급",
-    "org": "경상남도 밀양시",
-    "summary": "콧물흡입기. 굿바비 인형 지급",
-    "target": "밀양시 출생자",
-    "amount": "맞춤형 출산 축하 용품 지급 서비스 제공\r\n  - 콧물흡입기. 굿바비 인형 지급",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2141222&bnefType=all&svcId=536000000606",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "콧물흡입기. 굿바비 인형 지급",
-    "who": "밀양시 출생자",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "밀양시",
-    "cond": {
-      "ageMin": 15,
-      "ageMax": 49,
-      "income": null,
-      "need": [
-        "출산/입양"
-      ]
-    }
-  },
-  {
     "id": "541000000113",
     "name": "출산장려 지원",
     "org": "경상남도 창녕군",
@@ -14525,7 +14473,7 @@
     "summary": "출산부모에게 출산축하금 지원",
     "target": "○ 출생아와 부 또는 모가 군에 3개월 이상 주민등록을 두고 거주하면서, 출산일로부터 1년 이내에 신청",
     "amount": "○ 출산축하금 2,000만원\r\n  - 0세: 200만원, 출생 후 6개월 지난 후 지급\r\n  - 1세~6세:",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001174&bnefType=all&svcId=547000000117",
     "amountWon": 20000000,
     "amountText": "2,000만 원",

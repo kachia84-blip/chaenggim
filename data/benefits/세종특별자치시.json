@@ -770,31 +770,6 @@
     }
   },
   {
-    "id": "569000000402",
-    "name": "세종형 쉐어하우스 청년임대주택 보급",
-    "org": "세종특별자치시",
-    "summary": "저소득 청년에게 저렴한 임대 주택을 공급하여 청년 주거 복지 향상",
-    "target": "○ 입주자 모집 공고일 현재 무주택자인 미혼 청년으로서 소득 및 자산 기준을 충족\r\n \r\n① 대학생(입학·복학 예정자 포함) ",
-    "amount": "○ 입주 순위에 따라 시중 시세의 30∼50% 수준의 임대 조건으로 공급\r\n\r\n - 1순위 : 시중 시세의 ",
-    "how": "방문신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2159281&bnefType=all&svcId=569000000402",
-    "amountWon": 3000000,
-    "amountText": "300만 원",
-    "plain": "저소득 청년에게 저렴한 임대 주택을 공급하여 청년 주거 복지 향상",
-    "who": "입주자 모집 공고일 현재 무주택자인 미혼 청년으로서 소득 및 자산 기준을 충족",
-    "deadline": null,
-    "deadlineText": "수시(입주 잔여세대 감소 시)",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "569000000401",
     "name": "신혼부부, 초기임신부 건강검진",
     "org": "세종특별자치시",

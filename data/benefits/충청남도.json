@@ -7129,7 +7129,7 @@
     "summary": "산모에게 산모신생아 건강관리 서비스 본인부담금 지원(최대 90%)",
     "target": "○ 산모신생아 건강관리지원 서비스 이용 출산가정 중 산모가 출산일 이전 관내(홍성군)에 6개월 이상 거주한 가정",
     "amount": "○ 출산(예정)일 기준 6개월 이상(180일) 홍성군에 주소를 둔 산모의 산후도우미 서비스 이용 본인부담금(",
-    "how": "기타 온라인신청||방문신청",
+    "how": "정부24온라인신청||기타 온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005887&bnefType=all&svcId=460000000150",
     "amountWon": 5000,
     "amountText": "5,000 원",
