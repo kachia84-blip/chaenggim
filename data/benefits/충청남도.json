@@ -9005,6 +9005,33 @@
     }
   },
   {
+    "id": "452000000308",
+    "name": "아산시 취업 자격증 응시료 지원",
+    "org": "충청남도 아산시",
+    "summary": "19~64세 미취업자 자격증 응시료 지원",
+    "target": "- 지원대상 : 아래 요건을 모두 충족하는 자\r\n\r\n   1) 연  령 : 신청일 기준 만19~ 64세(미취업자) \r\n   2",
+    "amount": "○ 응시료 지원 시험 종류\r\n\r\n- 어학 : TOEIC, TOEFL, IELTS, TEPS, G-TELP 등",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121506&bnefType=all&svcId=452000000308",
+    "amountWon": 100000,
+    "amountText": "10만 원",
+    "plain": "19~64세 미취업자 자격증 응시료 지원",
+    "who": "지원대상 : 아래 요건을 모두 충족하는 자",
+    "deadline": null,
+    "deadlineText": "예산 소진시까지",
+    "field": "고용·창업",
+    "emoji": "💼",
+    "sigungu": "아산시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 64,
+      "income": null,
+      "need": [
+        "구직자/실업자"
+      ]
+    }
+  },
+  {
     "id": "462000000338",
     "name": "아이돌봄 본인부담금 추가지원",
     "org": "충청남도 태안군",
@@ -12834,7 +12861,7 @@
     "summary": "○ 3만원 상품권 지원\r\n○ 태극기 1세트 지원",
     "target": "○ 다른 시군구에서 홍성군으로 최초 전입한 세대의 세대주",
     "amount": "○ 3만원 상품권 지원\r\n○ 태극기 1세트 지원",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809951&bnefType=all&svcId=460000000164",
     "amountWon": 30000,
     "amountText": "3만 원",

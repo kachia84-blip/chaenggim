@@ -1,32 +1,5 @@
 [
   {
-    "id": "313000000127",
-    "name": "(마포구)청년 취업준비 비용 지원사업",
-    "org": "서울특별시 마포구",
-    "summary": "1인당 최대 10만원",
-    "target": "○ 신청대상: 19세~39세 청년 중 아래 요건 모두 충족하는 자\r\n  - 연령 : 신청일 기준 19세 ~ 39세 이하\r\n  ",
-    "amount": "○ 지원내용: 1인당 최대 10만원\r\n  – 자격시험 응시비용 및 면접 헤어·메이크업 비용 최대 10만원 이",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128502&bnefType=all&svcId=313000000127",
-    "amountWon": 100000,
-    "amountText": "1인당 최대 10만 원",
-    "plain": "1인당 최대 10만원",
-    "who": "신청대상: 19세~39세 청년 중 아래 요건 모두 충족하는 자",
-    "deadline": "2026-12-11",
-    "deadlineText": "2026.02.02~2026.12.11",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "마포구",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 34,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "313000000155",
     "name": "(마포구)청년 면접정장 대여사업",
     "org": "서울특별시 마포구",

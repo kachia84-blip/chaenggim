@@ -1,34 +1,5 @@
 [
   {
-    "id": "B55252100002",
-    "name": "발전소 주변지역 장학금 지원(신서천)",
-    "org": "한국중부발전(주)",
-    "summary": "발전소주변지역 학생에게 장학금 지급(성적우수 및 취약계층)",
-    "target": "충남 서천군 서면 주민 또는 주민의 자녀 대상 취약계층 및 성적우수학생",
-    "amount": "○ 발전소주변지역 지역주민 또는 지역주민 자녀 대상 장학금 지원",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001294&bnefType=all&svcId=B55252100002",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "발전소주변지역 학생에게 장학금 지급(성적우수 및 취약계층)",
-    "who": "충남 서천군 서면 주민 또는 주민의 자녀 대상 취약계층 및 성적우수학생",
-    "deadline": "2026-12-11",
-    "deadlineText": "2026-11-23 ~ 2026-12-11",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "초등학생",
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
     "id": "B41000200008",
     "name": "고효율 LED 지원",
     "org": "한국전력공사",

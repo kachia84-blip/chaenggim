@@ -1,33 +1,5 @@
 [
   {
-    "id": "641000000129",
-    "name": "경기도민 중고등 신입생 교복비 지원(대안교육기관, 다른 시도)",
-    "org": "경기도",
-    "summary": "입(전)학일 당시 경기도민으로, 대안교육기관 혹은 타시도 학교 입(전)학생에게 교복비 지원",
-    "target": "입(전)학일 기준 경기도민이면서, 도 내외 중,고교 1학년과정 대안교육기관 및 다른 시도 소재 중고교 1학년 입(전)학생\r\n\r",
-    "amount": "입(전)학일 기준 경기도에 주민등록이 되어있는 학생 중,\r\n ① 교복(단체복)을 입는 대안교육기관 중고등학교",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002033&bnefType=all&svcId=641000000129",
-    "amountWon": 400000,
-    "amountText": "1인당 40만 원",
-    "plain": "입(전)학일 당시 경기도민으로, 대안교육기관 혹은 타시도 학교 입(전)학생에게 교복비 지원",
-    "who": "입(전)학일 기준 경기도민이면서",
-    "deadline": "2026-12-11",
-    "deadlineText": "2026.03.09.~2026.12.11. (기간 외 신청 등은 시군청 문의)",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 13,
-      "ageMax": 19,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
     "id": "409000000157",
     "name": "북한이탈주민 자녀 학습비 지원",
     "org": "경기도 김포시",
@@ -686,33 +658,6 @@
       "ageMax": 120,
       "income": null,
       "need": []
-    }
-  },
-  {
-    "id": "383000000209",
-    "name": "2026년 청년 어학·자격시험 응시료 지원",
-    "org": "경기도 안양시",
-    "summary": "미취업 청년 대상 어학·자격시험 응시료 지원",
-    "target": "❍ 지원대상 : 아래 요건을 충족하는 안양시 미취업 청년(19~39세)\r\n    ▸ 거주요건 : 신청일 기준 안양시 거주\r\n ",
-    "amount": "❍ 지원내용 : 청년 어학·자격시험 응시료 지원\r\n    ▸ 1인당 연간 최대 30만원 실비 지원(지원횟수,",
-    "how": "직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104220&bnefType=all&svcId=383000000209",
-    "amountWon": 300000,
-    "amountText": "1인당 연간 최대 30만 원",
-    "plain": "미취업 청년 대상 어학·자격시험 응시료 지원",
-    "who": "❍ 지원대상 : 아래 요건을 충족하는 안양시 미취업 청년(19~39세)",
-    "deadline": null,
-    "deadlineText": "2026. 5.11.(월) 09:00~2026. 12. 4.(금) 18:00",
-    "field": "행정·안전",
-    "emoji": "🏛️",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
     }
   },
   {
@@ -8514,31 +8459,6 @@
     }
   },
   {
-    "id": "383000000172",
-    "name": "미니태양광 보급지원",
-    "org": "경기도 안양시",
-    "summary": "미니태양광 보급지원",
-    "target": "○ 안양시 소재 공동주택, 단독주택\r\n   - 지방세 및 세외수입(과태료 등) 체납이 없는 자",
-    "amount": "○ 미니태양광 보급지원 사업(2026년 사업 미진행)\r\n   - 사업기간 : 2025. 4. ~ (사업비 소",
-    "how": "직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803633&bnefType=all&svcId=383000000172",
-    "amountWon": 190000,
-    "amountText": "19만 원",
-    "plain": "미니태양광 보급지원",
-    "who": "안양시 소재 공동주택",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 120,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "641000000742",
     "name": "미래 성장산업 취업전환 지원",
     "org": "경기도",
@@ -13050,37 +12970,6 @@
     }
   },
   {
-    "id": "383000000113",
-    "name": "안양 청년 월세 지원",
-    "org": "경기도 안양시",
-    "summary": "청년에게 월 임차료 지원",
-    "target": "○ 지원대상 : 안양시 거주 19~39세 무주택자 이며  부모와 별도 거주하는 청년 가구\r\n○ 소득기준  : 기본 중위 소득 ",
-    "amount": "○ 안양시 거주 무주택 청년가구에게 월 임차료 중 최대 20만원을 최대 12개월 지원",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001405&bnefType=all&svcId=383000000113",
-    "amountWon": 200000,
-    "amountText": "최대 20만 원",
-    "plain": "청년에게 월 임차료 지원",
-    "who": "지원대상 : 안양시 거주 19~39세 무주택자 이며 부모와 별도 거주하는 청년 가구",
-    "deadline": null,
-    "deadlineText": "2026.3.16. ~ 3.25.",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": [
-        "JA0201",
-        "JA0202",
-        "JA0203"
-      ],
-      "need": [
-        "무주택세대"
-      ]
-    }
-  },
-  {
     "id": "383000000190",
     "name": "안양시 공공체육시설 사용료 감면",
     "org": "경기도 안양시",
@@ -13104,63 +12993,6 @@
       "income": [
         "JA0201"
       ],
-      "need": []
-    }
-  },
-  {
-    "id": "383000000553",
-    "name": "안양시 청년 이사비 지원",
-    "org": "경기도 안양시",
-    "summary": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
-    "target": "○ 기간 내 안양시로 전입 또는 안양시 내에서 이사 후 전입신고 완료한 청년가구\r\n - {주민등록등본상 동거인(가족 등)이 있",
-    "amount": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128512&bnefType=all&svcId=383000000553",
-    "amountWon": 500000,
-    "amountText": "1인당 최대 50만 원",
-    "plain": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
-    "who": "기간 내 안양시로 전입 또는 안양시 내에서 이사 후 전입신고 완료한 청년가구",
-    "deadline": null,
-    "deadlineText": "(상반기) 3월  (하반기) 7월 예정",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": [
-        "JA0201",
-        "JA0202",
-        "JA0203",
-        "JA0204"
-      ],
-      "need": [
-        "신규전입"
-      ]
-    }
-  },
-  {
-    "id": "383000000191",
-    "name": "안양시 청년 학자금 대출 연체자 신용회복 지원",
-    "org": "경기도 안양시",
-    "summary": "학자금 대출을 제때 상환하지 못하여 신용유의자로 등록된 청년들의 신용회복 지원",
-    "target": "※ 안양시에 1년이상 거주 중인 19세~39세 청년 중\r\n[분할상환약정 초입금 지원] 한국장학재단의 학자금 대출을 제때 상환하",
-    "amount": "1. 대상 \r\n※ 1년 이상 안양시에 거주하고 있는 19세~39세 청년 중\r\n[분할상환약정 초입금 지원] :",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803693&bnefType=all&svcId=383000000191",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "학자금 대출을 제때 상환하지 못하여 신용유의자로 등록된 청년들의 신용회복 지원",
-    "who": "※ 안양시에 1년이상 거주 중인 19세~39세 청년 중",
-    "deadline": null,
-    "deadlineText": "2026년 3월 ~ 12월 (예정)",
-    "field": "행정·안전",
-    "emoji": "🏛️",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
       "need": []
     }
   },

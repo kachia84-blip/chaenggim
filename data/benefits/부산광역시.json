@@ -1,58 +1,5 @@
 [
   {
-    "id": "340000000118",
-    "name": "기장군 신입생 교복구입비 지원",
-    "org": "부산광역시 기장군",
-    "summary": "기장군 신입생 교복구입비 지원",
-    "target": "○ 2026.3.1.기준 기장군에 주민등록이 되어있고, 교복을 입는 고등학교, 부산시외 중학교, 학교이외의 교육기관에 입학하는",
-    "amount": "○ 기장군 신입생 교복구입비 지원\r\n - 지원대상: 2026.3.1.기준 기장군에 주민등록이 되어있고, 교복",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004614&bnefType=all&svcId=340000000118",
-    "amountWon": 340000,
-    "amountText": "340,000 원",
-    "plain": "기장군 신입생 교복구입비 지원",
-    "who": "2026.3.1.기준 기장군에 주민등록이 되어있고",
-    "deadline": "2026-12-11",
-    "deadlineText": "2026.03.03~2026.12.11",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "기장군",
-    "cond": {
-      "ageMin": 13,
-      "ageMax": 19,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
-    "id": "340000000128",
-    "name": "기장군 신입생 입학축하금 지원",
-    "org": "부산광역시 기장군",
-    "summary": "기장군 신입생 입학축하금 지원",
-    "target": "〇 2026.3.3.기준 기장군에 주민등록이 되어 있고, 초중고등학교 및 학교이외의 교육기관(대안교육기관)에 입학하는 신입생",
-    "amount": "○ 기장군 신입생 입학축하금 지원\r\n - 지원대상: 2026.3.3.기준 기장군에 주민등록이 되어있고, 초중",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114604&bnefType=all&svcId=340000000128",
-    "amountWon": 100000,
-    "amountText": "100,000 원",
-    "plain": "기장군 신입생 입학축하금 지원",
-    "who": "〇 2026.3.3.기준 기장군에 주민등록이 되어 있고",
-    "deadline": "2026-12-11",
-    "deadlineText": "2026.03.03~2026.12.11",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "기장군",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 19,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "338000000117",
     "name": "교복구입비 지원",
     "org": "부산광역시 수영구",
@@ -210,6 +157,33 @@
         "초등학생",
         "중학생",
         "고등학생"
+      ]
+    }
+  },
+  {
+    "id": "626000000681",
+    "name": "부산시 소상공인 에너지바우처 지급",
+    "org": "부산광역시",
+    "summary": "'26.8.31.이전 개업한 연매출 3억원 이하 소상공인에게 에너지바우처 20만원 지급",
+    "target": "○ 2026년 8월 31일까지 사업자등록을 하고신청일 현재 영업 중이며 사업장 소재지가 부산인 연매출 3억원 이하 소상공인\r\n",
+    "amount": "○ 에너지바우처 지급\r\n - (지원내용) 동백전 정책지원금  20만원 지급\r\n - (지원대상) 2026년 8",
+    "how": "직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191821&bnefType=all&svcId=626000000681",
+    "amountWon": 300000000,
+    "amountText": "3억 원",
+    "plain": "'26.8.31.이전 개업한 연매출 3억원 이하 소상공인에게 에너지바우처 20만원 지급",
+    "who": "2026년 8월 31일까지 사업자등록을 하고신청일 현재 영업 중이며 사업장 소재지가 부산인 연매출 3억원",
+    "deadline": "2026-12-31",
+    "deadlineText": "2026.09.28~2026.12.31",
+    "field": "고용·창업",
+    "emoji": "💼",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "근로자/직장인"
       ]
     }
   },
@@ -2644,6 +2618,81 @@
     "sigungu": "",
     "cond": {
       "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "626000000683",
+    "name": "부산 승용차요일제 가입 공영주차장 요금 50% 할인",
+    "org": "부산광역시",
+    "summary": "부산 공영주차장 이용시 주차요금 50% 할인",
+    "target": "부산 승용차요일제 참여 대상(부산시에 등록된 10인승 이하 비영업용 승용차)",
+    "amount": "부산 공영주차장 이용시 주차요금 50% 할인",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192421&bnefType=all&svcId=626000000683",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "부산 공영주차장 이용시 주차요금 50% 할인",
+    "who": "부산 승용차요일제 참여 대상(부산시에 등록된 10인승 이하 비영업용 승용차)",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "문화·환경",
+    "emoji": "🎨",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "626000000682",
+    "name": "부산 승용차요일제 가입 자동차세 10% 감면",
+    "org": "부산광역시",
+    "summary": "부산 승용차요일제 가입시 자동차세 10% 감면",
+    "target": "부산 승용차요일제 참여 대상(부산시에 등록된 10인승 이하 비영업용 승용차)",
+    "amount": "부산 승용차요일제 가입시 자동차세 10% 감면\r\n연납차량의 경우 중복 할인 가능",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192420&bnefType=all&svcId=626000000682",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "부산 승용차요일제 가입시 자동차세 10% 감면",
+    "who": "부산 승용차요일제 참여 대상(부산시에 등록된 10인승 이하 비영업용 승용차)",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "문화·환경",
+    "emoji": "🎨",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "626000000684",
+    "name": "부산 승용차요일제 가입 주거지주차요금 20% 감면",
+    "org": "부산광역시",
+    "summary": "부산 승용차요일제 가입시 주거지주차요금 20% 할인",
+    "target": "부산 승용차요일제 참여 대상(부산시에 등록된 10인승 이하 비영업용 승용차)",
+    "amount": "부산 승용차요일제 가입시 주거지주차요금 20% 할인",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192422&bnefType=all&svcId=626000000684",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "부산 승용차요일제 가입시 주거지주차요금 20% 할인",
+    "who": "부산 승용차요일제 참여 대상(부산시에 등록된 10인승 이하 비영업용 승용차)",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "문화·환경",
+    "emoji": "🎨",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 18,
       "ageMax": 120,
       "income": null,
       "need": []

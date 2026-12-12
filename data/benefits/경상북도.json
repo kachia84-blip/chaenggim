@@ -1,33 +1,5 @@
 [
   {
-    "id": "502000000216",
-    "name": "중·고등학교 신입생 교복 지원",
-    "org": "경상북도 포항시",
-    "summary": "중·고등학교 1학년 신입생에게 교복구입비 30만원 지원",
-    "target": "○ 2026. 3. 3. 기준 포항시에 주소를 두고, 교복을 착용하는 중.고등학교(관외학교 포함) 및 교복을 입는 학교 이외의",
-    "amount": "○ 2026년 중·고등학교 신입생 교복 지원\r\n - 2026. 3. 3기준 포항시에 주소를 두고, 교복을 착",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004751&bnefType=all&svcId=502000000216",
-    "amountWon": 300000,
-    "amountText": "1인당 300,000 원",
-    "plain": "중·고등학교 1학년 신입생에게 교복구입비 30만원 지원",
-    "who": "2026",
-    "deadline": "2026-12-11",
-    "deadlineText": "2026.03.03~2026.12.11",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "포항시",
-    "cond": {
-      "ageMin": 13,
-      "ageMax": 19,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
     "id": "647000000176",
     "name": "2026년 다자녀 가정 이사비 지원",
     "org": "경상북도",

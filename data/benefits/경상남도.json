@@ -1747,7 +1747,7 @@
     "summary": "관내 미취업 및 비정규직 청년에게 구직활동 시 필요한 자격증 시험 응시료를 실비 지원함.",
     "target": "○ 지 원 대 상 : 아래 조건을 모두 만족하는 청년\r\n\r\n  - 연       령 : 19세 ~ 39세 (1986년~ 200",
     "amount": "○ 지 원 대  상 : 거제시 관내 19세~39세 미취업 및 비정규직 청년\r\n  * 비정규직 기준\r\n   -",
-    "how": "정부24온라인신청||직접입력",
+    "how": "직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113806&bnefType=all&svcId=537000001436",
     "amountWon": 100000,
     "amountText": "1인당 10만 원",
@@ -4453,6 +4453,33 @@
     "sigungu": "양산시",
     "cond": {
       "ageMin": 18,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "농업인"
+      ]
+    }
+  },
+  {
+    "id": "548000000106",
+    "name": "농업기계화 맞춤형 지원",
+    "org": "경상남도 합천군",
+    "summary": "농업인에게 목록집에 실린 농기계를 지원, 한도액의 50% 보조",
+    "target": "○ 관내 농업경영체로 등록한 농업인\r\n○ 곡물건조기, 농산물건조기, 저온저장고 등 고정형 장비와 비가림 시설의 경우 본인 소유",
+    "amount": "○ 지원대상 기종\r\n - 융자지원한도액 1,000천원 이상 최근 “정부지원 농업기계목록집” 및 \"일반 농업기",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000826&bnefType=all&svcId=548000000106",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "농업인에게 목록집에 실린 농기계를 지원, 한도액의 50% 보조",
+    "who": "관내 농업경영체로 등록한 농업인",
+    "deadline": null,
+    "deadlineText": "2026. 12 ~ 2027. 1",
+    "field": "농림축산어업",
+    "emoji": "🌾",
+    "sigungu": "합천군",
+    "cond": {
+      "ageMin": 19,
       "ageMax": 120,
       "income": null,
       "need": [
