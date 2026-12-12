@@ -12970,6 +12970,37 @@
     }
   },
   {
+    "id": "383000000113",
+    "name": "안양 청년 월세 지원",
+    "org": "경기도 안양시",
+    "summary": "청년에게 월 임차료 지원",
+    "target": "○ 지원대상 : 안양시 거주 19~39세 무주택자 이며  부모와 별도 거주하는 청년 가구\r\n○ 소득기준  : 기본 중위 소득 ",
+    "amount": "○ 안양시 거주 무주택 청년가구에게 월 임차료 중 최대 20만원을 최대 12개월 지원",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001405&bnefType=all&svcId=383000000113",
+    "amountWon": 200000,
+    "amountText": "최대 20만 원",
+    "plain": "청년에게 월 임차료 지원",
+    "who": "지원대상 : 안양시 거주 19~39세 무주택자 이며 부모와 별도 거주하는 청년 가구",
+    "deadline": null,
+    "deadlineText": "2026.3.16. ~ 3.25.",
+    "field": "주거·자립",
+    "emoji": "🏠",
+    "sigungu": "안양시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 39,
+      "income": [
+        "JA0201",
+        "JA0202",
+        "JA0203"
+      ],
+      "need": [
+        "무주택세대"
+      ]
+    }
+  },
+  {
     "id": "383000000190",
     "name": "안양시 공공체육시설 사용료 감면",
     "org": "경기도 안양시",
