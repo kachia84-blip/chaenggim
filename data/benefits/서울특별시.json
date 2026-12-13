@@ -16170,6 +16170,31 @@
     }
   },
   {
+    "id": "312000000115",
+    "name": "장·노 돌봄서비스",
+    "org": "서울특별시 서대문구",
+    "summary": "독거어르신을 대상으로 가정방문, 안부전화, 병원동행 등 수행 지원",
+    "target": "○ 미취업 장애인 15명\r\n○ 독거어르신 75명",
+    "amount": "○ 장애인 15명이 독거어르신 75명을 가정방문, 안부전화, 병원동행 등 수행",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004124&bnefType=all&svcId=312000000115",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "독거어르신을 대상으로 가정방문, 안부전화, 병원동행 등 수행 지원",
+    "who": "미취업 장애인 15명",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "서대문구",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "319000000101",
     "name": "장기요양보험 재가급여 부담금 지원",
     "org": "서울특별시 동작구",
@@ -20851,6 +20876,33 @@
       "income": null,
       "need": [
         "신규전입"
+      ]
+    }
+  },
+  {
+    "id": "312000000121",
+    "name": "정신적장애인 시민옹호인 양성 지원",
+    "org": "서울특별시 서대문구",
+    "summary": "정신적 장애인과 지역주민의 관계망을 구축하여 자립지원",
+    "target": "○ 정신적 장애인",
+    "amount": "정신적 장애인과 지역주민을 매칭하여 운동, 요리, , 나들이, 명절행사 등 다양한 활동으로 지역사회에서의 자",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005783&bnefType=all&svcId=312000000121",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "정신적 장애인과 지역주민의 관계망을 구축하여 자립지원",
+    "who": "정신적 장애인",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "서대문구",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "장애인"
       ]
     }
   },

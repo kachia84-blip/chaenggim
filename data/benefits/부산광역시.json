@@ -1,33 +1,5 @@
 [
   {
-    "id": "338000000117",
-    "name": "교복구입비 지원",
-    "org": "부산광역시 수영구",
-    "summary": "수영구 주민등록자 중 고등학교 입학생에게 교복구입비 지원",
-    "target": "○ 고등학교(부산시외 중학교·학교이외 교육기관) 입학생, 수영구 주민등록자",
-    "amount": "○ 매년 3월 1일 기준 수영구에 주민등록을 두고 교복을 입는 고등학교 입학생 및 부산시외 중학교·학교 이외",
-    "how": "정부24온라인신청||기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005803&bnefType=all&svcId=338000000117",
-    "amountWon": 344000,
-    "amountText": "344,000 원",
-    "plain": "수영구 주민등록자 중 고등학교 입학생에게 교복구입비 지원",
-    "who": "고등학교(부산시외 중학교·학교이외 교육기관) 입학생",
-    "deadline": "2026-12-13",
-    "deadlineText": "2026.03.03~2026.12.13",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "수영구",
-    "cond": {
-      "ageMin": 13,
-      "ageMax": 19,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
     "id": "327000000251",
     "name": "동구 학교 밖 청소년 검정고시 합격축하금 지원",
     "org": "부산광역시 동구",
@@ -2525,7 +2497,7 @@
     "summary": "부산광역시 강서구 입학 및 학습지원비 지원",
     "target": "○ 지원대상 : 2026. 3. 3. 현재 강서구에 주민등록이 되어있는 초·중·고등학생 및 교육활동 중인 18세 이하 학교 밖",
     "amount": "<부산 강서구 입학 및 학습지원비 지원>\r\n\r\n  ○ 지원개요\r\n    - 지원금액 : (초·중 1학년) 1",
-    "how": "직접입력",
+    "how": "정부24온라인신청||직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124002&bnefType=all&svcId=336000000280",
     "amountWon": 400000,
     "amountText": "400,000 원",

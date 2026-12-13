@@ -667,7 +667,7 @@
     "summary": "입학일 기준 구리시 주민등록 '26 초중고 1학년 입학·전학생에게 입학준비금 10만원 지원",
     "target": "★ 신청하신 달의 다음 달 말부터 순차적으로 지급됩니다.\r\n\r\n◎ 「2026년 입학일 기준(26.3.3.) 구리시에 주민등록이",
     "amount": "★ 신청하신 달의 다음 달 말부터 순차적으로 지급됩니다.\r\n\r\n1. 신청기간 : 2026. 3. 16.(월)",
-    "how": "정부24온라인신청||직접입력",
+    "how": "직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2113819&bnefType=all&svcId=398000000293",
     "amountWon": 100000,
     "amountText": "1인당 10만 원",
@@ -18347,6 +18347,33 @@
     "field": "주거·자립",
     "emoji": "🏠",
     "sigungu": "양평군",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "장애인"
+      ]
+    }
+  },
+  {
+    "id": "641000000882",
+    "name": "장애인 자립주택 운영 지원",
+    "org": "경기도",
+    "summary": "지역사회의 일자리, 일상생활, 주거(임대주택 연계) 등 지원서비스 연계 제공",
+    "target": "자립 희망 장애인",
+    "amount": "지역사회의 일자리, 일상생활, 주거(임대주택 연계) 등 지원서비스 연계 제공\r\n\r\n   - 일자리·일상생활·",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2189145&bnefType=all&svcId=641000000882",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "지역사회의 일자리, 일상생활, 주거(임대주택 연계) 등 지원서비스 연계 제공",
+    "who": "자립 희망 장애인",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "",
     "cond": {
       "ageMin": 0,
       "ageMax": 120,
