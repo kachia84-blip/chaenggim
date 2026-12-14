@@ -6490,31 +6490,6 @@
     }
   },
   {
-    "id": "383000000192",
-    "name": "녹색건축물 조성 보조금 지원",
-    "org": "경기도 안양시",
-    "summary": "노후 건축물 에너지 비용절감 온실가스 배출량 감축을 위한 에너지성능 향상 공사비 일부지원",
-    "target": "「건축법」제22조에 따라 사용승인을 받은 후 15년이 지난 주택\r\n(단,「도시 및 주거환경정비법」에 따라 정비구역으로 지정된 ",
-    "amount": "○ 지원대상 : 건축법 제22조에 따라 사용승인을 받은 후 15년이 지난 주택\r\n○ 지원금액 : 1세대 당 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=803787&bnefType=all&svcId=383000000192",
-    "amountWon": 5000000,
-    "amountText": "최대 5백만 원",
-    "plain": "노후 건축물 에너지 비용절감 온실가스 배출량 감축을 위한 에너지성능 향상 공사비 일부지원",
-    "who": "「건축법」제22조에 따라 사용승인을 받은 후 15년이 지난 주택",
-    "deadline": null,
-    "deadlineText": "12월~ 1월 초 · 중순 (신청기간 변동가능)",
-    "field": "문화·환경",
-    "emoji": "🎨",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 120,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "641000000133",
     "name": "논이용 사료작물 재배지원사업",
     "org": "경기도",
@@ -7531,34 +7506,6 @@
     "field": "생활안정",
     "emoji": "💰",
     "sigungu": "시흥시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
-    "id": "559000000102",
-    "name": "대안교육기관 등 학생 교복 지원",
-    "org": "경기도 양주시",
-    "summary": "대안교육기관 등의 학생에게 교복비 지원",
-    "target": "○ 관내 주소지를 둔 학생 중 대안교육기관(중,고등학교과정) 신입생 및 타 시도 정규 중,고등학교 신입생",
-    "amount": "○ 교복비 지원 1인당 최대 40만원",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000355&bnefType=all&svcId=559000000102",
-    "amountWon": 400000,
-    "amountText": "1인당 최대 40만 원",
-    "plain": "대안교육기관 등의 학생에게 교복비 지원",
-    "who": "관내 주소지를 둔 학생 중 대안교육기관(중",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "양주시",
     "cond": {
       "ageMin": 0,
       "ageMax": 120,
@@ -11051,31 +10998,6 @@
       "need": [
         "축산업인"
       ]
-    }
-  },
-  {
-    "id": "383000000210",
-    "name": "소규모 건축물 침수방지시설 보조금 지원",
-    "org": "경기도 안양시",
-    "summary": "침수우려가 있는 주택 및 소규모 상가를 대상으로 차수판설치 비용 일부 지원",
-    "target": "○ 침수우려가 있는 주택 및 소규모 상가 \r\n  - 주택 : 「건축법」에 따라 사용승인을 득한 단독주택 또는 공동주택\r\n  -",
-    "amount": "○ 침수우려가 있는 주택 및 소규모 상가 지원\r\n  - 주택 : 건축법에 따라 사용승인을 득한 단독주택 또는",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109913&bnefType=all&svcId=383000000210",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "침수우려가 있는 주택 및 소규모 상가를 대상으로 차수판설치 비용 일부 지원",
-    "who": "침수우려가 있는 주택 및 소규모 상가",
-    "deadline": null,
-    "deadlineText": "3월 5일 ~ 3월 31일 (상황에 따라 접수기간이 변동될 수 있음.)",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 120,
-      "income": null,
-      "need": []
     }
   },
   {
@@ -25366,7 +25288,7 @@
     "summary": "관내 공공임대주택(송우파인빌, 포천헤리센트)에 거주하는 청년·신혼부부에게 주거비 지원",
     "target": "○ 지원대상: 아래 2가지 조건 모두 충족하는 자\r\n  ① 신청일 기준 청년, 신혼·신생아 매입임대주택Ⅰ(포천헤리센트, 송우파",
     "amount": "○ 대상주택: 청년, 신혼·신생아매입임대주택(송우파인빌, 포천헤리센트)\r\n  ※ 단, 송우파인빌의 경우 20",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168016&bnefType=all&svcId=560000000143",
     "amountWon": 30000000,
     "amountText": "최대 3,000만 원",

@@ -350,6 +350,31 @@
     }
   },
   {
+    "id": "174100000034",
+    "name": "온라인 신청 시연 테스트(운영)",
+    "org": "행정안전부",
+    "summary": "내용요약",
+    "target": "「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는 복리시설은 제외)로서 사용",
+    "amount": "신청 테스트 입니다.test \r\n{{7*7}}",
+    "how": "정부24온라인신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=808591&bnefType=all&svcId=174100000034",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "내용요약",
+    "who": "「주택법」제15조에 따라 사업계획승인을 받아 건설된 공동주택과 그 부대·복리시설(일반인에게 분양되는",
+    "deadline": "2026-12-31",
+    "deadlineText": "2026.10.01~2026.12.31",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "",
+    "cond": {
+      "ageMin": null,
+      "ageMax": null,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "154300000306",
     "name": "(공익직불) 경관보전직불",
     "org": "농림축산식품부",

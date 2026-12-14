@@ -5865,33 +5865,6 @@
     }
   },
   {
-    "id": "536000000101",
-    "name": "볏짚 사일리지제조 비닐랩 지원",
-    "org": "경상남도 밀양시",
-    "summary": "축산농가에 볏짚 사일리지 제조용 비닐랩 지원",
-    "target": "○ 소사육 농가로 볏짚을 사료화하는 축산농가",
-    "amount": "○ 볏짚 사일리지 제조용 비닐랩 지원",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000300&bnefType=all&svcId=536000000101",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "축산농가에 볏짚 사일리지 제조용 비닐랩 지원",
-    "who": "소사육 농가로 볏짚을 사료화하는 축산농가",
-    "deadline": null,
-    "deadlineText": "매년 6월 1일 ~ 7월 중순(45일 내외)",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "밀양시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "축산업인"
-      ]
-    }
-  },
-  {
     "id": "648000001113",
     "name": "보건소 모바일 헬스케어 서비스 제공",
     "org": "경상남도",
@@ -6102,33 +6075,6 @@
       "income": null,
       "need": [
         "국가보훈대상자"
-      ]
-    }
-  },
-  {
-    "id": "536000000105",
-    "name": "분뇨 악취저감분야 시 자체 지원",
-    "org": "경상남도 밀양시",
-    "summary": "축산농가에 축사악취저감, 분뇨처리, 축사현대화 등 지원",
-    "target": "○ 한우, 젖소, 양돈, 닭 등 관내 축산업 허가(등록)을 완료한 가축 사육농가",
-    "amount": "○ 축사악취저감, 분뇨처리, 축사현대화 등",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000862&bnefType=all&svcId=536000000105",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "축산농가에 축사악취저감, 분뇨처리, 축사현대화 등 지원",
-    "who": "한우",
-    "deadline": null,
-    "deadlineText": "매년 6. 1.~ 7. 15.",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "밀양시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "축산업인"
       ]
     }
   },
@@ -8345,33 +8291,6 @@
     }
   },
   {
-    "id": "536000000110",
-    "name": "양봉 시 자체 지원",
-    "org": "경상남도 밀양시",
-    "summary": "양봉농가에 기자재 지원",
-    "target": "○ 관내 양봉등록 농가",
-    "amount": "○ 양봉구조개선 및 기자재 지원\r\n - 개량벌통, 화분, 소초광 등\r\n - 탈봉기, 저온저장고, 채밀대차, ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003903&bnefType=all&svcId=536000000110",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "양봉농가에 기자재 지원",
-    "who": "관내 양봉등록 농가",
-    "deadline": null,
-    "deadlineText": "매년 6월 1일 ~ 7월 중순(45일 내외)",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "밀양시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "축산업인"
-      ]
-    }
-  },
-  {
     "id": "567000000128",
     "name": "양봉농가 화분 구입지원",
     "org": "경상남도 창원시",
@@ -8588,7 +8507,7 @@
     "summary": "관내 주민등록을 두고(3개월이상) 자녀를 키우는 가정에 양육지원금 지급",
     "target": "○ 6세 미만의 영유아와 부 또는 모가 군에 3개월 이상 주민등록을 두고 거주하는 군민",
     "amount": "○ 2025.12.31.이전 출생아\r\n양육지원금 첫째, 둘째 30만원씩 20개월 지원, 셋째 이후 매월 30",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004830&bnefType=all&svcId=547000000127",
     "amountWon": 29400000,
     "amountText": "매월 35만 원 · 최대 84개월",
@@ -11527,14 +11446,14 @@
     "name": "저소득 주민 국민건강보험료 지원",
     "org": "경상남도 함양군",
     "summary": "저소득 주민세대에게 건강보험료 지원",
-    "target": "○ 함양군 관할구역에 주민등록을 둔 저소득주민\r\n - 65세이상인 세대\r\n - 장애인이 있는 세대\r\n - 한부모가족",
+    "target": "○ 함양군 관할구역에 주민등록을 둔 저소득주민*으로서 국민건강보험공단 지역가입자  중 다음의 세 가지 경우 중 어느 하나에 해",
     "amount": "○ 저소득 주민세대 국민건강보험료지원(월별 건강보험료 하한액 기준)",
     "how": "신청불필요",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005053&bnefType=all&svcId=546000000126",
     "amountWon": null,
     "amountText": "",
     "plain": "저소득 주민세대에게 건강보험료 지원",
-    "who": "함양군 관할구역에 주민등록을 둔 저소득주민",
+    "who": "함양군 관할구역에 주민등록을 둔 저소득주민*으로서 국민건강보험공단 지역가입자 중 다음의 세 가지 경우 중",
     "deadline": null,
     "deadlineText": "별도 신청 불필요",
     "field": "생활안정",
@@ -12038,33 +11957,6 @@
     }
   },
   {
-    "id": "536000000103",
-    "name": "저소득층 명절위문금 지원",
-    "org": "경상남도 밀양시",
-    "summary": "기초생활수급자, 한부모가족 등에게 명절 위문금 지급",
-    "target": "○ 기초생활수급자, 한부모가족, 100세이상 노인",
-    "amount": "○ 기초생활수급자, 한부모가족, 소년소녀가장, 100세 이상 노인에 설, 추석명절 위문금 지급(세대당 2만원",
-    "how": "신청불필요",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000856&bnefType=all&svcId=536000000103",
-    "amountWon": 20000,
-    "amountText": "2만 원",
-    "plain": "기초생활수급자, 한부모가족 등에게 명절 위문금 지급",
-    "who": "기초생활수급자",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보호·돌봄",
-    "emoji": "🤝",
-    "sigungu": "밀양시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201"
-      ],
-      "need": []
-    }
-  },
-  {
     "id": "648000001020",
     "name": "저소득층 신입생 입학준비금 지원",
     "org": "경상남도",
@@ -12351,7 +12243,7 @@
     "summary": "전입세대에 전입축하기념품 지원",
     "target": "○ 전입일 기준 2년이상 다른 시군구에 주민등록을 두고 있다가 3개월이상 군내에 정착하기 위하여 전입하는 세대",
     "amount": "○ 전입축하기념품 2만원 상당 지원",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000097&bnefType=all&svcId=547000000101",
     "amountWon": 20000,
     "amountText": "2만 원 상당",
@@ -12565,7 +12457,7 @@
     "summary": "전입세대 구분없이 1인당 전입 정착지원",
     "target": "○ 전입일 기준 2년이상 다른 시군구에 주민등록을 두고 있다가 3개월이상 군내에 정착하기 위하여 전입하는 세대",
     "amount": "○ 전입정착금 1인당 50만원 지원",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005220&bnefType=all&svcId=547000000132",
     "amountWon": 500000,
     "amountText": "1인당 50만 원",
@@ -14500,7 +14392,7 @@
     "summary": "출산부모에게 출산축하금 지원",
     "target": "○ 출생아와 부 또는 모가 군에 3개월 이상 주민등록을 두고 거주하면서, 출산일로부터 1년 이내에 신청",
     "amount": "○ 출산축하금 2,000만원\r\n  - 0세: 200만원, 출생 후 6개월 지난 후 지급\r\n  - 1세~6세:",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001174&bnefType=all&svcId=547000000117",
     "amountWon": 20000000,
     "amountText": "2,000만 원",
