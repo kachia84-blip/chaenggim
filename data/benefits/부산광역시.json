@@ -1,57 +1,5 @@
 [
   {
-    "id": "327000000251",
-    "name": "동구 학교 밖 청소년 검정고시 합격축하금 지원",
-    "org": "부산광역시 동구",
-    "summary": "당해연도 초·중·고졸 검정고시 합격한 부산동구 9~24세 청소년에게 지역화폐 30만원 지원",
-    "target": "○ 연령 : 9세~24세 청소년\r\n  - 2026년 사업 기준 2001년~2017년생(생일 상관없음)\r\n○ 주소 : 부산광역시",
-    "amount": "○ 지원내용 : 인당 30만원 동구 지역화폐(e바구페이) 지급\r\n○ 결과통지 : 지원자격 검토 후 문자 또는",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150322&bnefType=all&svcId=327000000251",
-    "amountWon": 300000,
-    "amountText": "30만 원",
-    "plain": "당해연도 초·중·고졸 검정고시 합격한 부산동구 9~24세 청소년에게 지역화폐 30만원 지원",
-    "who": "연령 : 9세~24세 청소년",
-    "deadline": "2026-12-15",
-    "deadlineText": "2026.05.11~2026.12.15",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "동구",
-    "cond": {
-      "ageMin": 9,
-      "ageMax": 24,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "331000000122",
-    "name": "부산 남구 청년 자기개발 도서구입비 지원",
-    "org": "부산광역시 남구",
-    "summary": "청년 자기개발 도서구입비 지원",
-    "target": "- 남구에 1년 이상 거주하고 있는 18~39세 미취업,미창업 청년",
-    "amount": "청년 자기개발 도서구입비 지원\r\n- 대 상 : 남구에 1년 이상 거주하고 있는 18~39세 미취업,미창업 청",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109918&bnefType=all&svcId=331000000122",
-    "amountWon": 50000,
-    "amountText": "1인당 최대 5만 원",
-    "plain": "청년 자기개발 도서구입비 지원",
-    "who": "남구에 1년 이상 거주하고 있는 18~39세 미취업",
-    "deadline": "2026-12-15",
-    "deadlineText": "2026.1.15. ~ 2026.12.15.",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "남구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "335000000105",
     "name": "금정구 신입생 교복구입비 현금 지원",
     "org": "부산광역시 금정구",
@@ -2497,7 +2445,7 @@
     "summary": "부산광역시 강서구 입학 및 학습지원비 지원",
     "target": "○ 지원대상 : 2026. 3. 3. 현재 강서구에 주민등록이 되어있는 초·중·고등학생 및 교육활동 중인 18세 이하 학교 밖",
     "amount": "<부산 강서구 입학 및 학습지원비 지원>\r\n\r\n  ○ 지원개요\r\n    - 지원금액 : (초·중 1학년) 1",
-    "how": "정부24온라인신청||직접입력",
+    "how": "직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2124002&bnefType=all&svcId=336000000280",
     "amountWon": 400000,
     "amountText": "400,000 원",

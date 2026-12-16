@@ -2739,33 +2739,6 @@
     }
   },
   {
-    "id": "306000000109",
-    "name": "고등학생 결핵이동검진 지원",
-    "org": "서울특별시 중랑구",
-    "summary": "고등학교 2학년 학생을 대상으로 결핵이동검진 비용 지원",
-    "target": "○ 관내 고등학교 2학년 학생",
-    "amount": "○ 관내 고등학교 2학년 학생 대상 결핵이동검진 비용 지원\r\n - 검진위탁기관 : 대한결핵협회 서울특별시지부",
-    "how": "신청불필요",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004774&bnefType=all&svcId=306000000109",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "고등학교 2학년 학생을 대상으로 결핵이동검진 비용 지원",
-    "who": "관내 고등학교 2학년 학생",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "중랑구",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "고등학생"
-      ]
-    }
-  },
-  {
     "id": "305000000116",
     "name": "골다공증 예방을 위한 골밀도 검사 지원",
     "org": "서울특별시 동대문구",
@@ -6839,60 +6812,6 @@
       "need": [
         "출산/입양",
         "다자녀가구"
-      ]
-    }
-  },
-  {
-    "id": "319000000190",
-    "name": "동작구 여성 HPV 검사비 지원 참여신청",
-    "org": "서울특별시 동작구",
-    "summary": "(동작구) 여성 HPV 검사비 3만원 한도내 지원",
-    "target": "- 대상 : '26년 임신 사전건강관리지원사업 신청한 동작구 여성 중\r\n             ‣ 의사가 필요하다고 판단한 경",
-    "amount": "(동작구) 여성 HPV 검사비 지원 신청\r\n- 대상 : '26년 임신 사전건강관리지원사업 신청한 여성 중\r\n",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171518&bnefType=all&svcId=319000000190",
-    "amountWon": 30000,
-    "amountText": "3만 원",
-    "plain": "(동작구) 여성 HPV 검사비 3만원 한도내 지원",
-    "who": "대상 : '26년 임신 사전건강관리지원사업 신청한 동작구 여성 중",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "동작구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 48,
-      "income": null,
-      "need": [
-        "예비부모/난임"
-      ]
-    }
-  },
-  {
-    "id": "319000000191",
-    "name": "동작구 여성 HPV 검사비 청구",
-    "org": "서울특별시 동작구",
-    "summary": "동작구 여성 HPV 검사비 3만원 한도내 지원",
-    "target": "동작구 여성 HPV 검사비 참여 신청 승인자",
-    "amount": "(동작구) 여성 HPV 검사비 지원 청구\r\n- 대상 : '26년 임신 사전건강관리지원사업 신청한 여성 중\r\n",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2171519&bnefType=all&svcId=319000000191",
-    "amountWon": 30000,
-    "amountText": "3만 원",
-    "plain": "동작구 여성 HPV 검사비 3만원 한도내 지원",
-    "who": "동작구 여성 HPV 검사비 참여 신청 승인자",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "동작구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 48,
-      "income": null,
-      "need": [
-        "예비부모/난임"
       ]
     }
   },
@@ -11331,7 +11250,7 @@
     "summary": "무료법률상담서비스 제공을 통해 구민의 일상 속 각종 법률문제 해결",
     "target": "성동구민, 관내 기업체 종사자, 소속 공무원 등",
     "amount": "- 무료법률상담\r\n\t· 대  상: 구민, 관내 기업체 종사자, 소속 공무원 등 \r\n\t· 일  시: 매주 월요",
-    "how": "기타 온라인신청||방문신청",
+    "how": "정부24온라인신청||기타 온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2160059&bnefType=all&svcId=303000000320",
     "amountWon": null,
     "amountText": "",

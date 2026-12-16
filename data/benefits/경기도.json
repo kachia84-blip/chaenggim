@@ -52,33 +52,6 @@
     }
   },
   {
-    "id": "559000000433",
-    "name": "저소득층지원사업 특기교육비",
-    "org": "경기도 양주시",
-    "summary": "• 저소득 가정의 생활안정 및 자립기반의 구축을 도모 \r\n• 교육비로 경제적 부담을 완화",
-    "target": "○ 대 상 자 : 기초생계·의료급여 수급자",
-    "amount": "○ 기초생활보장 수급자에게 예체능,어학,학습보조,자격기능 등의 교육비 지원",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2150429&bnefType=all&svcId=559000000433",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "• 저소득 가정의 생활안정 및 자립기반의 구축을 도모 • 교육비로 경제적 부담을 완화",
-    "who": "대 상 자 : 기초생계·의료급여 수급자",
-    "deadline": "2026-12-18",
-    "deadlineText": "2026.12.01~2026.12.18",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "양주시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201"
-      ],
-      "need": []
-    }
-  },
-  {
     "id": "408000000527",
     "name": "북한이탈주민 정착 지원사업",
     "org": "경기도 안성시",
@@ -373,33 +346,6 @@
       "need": [
         "출산/입양"
       ]
-    }
-  },
-  {
-    "id": "374000000596",
-    "name": "(수원시) 사회적 약자 반려동물 진료비 등 지원",
-    "org": "경기도 수원시",
-    "summary": "수원시 관내 반려동물을 양육하는 사회적 취약가구에게 반려동물 의료·돌봄위탁·장례 비용 지원",
-    "target": "수원시에 주민등록을 두고 실제 거주하며 본인 소유로 동물등록 완료된 개, 고양이를 기르는 사회적 취약가구\r\n - 차상위계층 \r",
-    "amount": "○ 지원대상 : 수원시에 주민등록을 두고 실제 거주하며 본인 소유로 동물등록 완료된 개, 고양이를 기르는 사",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170433&bnefType=all&svcId=374000000596",
-    "amountWon": 320000,
-    "amountText": "최대 32만 원",
-    "plain": "수원시 관내 반려동물을 양육하는 사회적 취약가구에게 반려동물 의료·돌봄위탁·장례 비용 지원",
-    "who": "수원시에 주민등록을 두고 실제 거주하며 본인 소유로 동물등록 완료된 개",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201"
-      ],
-      "need": []
     }
   },
   {
@@ -5305,33 +5251,6 @@
     }
   },
   {
-    "id": "374000000145",
-    "name": "기초생활보장 생계급여",
-    "org": "경기도 수원시",
-    "summary": "생계급여 수급자에게 기초(기본)생활 보장을 위한 생계급여 지급",
-    "target": "○ 소득인정액이 기준중위소득 32% 이하이면서 고소득.고재산 부양의무자가 없는 생계급여 수급자",
-    "amount": "○ 지원대상 : 소득인정액이 기준중위소득 32% 이하이면서 고소득.고재산 부양의무자가 없는 생계급여 수급자\r",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006560&bnefType=all&svcId=374000000145",
-    "amountWon": 2078316,
-    "amountText": "최대 2,078,316 원",
-    "plain": "생계급여 수급자에게 기초(기본)생활 보장을 위한 생계급여 지급",
-    "who": "소득인정액이 기준중위소득 32% 이하이면서 고소득.고재산 부양의무자가 없는 생계급여 수급자",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201"
-      ],
-      "need": []
-    }
-  },
-  {
     "id": "397000000106",
     "name": "기초생활보장수급자 쓰레기봉투비 지원",
     "org": "경기도 과천시",
@@ -6637,7 +6556,7 @@
     "summary": "농업인에게 농업기계 구입 비용의 50% 지원",
     "target": "○ 수원시 관내 농업인",
     "amount": "○ 수원시에 주소를 두고 관내 농지를 1000㎡ 이상 경작하는 관내 농업인을 대상으로 농업기계 구입 비용의 ",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000706&bnefType=all&svcId=374000000104",
     "amountWon": null,
     "amountText": "",
@@ -6664,7 +6583,7 @@
     "summary": "농업인에게 농업용 관리기 구입 비용의 50% 지원",
     "target": "○ 수원시 관내 농업인",
     "amount": "○ 수원시에 주소를 두고 관내 농지를 1000㎡ 이상 경작하는 관내 농업인을 대상으로 농업용 관리기 구입 비",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001327&bnefType=all&svcId=374000000110",
     "amountWon": null,
     "amountText": "",
@@ -11134,33 +11053,6 @@
     }
   },
   {
-    "id": "374000000582",
-    "name": "수원새빛돌봄 초등 저학년 등하교 동행돌봄서비스",
-    "org": "경기도 수원시",
-    "summary": "동행이 필요한 초등 저학년 아동과 새빛돌보미가 등하교 동행하는 서비스",
-    "target": "수원시에 거주하는 초등 1~3학년 자녀를 둔 가정 \r\n - 긴급하고 일시적인 돌봄 공백이 있는 경우 (맞벌이 가정 신청 가능)",
-    "amount": "○ 대상: 수원시에 거주하는 초등학교 1~3학년 둔 가정 \r\n    - 긴급하고 일시적인 돌봄 공백이 있는 ",
-    "how": "방문신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166916&bnefType=all&svcId=374000000582",
-    "amountWon": 1000000,
-    "amountText": "연 100만 원",
-    "plain": "동행이 필요한 초등 저학년 아동과 새빛돌보미가 등하교 동행하는 서비스",
-    "who": "수원시에 거주하는 초등 1~3학년 자녀를 둔 가정",
-    "deadline": null,
-    "deadlineText": "2026.03.03.~선착순마감",
-    "field": "보호·돌봄",
-    "emoji": "🤝",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 9,
-      "income": null,
-      "need": [
-        "초등학생"
-      ]
-    }
-  },
-  {
     "id": "374000000559",
     "name": "수원시 난임부부 원외처방 약제비 지원(권선구)",
     "org": "경기도 수원시",
@@ -11291,33 +11183,6 @@
       "ageMax": 120,
       "income": null,
       "need": []
-    }
-  },
-  {
-    "id": "374000000136",
-    "name": "수원시 출생·입양 지원금 지급",
-    "org": "경기도 수원시",
-    "summary": "○ 출생·입양 지원금 지급",
-    "target": "< 개 정 >  2026. 1. 1. 시행\r\n○ 수원시 거주 180일 이상인 첫째 자녀 이상 출산가정\r\n○ 수원시 거주 180",
-    "amount": "< 개  정 > 2026. 1. 1. 시행\r\n○ 출산지원금: 첫째 50만원, 둘째 100만원, 셋째 200만",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005640&bnefType=all&svcId=374000000136",
-    "amountWon": 10000000,
-    "amountText": "1,000만 원",
-    "plain": "출생·입양 지원금 지급",
-    "who": "< 개 정 > 2026",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "수원시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 44,
-      "income": null,
-      "need": [
-        "출산/입양"
-      ]
     }
   },
   {
@@ -12888,37 +12753,6 @@
       ],
       "need": [
         "신규전입"
-      ]
-    }
-  },
-  {
-    "id": "383000000113",
-    "name": "안양 청년 월세 지원",
-    "org": "경기도 안양시",
-    "summary": "청년에게 월 임차료 지원",
-    "target": "○ 지원대상 : 안양시 거주 19~39세 무주택자 이며  부모와 별도 거주하는 청년 가구\r\n○ 소득기준  : 기본 중위 소득 ",
-    "amount": "○ 안양시 거주 무주택 청년가구에게 월 임차료 중 최대 20만원을 최대 12개월 지원",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001405&bnefType=all&svcId=383000000113",
-    "amountWon": 200000,
-    "amountText": "최대 20만 원",
-    "plain": "청년에게 월 임차료 지원",
-    "who": "지원대상 : 안양시 거주 19~39세 무주택자 이며 부모와 별도 거주하는 청년 가구",
-    "deadline": null,
-    "deadlineText": "2026.3.16. ~ 3.25.",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "안양시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": [
-        "JA0201",
-        "JA0202",
-        "JA0203"
-      ],
-      "need": [
-        "무주택세대"
       ]
     }
   },
@@ -17326,7 +17160,7 @@
     "org": "경기도 수원시",
     "summary": "저소득한부모가족의 고3학생에게 자립을 위한 두드림통장 지원",
     "target": "○ 저소득 법정한부모가족 고3학년 재학생(디딤씨앗 및 희망키움통장 등 자산형성지원사업 중복 참여 가구 제외)",
-    "amount": "○ 법정 저소득 한부모가족 고3학년 자녀 중 2026년 고3 재학 예정자  매월 3만원 이내 지급(1~12월",
+    "amount": "○ 법정 저소득 한부모가족 자녀 중 고3 재학 예정자  매월 3만원 이내 지급(1~12월)\r\n\r\n○ 지원조건",
     "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005277&bnefType=all&svcId=374000000135",
     "amountWon": 360000,
