@@ -1513,34 +1513,6 @@
     }
   },
   {
-    "id": "505000000102",
-    "name": "경주시 교복구입비 지원",
-    "org": "경상북도 경주시",
-    "summary": "교복구입비 지원",
-    "target": "○ 부모 또는 학생이 2026. 3.3 현재 경주시에 주민등록을 두고, 교복을 입는 중·고등학교에 입학하는 신입생",
-    "amount": "○ 교복구입비 1인 300,000원 지원(중복지원 불가)",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001095&bnefType=all&svcId=505000000102",
-    "amountWon": 300000,
-    "amountText": "300,000 원",
-    "plain": "교복구입비 지원",
-    "who": "부모 또는 학생이 2026",
-    "deadline": null,
-    "deadlineText": "2026. 3. 3.(화) ~ 2026. 12. 4.(금)",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "경주시",
-    "cond": {
-      "ageMin": 13,
-      "ageMax": 18,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
     "id": "505000000143",
     "name": "경주시 시민안전보험",
     "org": "경상북도 경주시",
