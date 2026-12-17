@@ -5349,6 +5349,33 @@
     }
   },
   {
+    "id": "628000000176",
+    "name": "인천 전세보증금반환보증 보증료 지원",
+    "org": "인천광역시",
+    "summary": "신청인이 기 납부한 보증료의 전부 또는 일부를 신청인 본인 계좌로 이체(최대30만원)",
+    "target": "○ 대상: 신청일 기준 보증효력이 유효한 전세보증반환보*증에 가입한 주민등록상 인천시 거주 무주택자(본인 및 배우자 모두 무주",
+    "amount": "○ 임차보증금 3억원 이하 주택에 대하여 신청일 기준 보증 효력이 유효한 전세금반환보증(HUG, HF, SG",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109109&bnefType=all&svcId=628000000176",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "신청인이 기 납부한 보증료의 전부 또는 일부를 신청인 본인 계좌로 이체(최대30만원)",
+    "who": "대상: 신청일 기준 보증효력이 유효한 전세보증반환보*증에 가입한 주민등록상 인천시 거주 무주택자(본인 및",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "주거·자립",
+    "emoji": "🏠",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "무주택세대"
+      ]
+    }
+  },
+  {
     "id": "628000000750",
     "name": "인천 청년도약기지(취업아카데미)",
     "org": "인천광역시",
