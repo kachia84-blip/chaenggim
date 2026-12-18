@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-18T19:05:31+09:00",
-  "fullUpdated": "2026-12-18T07:11:53+09:00",
+  "updated": "2026-12-19T07:10:47+09:00",
+  "fullUpdated": "2026-12-19T07:10:47+09:00",
   "sources": {
     "benefits": {
-      "count": 9095,
+      "count": 9077,
       "ok": true
     },
     "events": {
-      "count": 828,
+      "count": 782,
       "ok": true
     },
     "seoul": {
-      "count": 172,
+      "count": 170,
       "ok": true
     }
   }

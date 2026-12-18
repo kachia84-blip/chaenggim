@@ -1,57 +1,5 @@
 [
   {
-    "id": "409000000157",
-    "name": "북한이탈주민 자녀 학습비 지원",
-    "org": "경기도 김포시",
-    "summary": "❍ 지원내용 : 2026년 시행한 자녀 학습비 25만원\r\n - 학습지, 학원, 독서실 등",
-    "target": "❍ 지원대상 : 자녀 학습비 지원 희망자\r\n   - 공고일 현재 김포시에 주소를 두고 있으며,\r\n   - 만4세(2022.1.",
-    "amount": "❍ 지원대상 : 자녀 학습비 지원 희망자 30명\r\n   - 공고일 현재 김포시에 주소를 두고 있으며,\r\n  ",
-    "how": "방문신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170723&bnefType=all&svcId=409000000157",
-    "amountWon": 250000,
-    "amountText": "25만 원",
-    "plain": "❍ 지원내용 : 2026년 시행한 자녀 학습비 25만원 학습지, 학원, 독서실 등",
-    "who": "❍ 지원대상 : 자녀 학습비 지원 희망자",
-    "deadline": "2026-12-18",
-    "deadlineText": "2026.02.01~2026.12.18",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "김포시",
-    "cond": {
-      "ageMin": 4,
-      "ageMax": 18,
-      "income": null,
-      "need": [
-        "북한이탈주민"
-      ]
-    }
-  },
-  {
-    "id": "402000000150",
-    "name": "영구피임 복원시술비 지원",
-    "org": "경기도 군포시",
-    "summary": "영구피임복원 시술비 및 시술과 관련된 검사비의 본인부담금 지원",
-    "target": "관내 6개월 이상 거주 주민으로 영구피임(정 ·난관) 복원 시술자",
-    "amount": "❍ 지원내용: 시술비 및 시술과 관련된 검사비의 본인부담금\r\n - (여자) 자궁난관이식술, 난관문합술/ (남",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170441&bnefType=all&svcId=402000000150",
-    "amountWon": 600000,
-    "amountText": "최대 60만 원",
-    "plain": "영구피임복원 시술비 및 시술과 관련된 검사비의 본인부담금 지원",
-    "who": "관내 6개월 이상 거주 주민으로 영구피임(정 ·난관) 복원 시술자",
-    "deadline": "2026-12-18",
-    "deadlineText": "2026.01.01~2026.12.18",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "군포시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 49,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "408000000527",
     "name": "북한이탈주민 정착 지원사업",
     "org": "경기도 안성시",

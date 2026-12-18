@@ -1,57 +1,5 @@
 [
   {
-    "id": "335000000105",
-    "name": "금정구 신입생 교복구입비 현금 지원",
-    "org": "부산광역시 금정구",
-    "summary": "(중)고교 입학생 등에게 교복구입비 지원",
-    "target": "○ 2026. 3. 1. 현재 금정구에 주민등록이 되어 있는 아래의 올해 신입생\r\n - 고등학교 입학생\r\n - 부산시가 아닌 ",
-    "amount": "○ 1회 1인 300,000원",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005833&bnefType=all&svcId=335000000105",
-    "amountWon": 300000,
-    "amountText": "300,000 원",
-    "plain": "(중)고교 입학생 등에게 교복구입비 지원",
-    "who": "2026",
-    "deadline": "2026-12-18",
-    "deadlineText": "2026.03.16~2026.12.18",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "금정구",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "고등학생"
-      ]
-    }
-  },
-  {
-    "id": "338000000417",
-    "name": "청년 구정참여 마일리지 및 인센티브 제공",
-    "org": "부산광역시 수영구",
-    "summary": "전국 18세~39세의 청년 누구나 수영구정에 참여하고 마일리지를 적립 포인트로 전환 지급",
-    "target": "수영구정에 참여하는 *18세 ~ 39세의 전국 청년 누구나",
-    "amount": "❍ 사업기간 : 2026. 1. ~ 12.\r\n❍ 참여대상 : 구정에 참여하는 *18세 ~ 39세의 전국 청년",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169716&bnefType=all&svcId=338000000417",
-    "amountWon": 65000000,
-    "amountText": "65,000천 원",
-    "plain": "전국 18세~39세의 청년 누구나 수영구정에 참여하고 마일리지를 적립 포인트로 전환 지급",
-    "who": "수영구정에 참여하는 *18세 ~ 39세의 전국 청년 누구나",
-    "deadline": "2026-12-18",
-    "deadlineText": "2026.01.01~2026.12.18",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "수영구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 39,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "327000000113",
     "name": "동구 여성청소년 보건위생용품 지원",
     "org": "부산광역시 동구",

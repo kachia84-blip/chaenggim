@@ -445,6 +445,33 @@
     }
   },
   {
+    "id": "353000000199",
+    "name": "[남동구] 난임부부 시술 개인약제비 지원(시술 후 원외약제비 청구)",
+    "org": "인천광역시 남동구",
+    "summary": "난임부부 시술비 개인 약제비 지급",
+    "target": "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 지원금 잔액이 남은 자(남동구 주민만 가능)",
+    "amount": "난임부부 시술비 지원대상자(인공, 체외)에게 지원금액 한도내에서 시술과 직접적 관련 있는 원외약  처방 약제",
+    "how": "정부24온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192522&bnefType=all&svcId=353000000199",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "난임부부 시술비 개인 약제비 지급",
+    "who": "난임부부 시술비 지원사업 대상자 중 해당 지원 회차의 지원금 잔액이 남은 자(남동구 주민만 가능)",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "남동구",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 48,
+      "income": null,
+      "need": [
+        "예비부모/난임"
+      ]
+    }
+  },
+  {
     "id": "353000000191",
     "name": "[남동구]산모·신생아 건강관리서비스 본인부담금 지원",
     "org": "인천광역시 남동구",

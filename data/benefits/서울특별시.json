@@ -1,32 +1,5 @@
 [
   {
-    "id": "313000000155",
-    "name": "(마포구)청년 면접정장 대여사업",
-    "org": "서울특별시 마포구",
-    "summary": "면접정장 무상 대여",
-    "target": "마포구 구직청년",
-    "amount": "면접정장 무상 대여(2박3일)",
-    "how": "정부24온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149716&bnefType=all&svcId=313000000155",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "면접정장 무상 대여",
-    "who": "마포구 구직청년",
-    "deadline": "2026-12-18",
-    "deadlineText": "2026.01.26~2026.12.18",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "마포구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "320000000311",
     "name": "국가유공자 인플루엔자 백신 및 접종 지원",
     "org": "서울특별시 관악구",
@@ -7551,7 +7524,7 @@
     "plain": "초등학생 이상의 자녀와 부모님(회당 40명)에게 천체관측프로그램 제공",
     "who": "초등학생 이상의 자녀와 부모님(회당 40명)",
     "deadline": null,
-    "deadlineText": "매월 26일 접수(주말, 공휴일일 경우 다음 평일 접수)",
+    "deadlineText": "매월 27일 접수(주말, 공휴일일 경우 다음 평일 접수)",
     "field": "보육·교육",
     "emoji": "🎒",
     "sigungu": "중랑구",
