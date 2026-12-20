@@ -2184,7 +2184,7 @@
     "summary": "백일해 접종비 지원",
     "target": "접종일 및 신청일 기준, 대전광역시 중구에 주민등록을 둔 임신부 및 배우자\r\n   (※ 단, 부부 중 최소 1명은 대한민국 국",
     "amount": "1. 사업개요\r\n  - 사업기간: 2026. 10. 1.(목) ~ 12. 14.(월) (※ 예산 소진 시 조",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2151817&bnefType=all&svcId=365000000390",
     "amountWon": null,
     "amountText": "",
