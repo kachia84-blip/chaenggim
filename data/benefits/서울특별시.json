@@ -15409,33 +15409,6 @@
     }
   },
   {
-    "id": "312000000125",
-    "name": "임신축하금 지원",
-    "org": "서울특별시 서대문구",
-    "summary": "출산예정일 1년 전부터 현재까지 계속하여 서대문구에 주민등록을 두고 실제 거주 임신부지원",
-    "target": "♥ 신청대상 : 출산예정일을 기준으로 1년 전부터 신청일 현재까지 계속하여 서대문구에 주민등록을 두고 실제 거주하고 있는 임산",
-    "amount": "- 현금지원 : 단태아 30만원, 쌍둥이 60만원, 세쌍둥이 이상 90만원",
-    "how": "방문신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2108203&bnefType=all&svcId=312000000125",
-    "amountWon": 900000,
-    "amountText": "90만 원",
-    "plain": "출산예정일 1년 전부터 현재까지 계속하여 서대문구에 주민등록을 두고 실제 거주 임신부지원",
-    "who": "♥ 신청대상 : 출산예정일을 기준으로 1년 전부터 신청일 현재까지 계속하여 서대문구에 주민등록을 두고 실제",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "서대문구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 44,
-      "income": null,
-      "need": [
-        "임산부"
-      ]
-    }
-  },
-  {
     "id": "322000000113",
     "name": "입양 및 가정위탁아동 지원",
     "org": "서울특별시 강남구",
@@ -17646,7 +17619,7 @@
     "summary": "자녀를 양육하는 장애인에게 양육지원금 지급",
     "target": "본인 또는 배우자가 출산한 만 7세 미만의 아동을 양육하면서 신청일 기준으로 1년 전부터 계속하여 광진구에 주민등록을 두고 거",
     "amount": "양육지원금은 신청을 한 날이 속하는 달부터 7세가 되는 날이 속하는 달의 전달까지 매월 10만원 지급",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001588&bnefType=all&svcId=304000000105",
     "amountWon": 1200000,
     "amountText": "매월 10만 원",
