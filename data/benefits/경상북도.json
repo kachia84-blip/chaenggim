@@ -1437,7 +1437,7 @@
     "summary": "출산가정에 진료비 지원",
     "target": "○ 세자녀 이상 가족 진료비 지원                          \r\n - 도내 주소지를 둔 세자녀 이상 가족 중",
     "amount": "○ 세자녀 이상 가족 진료비 지원\r\n - 의료기관 이용 시 진료비 본인부담금 지원(1가구 연간 5만원 이내)",
-    "how": "방문신청",
+    "how": "직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000843&bnefType=all&svcId=647000000108",
     "amountWon": 50000,
     "amountText": "연간 5만 원",
