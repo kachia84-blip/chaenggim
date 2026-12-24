@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T07:10:15+09:00",
+  "updated": "2026-12-24T11:04:54+09:00",
   "fullUpdated": "2026-12-24T07:10:15+09:00",
   "sources": {
     "benefits": {
@@ -11,7 +11,7 @@
       "ok": true
     },
     "seoul": {
-      "count": 204,
+      "count": 225,
       "ok": true
     }
   }
