@@ -75,6 +75,33 @@
     }
   },
   {
+    "id": "B55365500002",
+    "name": "저소득층 치과치료비 지원",
+    "org": "경북대학교치과병원",
+    "summary": "지역 내 저소득층 대상으로 치과진료비 지원",
+    "target": "○ 국민기초생활수급자, 차상위계층",
+    "amount": "○ 신청자격: 국민기초생활 수급자\r\n  (생계급여일반수급자(조건부 수급자 포함), 의료급여수급자, 보장시설수",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2001002&bnefType=all&svcId=B55365500002",
+    "amountWon": 1000000,
+    "amountText": "최대 100만 원",
+    "plain": "지역 내 저소득층 대상으로 치과진료비 지원",
+    "who": "국민기초생활수급자",
+    "deadline": "2026-12-31",
+    "deadlineText": "2026-06-01 ~ 2026-12-31",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": [
+        "JA0201"
+      ],
+      "need": []
+    }
+  },
+  {
     "id": "154300000306",
     "name": "(공익직불) 경관보전직불",
     "org": "농림축산식품부",

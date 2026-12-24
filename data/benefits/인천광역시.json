@@ -4549,31 +4549,6 @@
     }
   },
   {
-    "id": "628000000739",
-    "name": "아이 꿈 수당 지급",
-    "org": "인천광역시",
-    "summary": "아이 꿈 수당 지급",
-    "target": "○ 대상: 2016. 1. 1.~2016.12.31. 출생한 아동\r\n○ 지원요건:  ① 내지 ③를 충족하는 사람\r\n     ①",
-    "amount": "1. 지급대상: 2016. 1. 1.~2016. 12. 31.  출생한 아동\r\n     ※ 최초 신청으로 계",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2122203&bnefType=all&svcId=628000000739",
-    "amountWon": 600000,
-    "amountText": "월 5만 원",
-    "plain": "아이 꿈 수당 지급",
-    "who": "대상: 2016",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보호·돌봄",
-    "emoji": "🤝",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 9,
-      "ageMax": 10,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "628000000768",
     "name": "아이모아카드",
     "org": "인천광역시",

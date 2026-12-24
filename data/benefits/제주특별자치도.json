@@ -3237,6 +3237,35 @@
     }
   },
   {
+    "id": "929000000219",
+    "name": "제주특별자치도교육청 초·중·고 입학준비금 지원",
+    "org": "제주특별자치도교육청",
+    "summary": "초·중·고 모든 신입생을 대상으로 입학 준비 비용 일부 지원",
+    "target": "○ 지원대상\r\n 제주특별자치도 내 초·중·고등학교 1학년 신입생\r\n  - 특수학교의 초·중·고등학교에 준하는 과정 및 방송통신",
+    "amount": "○ 지원금액\r\n 초등학교 1학년 학생: 1인당 30만원\r\n 중·고등학교 1학년 학생: 1인당 20만원\r\n\r\n",
+    "how": "정부24온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2190621&bnefType=all&svcId=929000000219",
+    "amountWon": 300000,
+    "amountText": "1인당 30만 원",
+    "plain": "초·중·고 모든 신입생을 대상으로 입학 준비 비용 일부 지원",
+    "who": "지원대상",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 7,
+      "ageMax": 18,
+      "income": null,
+      "need": [
+        "초등학생",
+        "중학생",
+        "고등학생"
+      ]
+    }
+  },
+  {
     "id": "650000001164",
     "name": "조건불리지역 직불게 지급",
     "org": "제주특별자치도",

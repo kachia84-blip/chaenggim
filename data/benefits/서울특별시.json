@@ -15164,6 +15164,34 @@
     }
   },
   {
+    "id": "305000000286",
+    "name": "임산부 및 배우자 백일해 예방접종 지원",
+    "org": "서울특별시 동대문구",
+    "summary": "임산부 및 배우자 백일해 예방접종 지원",
+    "target": "○ 동대문구민(주민등록상 주소지, 외국인의 경우 등록된 체류지 기준) 중\r\n - 임신 27~36주 임신부 또는 출산 후 2개월",
+    "amount": "○ 임산부 및 배우자 백일해(Tdap) 무료 예방접종 지원\r\n - 임신부 : 매 임신 시 1회\r\n - 산모 ",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168602&bnefType=all&svcId=305000000286",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "임산부 및 배우자 백일해 예방접종 지원",
+    "who": "동대문구민(주민등록상 주소지",
+    "deadline": null,
+    "deadlineText": "2027. 1. 6.  ~ 2027. 12. 31.",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "동대문구",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 55,
+      "income": null,
+      "need": [
+        "임산부",
+        "출산/입양"
+      ]
+    }
+  },
+  {
     "id": "311000000137",
     "name": "임산부 및 영유아가정 아이맘택시",
     "org": "서울특별시 은평구",
@@ -15324,34 +15352,6 @@
       "ageMax": 55,
       "income": null,
       "need": []
-    }
-  },
-  {
-    "id": "305000000286",
-    "name": "임신부 백일해 예방접종 지원",
-    "org": "서울특별시 동대문구",
-    "summary": "임신부 백일해 예방접종 지원",
-    "target": "접종일 현재 동대문구에 주민등록을 두고 있는\r\n임신 27주 이상 36주 이내의 임신부 및\r\n임신기간에 접종하지 않은 분만 2주",
-    "amount": "접종일 현재 동대문구에 주민등록을 두고 있는\r\n임신 27주 이상 36주 이내의 임신부 및\r\n임신기간에 접종하",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168602&bnefType=all&svcId=305000000286",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "임신부 백일해 예방접종 지원",
-    "who": "접종일 현재 동대문구에 주민등록을 두고 있는",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "동대문구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 55,
-      "income": null,
-      "need": [
-        "임산부",
-        "출산/입양"
-      ]
     }
   },
   {
