@@ -460,14 +460,14 @@ function pickNote(item) {
 }
 
 function openPick(item) {
-  showDetail(item.emoji, item.title, false, [
+  showDetail(item.title, false, [
     ["무엇", item.plain], ["얼마", detailCopy(item.amountText, item.basis)], ["누가", pickWho(item.who)],
     ["어떻게", item.how], ["언제", item.when]
   ], item.url, { note: pickNote(item) });
 }
 
 function pickRow(item) {
-  return rowControl({ open: () => openPick(item) }, "row pick-row", emoji(item.emoji),
+  return rowControl({ open: () => openPick(item) }, "row pick-row",
     el("span", "row-text", el("span", "pick-title", el("span", "row-title", item.title),
       el("span", "pick-kind", item.kind)), el("span", "row-sub", item.plain), pickNote(item)),
     el("span", "status pick-amount", item.amountText));
@@ -521,7 +521,7 @@ function openDormant() {
       const counter = document.querySelector("#dormant-count");
       if (counter) counter.textContent = `${dormantCount()}/5`;
     });
-    const detail = button("", "row dormant-detail", () => showDetail(item.emoji, item.title, false, [
+    const detail = button("", "row dormant-detail", () => showDetail(item.title, false, [
       ["무엇", item.what], ["어디서", item.where], ["어떻게", item.how]
     ], item.url, { linkLabel: "사이트 열기" }));
     detail.append(el("span", "row-text", el("span", "row-title", item.title),
@@ -573,7 +573,7 @@ function yearendChecklist(today) {
     check.checked = checked.has(item.id);
     check.setAttribute("aria-label", item.title);
     const detail = el("div", "row-text yearend-detail",
-      el("span", "row-title", item.emoji ? emoji(item.emoji) : null, item.title),
+      el("span", "row-title", item.title),
       el("span", "row-meta", item.note), officialLink(item.url, "바로가기", "quiet-button text-button"));
     const row = { check, node: el("li", null,
       el("div", "dormant-row yearend-row", el("label", "check-target", check), detail)) };
@@ -648,10 +648,6 @@ function districtOrder(first, second, sigungu, near) {
   if (near) return districtRank(first, near) - districtRank(second, near);
   if (!sigungu) return 0;
   return Number(inDistrict(second, sigungu)) - Number(inDistrict(first, sigungu));
-}
-
-function weekEnd(today) {
-  return today + (7 - dayDate(today).getUTCDay()) % 7;
 }
 
 function targetGrades(text) {
@@ -743,11 +739,11 @@ function yearLongEvent(item) {
 }
 
 function weeklyEvents(today, now, sido, sigungu, near) {
-  const sunday = weekEnd(today);
+  const last = today + 6;
   const events = upcomingEvents(today)
     .filter(item => item.free === true && (!sido || item.sido === sido) &&
       (!near || Number.isFinite(districtRank(item, near))) && (homeShowAll || familyFit(item, profile, today).fits) &&
-      (item.applyDay >= today || (item.endDay >= today && item.startDay <= sunday) ||
+      (item.applyDay >= today || (item.endDay >= today && item.startDay <= last) ||
         (item.applyOpening?.day <= today + 14 && applicationStartsLater(item.applyOpening, today, now))))
     .map(item => ({ ...item, day: Math.max(today, item.startDay) }))
     .sort((a, b) => a.day - b.day || districtOrder(a, b, sigungu, near) ||
@@ -773,18 +769,6 @@ function shortTarget(text = "") {
 }
 
 function homeEventRow(item, sigungu, status) {
-  const thumbnail = el("span", "home-event-image");
-  if (item.source === "seoul") {
-    // 서울 예약 사진은 원본이 장당 2MB 안팎이라 휴대폰 데이터·배터리를 아끼려고 분야 이모지로 대신한다.
-    thumbnail.append(emoji(item.emoji));
-  } else if (item.image) {
-    const image = el("img");
-    image.alt = "";
-    image.loading = "lazy";
-    image.addEventListener("error", () => image.remove(), { once: true });
-    image.src = item.image;
-    thumbnail.append(image);
-  }
   const [, month, day] = dateParts(item.endDay);
   const multiDay = item.startDay !== item.endDay ? `~${month}.${day}까지` : "";
   const nearby = (sigungu || item.source === "seoul") && !inDistrict(item, sigungu) ? item.sigungu : "";
@@ -793,11 +777,33 @@ function homeEventRow(item, sigungu, status) {
   const child = childFitText(familyFit(item, profile).child);
   const metaLine = meta || child ? el("span", "row-meta", meta, child &&
     el("span", "child-fit", (meta ? " · " : "") + child)) : null;
-  const row = rowControl({ open: () => openEvent(item) }, "row home-event-row", thumbnail,
-    el("span", "row-text", el("span", "row-title", item.title), metaLine, sampleLabel(item)),
-    status);
+  const row = rowControl({ open: () => openEvent(item) }, "row home-event-row",
+    el("span", "row-text", status, el("span", "row-title", item.title), metaLine, sampleLabel(item)));
   row.id = eventRowId(item);
   return row;
+}
+
+// 달력 목록 · 왼쪽에 날짜를 크게 한 번만 쓰고, 같은 날이 이어지면 비운다. day가 null이면 이미 하고 있는 것.
+function dayCell(day, today) {
+  if (day === null) return el("span", "day-cell", el("b", "day-word", "진행 중"));
+  const [year, month, date] = dateParts(day);
+  const weekday = dayDate(day).getUTCDay();
+  const [thisYear, thisMonth] = dateParts(today);
+  const other = year !== thisYear || month !== thisMonth;
+  return el("span", "day-cell" + (weekday === 0 ? " sun" : weekday === 6 ? " sat" : ""), el("b", null, String(date)),
+    other ? `${month}월 ${weekdays[weekday]}` : weekdays[weekday] + "요일");
+}
+
+function datedItems(entries, today, previous) {
+  return entries.map(({ day, control }) => {
+    const same = day === previous;
+    previous = day;
+    return el("li", same ? "same-day" : null, same ? null : dayCell(day, today), control);
+  });
+}
+
+function datedListing(entries, today) {
+  return el("ul", "dated", ...datedItems(entries, today));
 }
 
 // 오늘 마감인데 마감 시각이 이미 지났으면 신청할 수 없다.
@@ -812,7 +818,8 @@ function homeOpeningStatus(start, today) {
   const soon = day <= today + 1;
   const date = day === today ? "오늘" : day === today + 1 ? "내일"
     : dateLabel(day) + "(" + weekdays[dayDate(day).getUTCDay()] + ")";
-  return el("span", soon ? "status countdown" : "status", date + (time === null ? "" : " " + koreanTime.format(time)));
+  return el("span", soon ? "status countdown" : "status",
+    date + (time === null ? "" : " " + koreanTime.format(time)) + " 신청 열림");
 }
 
 function homeRecentStatus(item, today) {
@@ -858,7 +865,8 @@ function homeVacation(today, now, sigungu, shown) {
   const { label } = events[0].child;
   const rows = events.slice(0, 3).map(({ item, opensLater }) => {
     shown.add(item.id);
-    return homeEventRow(item, sigungu, opensLater ? homeOpeningStatus(item.applyOpening, today) : homeDayStatus(item, today, now));
+    return { day: item.startDay < today ? null : item.startDay, control: homeEventRow(item, sigungu,
+      opensLater ? homeOpeningStatus(item.applyOpening, today) : homeDayStatus(item, today, now)) };
   });
   const more = events.length > rows.length ? tabLink("events", `방학 프로그램 ${events.length}건 모두 보기`,
     "quiet-button text-button") : null;
@@ -869,7 +877,7 @@ function homeVacation(today, now, sigungu, shown) {
     eventRegion = ["", ""];
     eventFamilyFilter = true;
   });
-  return el("section", null, el("h2", "section-label", `겨울방학 · ${label}${childParticle(label)} 갈 곳`), listing(rows), more);
+  return el("section", null, el("h2", "section-label", `겨울방학 · ${label}${childParticle(label)} 갈 곳`), datedListing(rows, today), more);
 }
 
 function takeHomeEvents(items, limit) {
@@ -903,42 +911,48 @@ function homeLocation(sido, near) {
 }
 
 function homeEvents(today, now, sido, sigungu) {
-  const sunday = weekEnd(today);
   const near = nearDistricts(sido, sigungu);
   const activeNear = homeShowAll ? null : near;
   const compareDistrict = (a, b) => districtOrder(a, b, sigungu, activeNear);
   const all = weeklyEvents(today, now, sido, sigungu, activeNear);
-  // 서울 예약은 신청만 이번 주이고 행사는 몇 주 뒤인 경우가 많아 요일 목록에는 이번 주 행사만 둔다.
-  const events = all.filter(item => item.day <= sunday && (homeShowAll || !yearLongEvent(item)));
-  const counts = new Map();
-  for (const item of events) counts.set(item.day, (counts.get(item.day) ?? 0) + 1);
-  if (!counts.has(homeEventDay)) homeEventDay = null;
-  const filters = el("div", "filters home-filters");
-  filters.setAttribute("role", "group");
-  filters.setAttribute("aria-label", "행사 요일");
-  const chip = (day, label) => {
-    const control = button(label, "chip", () => {
-      homeEventDay = day;
-      render({ focusFilter: control.dataset.filter });
+  // 서울 예약은 신청만 이번 주이고 행사는 몇 주 뒤인 경우가 많아 날짜 목록에는 7일 안 행사만 둔다.
+  const events = all.filter(item => item.day <= today + 6 && (homeShowAll || !yearLongEvent(item)));
+  const opening = all.filter(item => item.applyOpening?.day <= today + 14 &&
+    applicationStartsLater(item.applyOpening, today, now));
+  const onDay = day => new Set([...events.filter(item => item.day === day),
+    ...opening.filter(item => item.applyOpening.day === day)].map(item => item.id)).size;
+  const week = el("div", "week");
+  week.setAttribute("role", "group");
+  week.setAttribute("aria-label", "날짜 고르기");
+  if (homeEventDay !== null && (homeEventDay < today || homeEventDay > today + 6)) homeEventDay = null;
+  for (let day = today; day <= today + 6; day++) {
+    const count = onDay(day);
+    const weekday = dayDate(day).getUTCDay();
+    const cell = button("", weekday === 0 ? "sun" : weekday === 6 ? "sat" : "", () => {
+      homeEventDay = homeEventDay === day ? null : day;
+      render({ focusFilter: cell.dataset.filter });
     });
-    control.dataset.filter = day ?? "all";
-    control.setAttribute("aria-pressed", String(homeEventDay === day));
-    return control;
-  };
-  filters.append(chip(null, `전체 ${events.length}`));
-  for (const [day, count] of counts) {
-    const label = day === today ? "오늘" : day === today + 1 ? "내일" :
-      day <= sunday ? weekdays[dayDate(day).getUTCDay()] : dateLabel(day);
-    filters.append(chip(day, `${label} ${count}`));
+    cell.append(day === today ? "오늘" : weekdays[weekday], el("b", null, String(dateParts(day)[2])),
+      el("small", null, count ? count + "건" : ""));
+    cell.dataset.filter = day;
+    cell.disabled = !count && homeEventDay !== day;
+    cell.setAttribute("aria-pressed", String(homeEventDay === day));
+    if (day === today && homeEventDay === null) cell.setAttribute("aria-current", "date");
+    week.append(cell);
   }
+  const showAllDays = homeEventDay === null ? null : el("div", "home-location day-only",
+    el("p", null, dateLabel(homeEventDay) + " " + weekdays[dayDate(homeEventDay).getUTCDay()] + "요일만 보는 중"),
+    button("전체 보기", "quiet-button text-button", () => { homeEventDay = null; render({ focusMain: true }); }));
   const sections = [];
   const applications = homeEventDay === null ? all : [];
-  const soon = takeHomeEvents(applications
-    .filter(item => item.applyOpening?.day <= today + 14 && applicationStartsLater(item.applyOpening, today, now))
-    .sort((a, b) => compareApplicationStarts(a, b) || compareDistrict(a, b)), 5);
+  const soon = takeHomeEvents(opening.filter(item => homeEventDay === null || item.applyOpening.day === homeEventDay)
+    .sort((a, b) => compareApplicationStarts(a, b) || compareDistrict(a, b)), homeEventDay === null ? 5 : 20);
   if (soon.length) {
-    sections.push(el("section", null, el("h2", "section-label", "곧 신청 열림"),
-      listing(soon.map(item => homeEventRow(item, sigungu, homeOpeningStatus(item.applyOpening, today))))));
+    sections.push(el("section", null, el("h2", "section-label", "곧 신청 열림"), datedListing(soon.map(item => {
+      const { day, time } = item.applyOpening;
+      return { day, control: homeEventRow(item, sigungu,
+        el("span", "status countdown", time === null ? "신청 열림" : koreanTime.format(time) + " 신청 열림")) };
+    }), today)));
   }
   const recent = applications.filter(item => item.applyOpening?.day >= today - 7 &&
     !applicationStartsLater(item.applyOpening, today, now) && applyOpen(item, today, now))
@@ -956,30 +970,26 @@ function homeEvents(today, now, sido, sigungu) {
     const heading = el("div", "home-section-heading", el("h2", "section-label", "방금 열림 · 자리 있음"),
       seatStatusTime ? el("span", "row-meta", "자리 현황 " + seatStatusTime + " 기준") : null);
     sections.push(el("section", null, heading,
-      listing(opened.map(item => homeEventRow(item, sigungu, homeRecentStatus(item, today)))), applyMore));
+      datedListing(opened.map(item => ({ day: item.applyOpening.day,
+        control: homeEventRow(item, sigungu, homeRecentStatus(item, today)) })), today), applyMore));
   }
   const shown = new Set([...soon, ...opened].map(item => item.id));
-  const vacation = homeVacation(today, now, sigungu, shown);
+  const vacation = homeEventDay === null ? homeVacation(today, now, sigungu, shown) : null;
   if (vacation) sections.push(vacation);
   const selected = events.filter(item => !shown.has(item.id) && (homeEventDay === null || item.day === homeEventDay));
-  const groups = new Map();
-  for (const item of takeHomeEvents(selected, 12)) {
-    if (!groups.has(item.day)) groups.set(item.day, []);
-    groups.get(item.day).push(homeEventRow(item, sigungu, homeDayStatus(item, today, now)));
-  }
-  for (const [day, rows] of groups) {
-    sections.push(el("section", null,
-      el("h2", "section-label", weekdays[dayDate(day).getUTCDay()] + "요일 " + dateLabel(day)), listing(rows)));
-  }
+  const week7 = takeHomeEvents(selected, 12).map(item => ({ day: item.day,
+    control: homeEventRow(item, sigungu, homeDayStatus(item, today, now)) }));
+  if (week7.length) sections.push(el("section", null, el("h2", "section-label", "7일 안에 가는 무료 행사"),
+    datedListing(week7, today)));
   const more = tabLink("events", "공연 탭에서 더 보기", "quiet-button text-button card-link");
   more.addEventListener("click", () => {
     eventFilter = "free";
     eventCategory = "전체";
     eventQuery = "";
   });
-  return [homeLocation(sido, near), filters, dataNotice(eventDataKeys),
+  return [week, showAllDays ?? homeLocation(sido, near), dataNotice(eventDataKeys),
     sections.length ? el("div", "home-event-groups", ...sections)
-      : el("p", "state", "이번 주 무료 행사가 없어요"), more];
+      : el("p", "state", "7일 안에 맞는 무료 행사가 없어요"), more];
 }
 
 function tipCard(today) {
@@ -987,7 +997,7 @@ function tipCard(today) {
   const dayOfYear = today - dayNumber(year + "-01-01");
   const tip = data.tips[dayOfYear % data.tips.length];
   return el("section", "card", el("h2", null, "오늘의 생활정보"), tip
-    ? el("div", "tip-content", el("span", "row-meta", emoji(tip.emoji), tip.category),
+    ? el("div", "tip-content", el("span", "row-meta", tip.category),
       el("h3", null, tip.title), el("p", null, tip.body),
       officialLink(tip.link, "공식 안내 보기", "quiet-button text-button"))
     : el("p", "state", "오늘 표시할 생활정보가 없어요."));
@@ -1026,9 +1036,7 @@ function renderToday(today, now) {
       eventFilter = "saved"; eventCategory = "전체"; eventRegion = ["", ""]; eventQuery = "";
     });
   }
-  const date = el("time", null, koreanDate.format(dayDate(today)));
-  date.dateTime = dayDate(today).toISOString().slice(0, 10);
-  return [pageHead("이번 주 무료 행사", el("p", null, (sigungu || sido || "전국") + " · ", date)),
+  return [el("h1", "sr-only", koreanDate.format(dayDate(today)) + " 무료 행사"),
     ...homeEvents(today, now, sido, sigungu), el("div", "stack home-extras",
       yearendChecklist(today),
       el("section", null, el("h2", "section-label", "그 밖에 챙길 것"),
@@ -1181,7 +1189,7 @@ function readyToReceive(item, today) {
 }
 
 function openBenefit(item) {
-  showDetail(item.emoji, item.name, item.sample, [
+  showDetail(item.name, item.sample, [
     ["무엇", item.plain || item.summary], ["누가", detailCopy(item.who, item.target)],
     ["얼마", detailCopy(item.amountText, item.amount)], ["어떻게 신청", item.how],
     ["마감", item.deadlineText || "상시"]
@@ -1208,7 +1216,7 @@ function usefulWho(item) {
 function benefitRow(item, today) {
   const status = statusText(item.deadline ? dDay(item.endDay - today) : "상시");
   const preview = niceAmount(item.amountText) || usefulWho(item) || item.plain;
-  return rowControl({ open: () => openBenefit(item) }, "row benefit-row", emoji(item.emoji),
+  return rowControl({ open: () => openBenefit(item) }, "row benefit-row",
     el("span", "row-text", el("span", "row-title", item.name), preview && el("span", "row-sub", preview),
       item.org ? el("span", "row-meta", item.org) : null, conditionLabel(item), sampleLabel(item)), status);
 }
@@ -1293,7 +1301,7 @@ function taxStatus(item, today) {
 }
 
 function openTax(item) {
-  showDetail(item.emoji, item.title, false, [
+  showDetail(item.title, false, [
     ["기간", periodLabel(item.startDay, item.endDay)], ["대상", taxWho[item.who]],
     ["신고·납부 내용", item.what], ["신고·납부 방법", item.how], ["챙길 점", item.tip]
   ], item.link);
@@ -1324,14 +1332,14 @@ function renderTaxes(today) {
     const nextMonth = Date.UTC(year, taxMonth, 1) / DAY_MS;
     items = items.filter(item => item.startDay < nextMonth && item.endDay >= monthStart);
   }
-  const rows = items.map(item => rowControl({ open: () => openTax(item) }, "row", emoji(item.emoji),
-    el("span", "row-text", el("span", "row-title", item.title),
-      el("span", "row-sub", periodLabel(item.startDay, item.endDay)),
-      el("span", "row-meta", taxWho[item.who]), el("span", "row-note", item.tip)),
-    statusText(taxStatus(item, today))));
+  const rows = items.map(item => ({ day: item.startDay > today ? item.startDay : item.endDay,
+    control: rowControl({ open: () => openTax(item) }, "row",
+      el("span", "row-text", statusText(taxStatus(item, today)), el("span", "row-title", item.title),
+        el("span", "row-sub", periodLabel(item.startDay, item.endDay) + " · " + taxWho[item.who]),
+        el("span", "row-note", item.tip))) }));
   return [pageHead("세금", el("p", null, year + "년 세금 달력")), monthStrip(year, currentMonth),
     el("p", "month-caption", taxMonth ? taxMonth + "월 일정" : "다가오는 일정"),
-    dataNotice(["taxes"]), cardList(rows, "다가오는 세금 일정이 없어요.")];
+    dataNotice(["taxes"]), rows.length ? datedListing(rows, today) : el("p", "state", "다가오는 세금 일정이 없어요")];
 }
 
 // 공연 · 공연 기간과 티켓·신청 시작은 각각 표시한다.
@@ -1548,7 +1556,7 @@ function openEvent(item) {
       } catch (error) { if (error.name !== "AbortError") console.warn("공유하지 못했어요.", error); }
     });
   }
-  showSheet(el("span", "detail-title", emoji(item.emoji), item.title), sampleLabel(item), list,
+  showSheet(item.title, sampleLabel(item), list,
     el("div", "sheet-actions event-actions", link, calendar, saved, share));
 }
 
@@ -1558,7 +1566,7 @@ function eventRow(item, today, now) {
     ? el("span", "row-meta", "신청 마감 " + dateLabel(item.applyDay) + (item.applyEndTime ? " " + item.applyEndTime : ""))
     : null;
   const child = childFitText(familyFit(item, profile, today).child);
-  const row = rowControl({ open: () => openEvent(item) }, "row event-row", emoji(item.emoji), el("span", "row-text",
+  const row = rowControl({ open: () => openEvent(item) }, "row event-row", el("span", "row-text",
     el("span", "row-title", item.title), el("span", "row-sub", item.venue),
     child ? el("span", "row-meta child-fit", child) : null,
     el("span", "row-meta", periodLabel(item.startDay, item.endDay)), price, deadline,
@@ -1638,13 +1646,13 @@ function eventResults(events, today, now, region, near, family) {
   matches.sort((a, b) => compare(a, b) || (near ? districtRank(a, near) - districtRank(b, near) : 0));
   // 전국·전체면 1천 줄이 넘어 휴대폰이 버벅이므로 지원금 탭처럼 40줄씩 그린다.
   let shownCount = BENEFIT_PAGE_SIZE;
-  const row = item => eventRow(item, today, now);
-  const list = listing(matches.slice(0, shownCount).map(row));
+  const row = item => ({ day: item.startDay < today ? null : item.startDay, control: eventRow(item, today, now) });
+  const list = datedListing(matches.slice(0, shownCount).map(row), today);
   const more = button("더 보기", "quiet-button text-button card-link", () => {
     const next = matches.slice(shownCount, shownCount + BENEFIT_PAGE_SIZE).map(row);
-    list.append(...next.map(control => el("li", null, control)));
+    list.append(...datedItems(next, today, row(matches[shownCount - 1]).day));
     shownCount += BENEFIT_PAGE_SIZE;
-    next[0]?.focus();
+    next[0]?.control.focus();
     if (shownCount >= matches.length) more.parentElement.remove();
   });
   const results = matches.length ? el("div", "card list-card", list,
@@ -1677,13 +1685,13 @@ function showSheet(title, context, ...body) {
   heading.focus({ preventScroll: true });
 }
 
-function showDetail(icon, title, sample, details, url, { linkLabel = "공식 안내 보기", note = null } = {}) {
+function showDetail(title, sample, details, url, { linkLabel = "공식 안내 보기", note = null } = {}) {
   const label = sampleLabel({ sample });
   const list = el("dl", null, ...details.filter(([, content]) => content)
     .map(([term, content]) => el("div", "sheet-section", el("dt", null, term), el("dd", null, content))));
   const link = officialLink(url, linkLabel, "action");
   const context = label && note ? el("div", "heading-line", label, note) : label ?? note;
-  showSheet(el("span", "detail-title", emoji(icon), title), context, list,
+  showSheet(title, context, list,
     link ? el("div", "sheet-actions", link) : null);
 }
 
@@ -1721,12 +1729,6 @@ function button(label, className, action) {
   return node;
 }
 
-function emoji(value) {
-  const node = el("span", "row-icon", value || "📌");
-  node.setAttribute("aria-hidden", "true");
-  return node;
-}
-
 function officialLink(url, label, className) {
   if (typeof url !== "string" || !/^https:\/\//i.test(url)) return null;
   const node = el("a", className, label);
@@ -1758,10 +1760,6 @@ function pageHead(title, description, action) {
 
 function listing(rows) {
   return el("ul", "perforated", ...rows.map(row => el("li", null, row)));
-}
-
-function cardList(rows, empty) {
-  return rows.length ? el("div", "card list-card", listing(rows)) : el("p", "state", empty);
 }
 
 function render(options = {}) {
