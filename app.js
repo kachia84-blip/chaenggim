@@ -1406,18 +1406,6 @@ function eventMatches(item, today, now) {
   return true;
 }
 
-function initialEventRegion(events, near) {
-  if (near) return nearbyEventRegion;
-  const sido = profile.sido === "모름" ? "" : profile.sido ?? "";
-  const sigungu = profile.sigungu === "모름" ? "" : profile.sigungu ?? "";
-  if (sido) return [sido, sigungu];
-  if (sigungu) {
-    const matches = new Set(events.filter(item => item.sido && inDistrict(item, sigungu)).map(item => item.sido));
-    if (matches.size === 1) return [[...matches][0], sigungu];
-  }
-  return ["", ""];
-}
-
 function shortEventRegion(sido) {
   const shortNames = {
     충청북도: "충북", 충청남도: "충남", 경상북도: "경북", 경상남도: "경남", 전라북도: "전북", 전라남도: "전남"
@@ -1578,7 +1566,7 @@ function eventRow(item, today, now) {
 function renderEvents(today, now) {
   const events = upcomingEvents(today);
   const near = nearDistricts(profile.sido, profile.sigungu);
-  const region = (eventRegion?.[2] && !near ? undefined : eventRegion) ?? initialEventRegion(events, near);
+  const region = (eventRegion?.[2] && !near ? undefined : eventRegion) ?? ["", ""];  // 공연은 멀리도 가므로 기본은 전국(2026-12-26 사용자)
   const activeNear = region[2] ? near : null;
   const filters = el("div", "filters event-condition-filters");
   filters.setAttribute("role", "group");
