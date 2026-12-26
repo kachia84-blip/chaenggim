@@ -279,17 +279,58 @@ a { color: inherit; }
 .chip:hover { background: var(--shade); }
 .chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: var(--paper); }
 .event-condition-filters .chip, .event-category-filters .chip { white-space: nowrap; }
-.event-region { max-width: 100%; }
-.event-category-filters {
+.event-find { display: grid; grid-template-columns: minmax(0, 1fr) auto; align-items: end; gap: 8px; margin-bottom: 8px; }
+.event-region { max-width: 136px; }
+.event-condition-filters, .event-category-filters {
   flex-wrap: nowrap;
   overflow-x: auto;
   scrollbar-width: none;
   margin-inline: -20px;
   padding-inline: 12px;
 }
-.event-category-filters::-webkit-scrollbar { display: none; }
+.event-condition-filters { padding-inline: 20px; }
+.event-category-filters { margin-bottom: 0; border-bottom: 1px solid var(--hairline); }
+:is(.event-condition-filters, .event-category-filters, .hero, .rail)::-webkit-scrollbar { display: none; }
 .event-category-filters .chip { padding-inline: 8px; border: 0; color: var(--secondary); }
-.event-category-filters .chip[aria-pressed="true"] { background: transparent; color: var(--text); font-weight: 700; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 8px; }
+.event-category-filters .chip[aria-pressed="true"] { background: transparent; color: var(--text); font-weight: 700; box-shadow: inset 0 -3px var(--text); }
+
+/* 공연 포스터: 색은 포스터만 갖고 둘레는 흑백 */
+.hero, .rail {
+  display: flex;
+  gap: 12px;
+  margin-inline: -20px;
+  padding-inline: 20px;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-padding-inline: 20px;
+  scrollbar-width: none;
+}
+.hero { margin-top: 20px; }
+.poster-card { display: block; min-width: 0; padding: 0; border: 0; background: transparent; text-align: left; overflow-wrap: anywhere; }
+.hero .poster-card { flex: 0 0 82%; scroll-snap-align: start; }
+.rail .poster-card { flex: 0 0 140px; scroll-snap-align: start; }
+.hero .poster-card, .rail .poster-card, .wall .poster-card { align-self: start; }
+.poster { display: grid; aspect-ratio: 3 / 4; overflow: hidden; background: var(--shade); }
+.hero .poster { aspect-ratio: 4 / 5; }
+.poster img { display: block; width: 100%; height: 100%; min-height: 0; object-fit: cover; object-position: top; }
+.poster > span { align-self: end; padding: 12px; font-weight: 700; line-height: 1.4; }
+.poster-card > .row-meta { display: block; }
+.poster-title {
+  display: -webkit-box;
+  margin: 8px 0 4px;
+  overflow: hidden;
+  font-weight: 600;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+.hero .poster-title { margin-top: 12px; font-size: 22px; font-weight: 800; line-height: 1.3; letter-spacing: -.03em; }
+.poster-head { display: flex; align-items: center; justify-content: space-between; min-height: 44px; margin: 32px 0 8px; }
+.poster-head h2 { font-size: 20px; font-weight: 800; letter-spacing: -.03em; }
+.poster-head .quiet-button { margin-right: -8px; padding-inline: 8px; white-space: nowrap; }
+.shelf-head { margin-top: 16px; }
+.wall { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px 12px; }
+.all-events { width: 100%; margin-top: 32px; border: 1px solid var(--text); color: var(--text); font-weight: 600; }
 .chip[aria-current="date"] { color: var(--red); font-weight: 700; }
 .chip[aria-current="date"][aria-pressed="true"] { color: var(--paper); }
 .month-caption { margin: 24px 0 8px; font-size: 18px; font-weight: 700; }

@@ -1345,8 +1345,9 @@ function renderTaxes(today) {
 // 공연 · 공연 기간과 티켓·신청 시작은 각각 표시한다.
 const eventFilters = { all: "전체", free: "무료", apply: "신청 가능", tickets: "티켓 오픈", vacation: "방학" };
 const eventRealms = {
-  "음악": ["음악/콘서트", "국악"],
-  "연극·뮤지컬": ["연극", "뮤지컬/오페라", "무용/발레"],
+  "뮤지컬": ["뮤지컬/오페라"],
+  "콘서트": ["음악/콘서트", "국악"],
+  "연극": ["연극", "무용/발레"],
   "전시": ["전시", "전시/관람", "미술제작", "역사"],
   "체험·교육": ["교육/체험", "교육체험", "공예/취미", "교양/어학", "도시농업", "자연/과학", "스포츠"],
   "숲·공원": ["공원탐방", "산림여가"],
@@ -1357,6 +1358,7 @@ const eventRealms = {
 let eventFilter = "all";
 let eventFamilyFilter;
 let eventCategory = "전체";
+let eventShelf = null;  // null이면 포스터 첫 화면, 아니면 "soon"·"ends"·"free"(포스터 모음)·"all"(날짜순)
 const nearbyEventRegion = ["서울특별시", "", true];
 let eventRegion;
 let eventQuery = "";
@@ -1579,9 +1581,9 @@ function renderEvents(today, now) {
     if (key === "vacation" && eventFilter !== key && !showVacation(today)) continue;
     filters.append(eventChip(label, "event-condition-" + key, eventFilter === key, () => {
       eventFilter = key;
+      eventShelf = null;
     }));
   }
-  filters.append(eventRegionSelect(events, region, near));
   const savedCount = new Set(events.filter(item => savedEvents.has(item.id)).map(item => item.id)).size;
   if (savedCount || eventFilter === "saved") filters.append(eventChip(`관심 ${savedCount}`, "event-condition-saved",
     eventFilter === "saved", () => { eventFilter = "saved"; }));
@@ -1593,7 +1595,102 @@ function renderEvents(today, now) {
     eventQuery = event.target.value;
     results.replaceChildren(...eventResults(events, today, now, region, activeNear, family));
   });
-  return [pageHead("공연"), search, filters, dataNotice(eventDataKeys), results];
+  const find = el("div", "event-find", search, eventRegionSelect(events, region, near));
+  return [pageHead("공연"), find, filters, dataNotice(eventDataKeys), results];
+}
+
+// 포스터 · 조건·검색이 없을 때 공연 탭 첫 화면(2026-12-26 사용자가 고른 시안 A).
+const posterRealms = new Set(["뮤지컬", "콘서트", "연극", "전시", "축제"].flatMap(key => eventRealms[key]));
+const ENDING_DAYS = 9;
+// loading="lazy"는 화면 한참 아래까지 미리 받아(첫 화면 13MB) 보일 때만 받는다.
+const posterLoader = new IntersectionObserver(entries => {
+  for (const { isIntersecting, target } of entries) {
+    if (!isIntersecting) continue;
+    posterLoader.unobserve(target);
+    target.src = target.dataset.src;
+  }
+}, { rootMargin: "120px" });
+
+function posterWhen(item, today) {
+  const word = day => day === today ? "오늘" : day === today + 1 ? "내일" : null;
+  if (item.startDay >= today) {
+    const start = word(item.startDay);
+    if (!start) return el("span", "row-meta", periodLabel(item.startDay, item.endDay));
+    return el("span", "row-meta", el("span", "countdown", start),
+      item.endDay > item.startDay ? " ~ " + dateLabel(item.endDay) : null);
+  }
+  const left = item.endDay - today;
+  if (left > ENDING_DAYS) return el("span", "row-meta", "~ " + dateLabel(item.endDay));
+  const end = word(item.endDay);
+  return el("span", "row-meta", el("span", "countdown", end ? end + "까지" : left + "일 남음"),
+    end ? null : " · ~ " + dateLabel(item.endDay));
+}
+
+function posterCard(item, today) {
+  const poster = el("span", "poster");
+  const title = item.title.replace(/^\s*(?:\[[^\]]*\]\s*)+/, "") || item.title;
+  const showTitle = () => poster.replaceChildren(el("span", null, title));
+  if (/^https:\/\//i.test(item.image ?? "")) {
+    const image = el("img");
+    image.alt = "";
+    image.decoding = "async";
+    image.referrerPolicy = "no-referrer";
+    image.addEventListener("error", showTitle);
+    image.dataset.src = item.image;
+    posterLoader.observe(image);
+    poster.append(image);
+  } else showTitle();
+  const child = childFitText(familyFit(item, profile, today).child);
+  return rowControl({ open: () => openEvent(item) }, "poster-card", poster, el("span", "poster-title", title),
+    el("span", "row-meta", [item.sido ? shortEventRegion(item.sido) : "", item.venue].filter(Boolean).join(" · ")),
+    posterWhen(item, today), child ? el("span", "row-meta child-fit", child) : null);
+}
+
+function posterShelves(matches, today) {
+  const shows = eventCategory === "전체" ? matches.filter(item => posterRealms.has(item.realm)) : matches;
+  const byEnd = (a, b) => a.endDay - b.endDay;
+  return {
+    soon: { title: "곧 시작해요", items: shows.filter(item => item.startDay >= today) },
+    ends: { title: "곧 끝나요", items: shows.filter(item => item.startDay < today && item.endDay >= today &&
+      item.endDay <= today + ENDING_DAYS).sort(byEnd) },
+    free: { title: "무료로 봐요", items: shows.filter(item => item.free === true && item.endDay >= today).sort(byEnd) }
+  };
+}
+
+function openShelf(key) {
+  eventShelf = key;
+  render();
+  window.scrollTo(0, 0);
+  main.querySelector(".shelf-head button")?.focus({ preventScroll: true });
+}
+
+function posterHome(shelves, total, today) {
+  const nodes = [];
+  const heroes = shelves.soon.items.slice(0, 6);
+  if (heroes.length) nodes.push(el("div", "hero", ...heroes.map(item => posterCard(item, today))));
+  for (const [key, { title, items }] of Object.entries(shelves)) {
+    const rail = (key === "soon" ? items.slice(heroes.length) : items).slice(0, 10);
+    if (!rail.length) continue;
+    const all = button("전체 " + items.length, "quiet-button", () => openShelf(key));
+    all.setAttribute("aria-label", title + " 전체 " + items.length + "건 보기");
+    nodes.push(el("section", null, el("div", "poster-head", el("h2", null, title), all),
+      el("div", "rail", ...rail.map(item => posterCard(item, today)))));
+  }
+  nodes.push(button("날짜순으로 모두 보기 " + total, "quiet-button all-events", () => openShelf("all")));
+  return nodes;
+}
+
+function posterWall(items, today) {
+  let shownCount = BENEFIT_PAGE_SIZE;
+  const wall = el("div", "wall", ...items.slice(0, shownCount).map(item => posterCard(item, today)));
+  const more = button("더 보기", "quiet-button all-events", () => {
+    const next = items.slice(shownCount, shownCount + BENEFIT_PAGE_SIZE).map(item => posterCard(item, today));
+    wall.append(...next);
+    shownCount += BENEFIT_PAGE_SIZE;
+    next[0]?.focus();
+    if (shownCount >= items.length) more.remove();
+  });
+  return items.length > shownCount ? [wall, more] : [wall];
 }
 
 function eventResults(events, today, now, region, near, family) {
@@ -1632,6 +1729,23 @@ function eventResults(events, today, now, region, near, family) {
   const compare = eventFilter === "apply" ? (a, b) => compareApplicationStarts(b, a)
     : (a, b) => Number(yearLongEvent(a)) - Number(yearLongEvent(b)) || a.startDay - b.startDay;
   matches.sort((a, b) => compare(a, b) || (near ? districtRank(a, near) - districtRank(b, near) : 0));
+  let shelfHead = null;
+  if (eventFilter === "all" && !terms.length && matches.length) {
+    const shelves = posterShelves(matches, today);
+    if (!eventShelf && Object.values(shelves).some(shelf => shelf.items.length)) {
+      return [categories, ...posterHome(shelves, matches.length, today)];
+    }
+    if (eventShelf) {
+      const shelf = shelves[eventShelf];
+      const count = shelf ? shelf.items.length : matches.length;
+      shelfHead = el("div", "poster-head shelf-head", el("h2", null, (shelf?.title ?? "날짜순") + " " + count),
+        button("포스터 첫 화면", "quiet-button text-button", () => openShelf(null)));
+      if (shelf) {
+        return [categories, shelfHead, ...(count ? posterWall(shelf.items, today)
+          : [el("p", "state", "이 분야에는 아직 없어요")])];
+      }
+    }
+  }
   // 전국·전체면 1천 줄이 넘어 휴대폰이 버벅이므로 지원금 탭처럼 40줄씩 그린다.
   let shownCount = BENEFIT_PAGE_SIZE;
   const row = item => ({ day: item.startDay < today ? null : item.startDay, control: eventRow(item, today, now) });
@@ -1654,7 +1768,7 @@ function eventResults(events, today, now, region, near, family) {
         eventQuery = "";
         render({ focusFilter: "event-condition-all" });
       }));
-  return [categories, results];
+  return [categories, shelfHead, results].filter(Boolean);
 }
 
 // 시트 · 상세 정보와 프로필은 같은 하단 대화상자를 사용한다.
