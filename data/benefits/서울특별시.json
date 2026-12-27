@@ -2216,6 +2216,31 @@
     }
   },
   {
+    "id": "324000000121",
+    "name": "강동야간학교 운영 지원",
+    "org": "서울특별시 강동구",
+    "summary": "배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공",
+    "target": "○ 문해교육 및 기초학습이 필요한 강동구민",
+    "amount": "○ 운영목적: 배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공하여, 지역공동체 강화에",
+    "how": "직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2102007&bnefType=all&svcId=324000000121",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "배움의 기회를 놓친 구민에게 기초학습권 보장과 평등한 배움의 기회 제공",
+    "who": "문해교육 및 기초학습이 필요한 강동구민",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "강동구",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "O00083800001",
     "name": "강북구 꿈나무장학재단 재능장학생 장학금 지원",
     "org": "서울특별시 강북구",
@@ -5547,6 +5572,33 @@
     }
   },
   {
+    "id": "324000000109",
+    "name": "노인 성인용 보행기 지원",
+    "org": "서울특별시 강동구",
+    "summary": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
+    "target": "○ 장기요양등급 외 A, B 판정자 중 기초생활수급자, 차상위계층 기초생활수급자, \r\n\r\n○ 그 밖에 노인장기요양보험법에 따라",
+    "amount": "○ 노인장기요양급여 사각지대 어르신의 보행불편 해소 및 편의 증진을 위해 예산 범위내에서 노인 성인용 보행기",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003353&bnefType=all&svcId=324000000109",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "장기요양 등급외 판정을 받은 저소득 어르신에게 보행기 지원",
+    "who": "장기요양등급 외 A",
+    "deadline": null,
+    "deadlineText": "상반기:2~3월    /        하반기:8~9월",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "강동구",
+    "cond": {
+      "ageMin": 65,
+      "ageMax": 120,
+      "income": [
+        "JA0201"
+      ],
+      "need": []
+    }
+  },
+  {
     "id": "311000000121",
     "name": "노인맞춤돌봄지원 강화사업",
     "org": "서울특별시 은평구",
@@ -7620,6 +7672,33 @@
     }
   },
   {
+    "id": "324000000110",
+    "name": "명절맞이 위문물품 지원(양로시설)",
+    "org": "서울특별시 강동구",
+    "summary": "양로시설 입소 어르신에게 명절맞이 위문물품 지원",
+    "target": "○ 양로시설 입소어르신",
+    "amount": "○ 양로시설 입소 어르신에게 명절맞이 위문물품 지원\r\n   - 70만원 / 연 2회",
+    "how": "신청불필요",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1004269&bnefType=all&svcId=324000000110",
+    "amountWon": 700000,
+    "amountText": "70만 원",
+    "plain": "양로시설 입소 어르신에게 명절맞이 위문물품 지원",
+    "who": "양로시설 입소어르신",
+    "deadline": null,
+    "deadlineText": "별도 신청절차 없음(설/추석 명절 지원)",
+    "field": "보호·돌봄",
+    "emoji": "🤝",
+    "sigungu": "강동구",
+    "cond": {
+      "ageMin": 65,
+      "ageMax": 120,
+      "income": [
+        "JA0201"
+      ],
+      "need": []
+    }
+  },
+  {
     "id": "308000000128",
     "name": "모성보건사업 지원",
     "org": "서울특별시 강북구",
@@ -8023,6 +8102,31 @@
         "장애인",
         "질병/질환자"
       ]
+    }
+  },
+  {
+    "id": "324000000104",
+    "name": "반려식물 보급",
+    "org": "서울특별시 강동구",
+    "summary": "노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유프로그램 진행, 전시회 개최 등",
+    "target": "○ 노인맞춤돌봄서비스 지원 대상 구민",
+    "amount": "○ 노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유 프로그램 운영, 전시회 개최 등",
+    "how": "직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001533&bnefType=all&svcId=324000000104",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "노인맞춤돌봄서비스 대상 구민 반려식물 보급 및 원예치유프로그램 진행, 전시회 개최 등",
+    "who": "노인맞춤돌봄서비스 지원 대상 구민",
+    "deadline": null,
+    "deadlineText": "접수기관 별 상이",
+    "field": "보호·돌봄",
+    "emoji": "🤝",
+    "sigungu": "강동구",
+    "cond": {
+      "ageMin": 65,
+      "ageMax": 120,
+      "income": null,
+      "need": []
     }
   },
   {
@@ -21663,6 +21767,31 @@
     }
   },
   {
+    "id": "324000000101",
+    "name": "지역화폐(강동사랑상품권)",
+    "org": "서울특별시 강동구",
+    "summary": "소비자에게 할인 및 소득공제 혜택, 가맹점에 수수료 절감 혜택 등 제공",
+    "target": "○ 만 14세 이상의 은행과 금융거래가 가능한 본인 명의의 스마트폰 소지자",
+    "amount": "○ 소비자\r\n - 구입 충전 시 할인 5%, 연말정산 시 소득공제 30%\r\n\r\n○ 가맹점 \r\n - 가맹점 결",
+    "how": "직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000838&bnefType=all&svcId=324000000101",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "소비자에게 할인 및 소득공제 혜택, 가맹점에 수수료 절감 혜택 등 제공",
+    "who": "만 14세 이상의 은행과 금융거래가 가능한 본인 명의의 스마트폰 소지자",
+    "deadline": null,
+    "deadlineText": "상품권 할인발행시 구매 가능(명절 전)",
+    "field": "행정·안전",
+    "emoji": "🏛️",
+    "sigungu": "강동구",
+    "cond": {
+      "ageMin": 14,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "308000000127",
     "name": "지역화폐(강북사랑상품권)",
     "org": "서울특별시 강북구",
@@ -22335,7 +22464,7 @@
     "summary": "2025. 1. 1.이후 출생아, 1년 뒤 첫돌축하금 신청.",
     "target": "2025. 1. 1.이후 출생아로 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구 거주하고 있는 부모 또는 보호자",
     "amount": "첫돌축하금 지원\r\n지원연령 : 2025. 1. 1.이후 출생아\r\n지원대상 : 출생일 포함하여 지원일까지 계속",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001591&bnefType=all&svcId=304000000108",
     "amountWon": 3000000,
     "amountText": "300만 원",
