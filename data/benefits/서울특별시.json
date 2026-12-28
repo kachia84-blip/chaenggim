@@ -22458,33 +22458,6 @@
     }
   },
   {
-    "id": "304000000108",
-    "name": "첫돌(출산)축하금 지원",
-    "org": "서울특별시 광진구",
-    "summary": "2025. 1. 1.이후 출생아, 1년 뒤 첫돌축하금 신청.",
-    "target": "2025. 1. 1.이후 출생아로 출생일 포함하여 지원일까지 계속하여 동일세대로 광진구 거주하고 있는 부모 또는 보호자",
-    "amount": "첫돌축하금 지원\r\n지원연령 : 2025. 1. 1.이후 출생아\r\n지원대상 : 출생일 포함하여 지원일까지 계속",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001591&bnefType=all&svcId=304000000108",
-    "amountWon": 3000000,
-    "amountText": "300만 원",
-    "plain": "2025. 1. 1.이후 출생아, 1년 뒤 첫돌축하금 신청.",
-    "who": "2025",
-    "deadline": null,
-    "deadlineText": "출생일 기준 1년 경과 후 6개월 이내",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "광진구",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 44,
-      "income": null,
-      "need": [
-        "출산/입양"
-      ]
-    }
-  },
-  {
     "id": "305000000113",
     "name": "첫만남이용권",
     "org": "서울특별시 동대문구",

@@ -2743,33 +2743,6 @@
     }
   },
   {
-    "id": "627000000102",
-    "name": "사랑의 그린(중고)PC  보급 지원",
-    "org": "대구광역시",
-    "summary": "기초생활수급자 등에게 중고PC 보급 지원",
-    "target": "○ 기초생활수급자, 비영리복지단체",
-    "amount": "○ 공공기관, 기업 등에서 수집한 불용PC를 점검·정비 등을 통해 양품화하여, 정보취약계층 대상, 기관에 보",
-    "how": "기타 온라인신청||직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000359&bnefType=all&svcId=627000000102",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "기초생활수급자 등에게 중고PC 보급 지원",
-    "who": "기초생활수급자",
-    "deadline": null,
-    "deadlineText": "3월말",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201"
-      ],
-      "need": []
-    }
-  },
-  {
     "id": "627000000116",
     "name": "사랑의 집 고쳐주기",
     "org": "대구광역시",
