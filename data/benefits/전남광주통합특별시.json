@@ -2576,33 +2576,6 @@
     }
   },
   {
-    "id": "481000000358",
-    "name": "곡물 건조기용 집진기 지원",
-    "org": "전남광주통합특별시 여수시",
-    "summary": "○ 곡물 건조기용 집진기 구입비 일부 지원",
-    "target": "곡물건조기 소유 농가 중 집진기 설치를 희망하는 농업(법)인",
-    "amount": "○추진기간 : 2026. 1. ～ 12.\r\n\r\n○구입방법 : 농가 희망제품 자율 구입\r\n\r\n○지원단가 : 2",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2117328&bnefType=all&svcId=481000000358",
-    "amountWon": 2450000,
-    "amountText": "2,450천 원",
-    "plain": "곡물 건조기용 집진기 구입비 일부 지원",
-    "who": "곡물건조기 소유 농가 중 집진기 설치를 희망하는 농업(법)인",
-    "deadline": null,
-    "deadlineText": "○ 사업신청 희망 농업인은 설치소재지 읍면동에 문의",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "여수시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "농업인"
-      ]
-    }
-  },
-  {
     "id": "486000000116",
     "name": "곡성군 아이돌봄서비스 본인부담금 지원",
     "org": "전남광주통합특별시 곡성군",
@@ -5119,33 +5092,6 @@
     }
   },
   {
-    "id": "481000000109",
-    "name": "귀농인 농가주택 수리비 지원",
-    "org": "전남광주통합특별시 여수시",
-    "summary": "귀농인 세대주에게 주택(소유 및 임차) 수리비 지원",
-    "target": "○ 농어촌지역 전입일로부터 만 5년이 경과하지 않은 귀농인으로 2인 이상 가족을 구성한 65세 이하 세대주",
-    "amount": "○ (지원대상) 농어촌지역 전입일로부터 만 5년이 경과하지 않은 귀농인으로 2인 이상 가족을 구성한 65세 ",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002682&bnefType=all&svcId=481000000109",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "귀농인 세대주에게 주택(소유 및 임차) 수리비 지원",
-    "who": "농어촌지역 전입일로부터 만 5년이 경과하지 않은 귀농인으로 2인 이상 가족을 구성한 65세 이하 세대주",
-    "deadline": null,
-    "deadlineText": "2월 중순까지/ 신청자 없을 경우 연중",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "여수시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 65,
-      "income": null,
-      "need": [
-        "농업인"
-      ]
-    }
-  },
-  {
     "id": "495000000416",
     "name": "귀농인 농가주택 수리비 지원",
     "org": "전남광주통합특별시 무안군",
@@ -5301,33 +5247,6 @@
     "cond": {
       "ageMin": 18,
       "ageMax": 120,
-      "income": null,
-      "need": [
-        "농업인"
-      ]
-    }
-  },
-  {
-    "id": "481000000119",
-    "name": "귀농인 정착금 지원",
-    "org": "전남광주통합특별시 여수시",
-    "summary": "귀농인 세대주에게 12개월간 정착금 지원",
-    "target": "○ 농촌지역 전입 3년 이내, 2인이상의 가족 세대를 구성한 귀농인 세대주",
-    "amount": "○ 만 65세 이하 귀농인 세대주에게 매월 30만원씩 12개월간 정착금 지원",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005305&bnefType=all&svcId=481000000119",
-    "amountWon": 3600000,
-    "amountText": "매월 30만 원 · 최대 12개월",
-    "plain": "귀농인 세대주에게 12개월간 정착금 지원",
-    "who": "농촌지역 전입 3년 이내",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "여수시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 65,
       "income": null,
       "need": [
         "농업인"
@@ -5959,33 +5878,6 @@
       "income": null,
       "need": [
         "축산업인"
-      ]
-    }
-  },
-  {
-    "id": "481000000113",
-    "name": "난임 기초 검진비 지원",
-    "org": "전남광주통합특별시 여수시",
-    "summary": "난임 시술 전 진단만을 위한 산전 검사 시 발생한 기초검진비 지원",
-    "target": "○ 관내에 주민등록을 두고, 최근 1년 이내 인공 또는 체외수정 중 1차 시술을 완료한 난임부부",
-    "amount": "○ 난임진단을 받은 검사 시 발생한 기초검진비 지원\r\n\r\n○ 진찰료 및 기본검사료 - 정액검사, 자궁난관조영",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002686&bnefType=all&svcId=481000000113",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "난임 시술 전 진단만을 위한 산전 검사 시 발생한 기초검진비 지원",
-    "who": "관내에 주민등록을 두고",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "여수시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "예비부모/난임"
       ]
     }
   },
@@ -10552,33 +10444,6 @@
     }
   },
   {
-    "id": "481000000123",
-    "name": "산모·신생아 건강관리 지원",
-    "org": "전남광주통합특별시 여수시",
-    "summary": "출산가정에 산모신생아 건강관리 서비스 지원",
-    "target": "○ 관내 출산가정",
-    "amount": "○ 산모 건강관리 : 유방관리, 부종관리, 영양관리, 좌욕지원, 산후 위생관리\r\n\r\n○ 신생아 건강관리 : ",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006058&bnefType=all&svcId=481000000123",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "출산가정에 산모신생아 건강관리 서비스 지원",
-    "who": "관내 출산가정",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "여수시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 44,
-      "income": null,
-      "need": [
-        "출산/입양"
-      ]
-    }
-  },
-  {
     "id": "484000000115",
     "name": "산모·신생아 건강관리 지원",
     "org": "전남광주통합특별시 광양시",
@@ -13679,7 +13544,7 @@
     "summary": "민원 신청 전 사전상담을 통해 민원인의 방문 불편을 줄이고 민원 편의 도모",
     "target": "모든 시민",
     "amount": "❍ 대상사무 : 시에서 처리하는 단순·복합민원 등\r\n\r\n❍ 운영내용 : 민원 신청 전 담당부서 및 처리절차,",
-    "how": "정부24온라인신청||기타 온라인신청||방문신청",
+    "how": "기타 온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2187722&bnefType=all&svcId=578500000001",
     "amountWon": null,
     "amountText": "",
@@ -13704,7 +13569,7 @@
     "summary": "정식민원 신청 전 사전심사를 통해 민원인의 시간적·경제적 부담 경감 및 민원 편의 도모",
     "target": "ㅇ 법정민원 중 정식으로 신청할 경우 토지매입 등이 필요하여 민원인에게 경제적으로 많은 비용이 수반되는 민원",
     "amount": "❍ 대상사무 : 경제적·시간적 비용이 많이 수반되는 민원 25종(8개 부서)\r\n\r\n❍ 운영내용 : 정식민원 ",
-    "how": "정부24온라인신청||방문신청",
+    "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2187429&bnefType=all&svcId=578500000003",
     "amountWon": null,
     "amountText": "",
@@ -13927,33 +13792,6 @@
       "need": [
         "임산부",
         "출산/입양"
-      ]
-    }
-  },
-  {
-    "id": "481000000373",
-    "name": "여수시 임신축하금 지급",
-    "org": "전남광주통합특별시 여수시",
-    "summary": "임신축하금 50만원/인 연 1회 지원",
-    "target": "○ 신청일 이전 여수시 6개월 이상 주민등록을 두고 실제 거주하는 보건소 등록 임신부\r\n○ 지원제외 : 부부 외국인 임신부",
-    "amount": "여수시에 6개월 이상 주민등록을 두고 거주하는 임신부에게 임신축하금 50만원/인 , 연 1회 지급",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2152530&bnefType=all&svcId=481000000373",
-    "amountWon": 500000,
-    "amountText": "50만 원",
-    "plain": "임신축하금 50만원/인 연 1회 지원",
-    "who": "신청일 이전 여수시 6개월 이상 주민등록을 두고 실제 거주하는 보건소 등록 임신부",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "여수시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "임산부"
       ]
     }
   },
@@ -22392,33 +22230,6 @@
     "field": "농림축산어업",
     "emoji": "🌾",
     "sigungu": "강진군",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "축산업인"
-      ]
-    }
-  },
-  {
-    "id": "481000000106",
-    "name": "축사 환풍기 설치 지원",
-    "org": "전남광주통합특별시 여수시",
-    "summary": "축산농가에 축사 환풍기 설치, 모돈 교체 지원",
-    "target": "○ 축사 환풍기 설치 지원사업 : 관내 축산업등록·허가 농가(한우, 양돈, 양계)",
-    "amount": "○ 축사 환풍기 설치 지원\r\n\r\n   - (지원내용) 양축농가 축사환경 개선을 위한 환풍기 설치\r\n   - ",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1000961&bnefType=all&svcId=481000000106",
-    "amountWon": 400000,
-    "amountText": "400천 원",
-    "plain": "축산농가에 축사 환풍기 설치, 모돈 교체 지원",
-    "who": "축사 환풍기 설치 지원사업 : 관내 축산업등록·허가 농가(한우",
-    "deadline": null,
-    "deadlineText": "2026. 1. ~ 12.",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "여수시",
     "cond": {
       "ageMin": 18,
       "ageMax": 120,

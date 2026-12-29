@@ -1,5 +1,32 @@
 [
   {
+    "id": "569000000346",
+    "name": "세종시 청년 행정인턴",
+    "org": "세종특별자치시",
+    "summary": "시정에 대한 이해도를 제고하고 행정업무 체험기회 제공을 통해 청년의 취업역량 강화",
+    "target": "ㅇ 19세 이상 39세 이하 청년으로서, ① 세종시에 주민등록을 두고 있거나, ② 세종시 소재 대학에 재학 중인자",
+    "amount": "ㅇ 동·하계 청년 행정인턴 선발 및 운영",
+    "how": "정부24온라인신청||기타 온라인신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003137&bnefType=all&svcId=569000000346",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "시정에 대한 이해도를 제고하고 행정업무 체험기회 제공을 통해 청년의 취업역량 강화",
+    "who": "ㅇ 19세 이상 39세 이하 청년으로서",
+    "deadline": "2026-12-31",
+    "deadlineText": "2026.12.29~2026.12.31",
+    "field": "고용·창업",
+    "emoji": "💼",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 39,
+      "income": null,
+      "need": [
+        "구직자/실업자"
+      ]
+    }
+  },
+  {
     "id": "569000000384",
     "name": "(세종) 장애인 평생교육이용권 지원",
     "org": "세종특별자치시",

@@ -5351,33 +5351,6 @@
     }
   },
   {
-    "id": "628000000176",
-    "name": "인천 전세보증금반환보증 보증료 지원",
-    "org": "인천광역시",
-    "summary": "신청인이 기 납부한 보증료의 전부 또는 일부를 신청인 본인 계좌로 이체(최대30만원)",
-    "target": "○ 대상: 신청일 기준 보증효력이 유효한 전세보증반환보*증에 가입한 주민등록상 인천시 거주 무주택자(본인 및 배우자 모두 무주",
-    "amount": "○ 임차보증금 3억원 이하 주택에 대하여 신청일 기준 보증 효력이 유효한 전세금반환보증(HUG, HF, SG",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2109109&bnefType=all&svcId=628000000176",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "신청인이 기 납부한 보증료의 전부 또는 일부를 신청인 본인 계좌로 이체(최대30만원)",
-    "who": "대상: 신청일 기준 보증효력이 유효한 전세보증반환보*증에 가입한 주민등록상 인천시 거주 무주택자(본인 및",
-    "deadline": null,
-    "deadlineText": "상시신청",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "무주택세대"
-      ]
-    }
-  },
-  {
     "id": "628000000750",
     "name": "인천 청년도약기지(취업아카데미)",
     "org": "인천광역시",
@@ -5488,7 +5461,7 @@
     "name": "인천광역시 임산부 교통비 지원",
     "org": "인천광역시",
     "summary": "임산부 교통비 지원",
-    "target": "○ 신청대상 : 임산부(신청요건 모두 충족)\r\n\r\n○ 신청요건\r\n     - (신청일 기준) 인천광역시에 6개월(180일) 이",
+    "target": "○ 신청대상 : 임산부(신청요건 모두 충족)\r\n※ 서해구 신청자 유의사항\r\n- 서해구는 재정 여건으로 인해 2027년도 사업 ",
     "amount": "1. 임산부 교통비 지원(정책수당)\r\n-  임산부 1인당 교통비 포인트 50만원 지원(인천e음 기본카드에 정",
     "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2116229&bnefType=all&svcId=628000000735",
