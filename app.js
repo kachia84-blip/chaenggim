@@ -1358,6 +1358,21 @@ const eventRealms = {
 let eventFilter = "all";
 let eventFamilyFilter;
 let eventCategory = "전체";
+// 분야를 고르면 아래에 한 줄 더 나오는 세부 탭. 자료에 세부 분류가 없어 제목·장소의 낱말로 나눈다.
+const classicWords = /클래식|교향|오케스트라|필하모닉|심포니|리사이틀|독주|독창회|실내악|협주|소나타|콰르텟|앙상블|합창|아리아|바흐|모차르트|베토벤|쇼팽/;
+const koreanWords = /국악|판소리|민요|가야금|거문고|해금|대금|명창|풍류|마당놀이/;
+const collegeWords = /대학로|동숭/;
+const kidWords = /어린이|키즈|아동|유아|가족/;
+const inCollege = item => collegeWords.test([item.title, item.venue, item.placeAddr].join(" "));
+const forKids = item => item.realm === "아동/가족" || kidWords.test([item.title, item.target].join(" "));
+const isKorean = item => item.realm === "국악" || koreanWords.test(item.title);
+const isClassic = item => !isKorean(item) && classicWords.test([item.title, item.venue].join(" "));
+const eventSubs = {
+  "뮤지컬": { "대학로": inCollege, "어린이·가족": forKids, "내한·오리지널": item => /내한|오리지널/.test(item.title), "오페라": item => /오페라(?!\s*(극장|하우스))/.test(item.title) },
+  "콘서트": { "대중음악": item => !isKorean(item) && !isClassic(item), "클래식": isClassic, "국악": isKorean },
+  "연극": { "연극": item => item.realm !== "무용/발레", "대학로": inCollege, "무용·발레": item => item.realm === "무용/발레", "어린이·가족": forKids }
+};
+let eventSub = "전체";
 let eventShelf = null;  // null이면 포스터 첫 화면, 아니면 "soon"·"ends"·"free"(포스터 모음)·"all"(날짜순)
 const nearbyEventRegion = ["서울특별시", "", true];
 let eventRegion;
@@ -1736,8 +1751,24 @@ function eventResults(events, today, now, region, near, family) {
     if (!count && key !== "전체" && key !== eventCategory) continue;
     categories.append(eventChip(`${key} ${count}`, "event-category-" + key, eventCategory === key, () => {
       eventCategory = key;
+      eventSub = "전체";
     }));
   }
+  let subTabs = null;
+  const subs = eventSubs[eventCategory];
+  if (subs) {
+    const sub = subs[eventSub] ? eventSub : "전체";
+    subTabs = el("div", "filters event-category-filters event-sub-filters");
+    subTabs.setAttribute("role", "group");
+    subTabs.setAttribute("aria-label", eventCategory + " 세부 분야");
+    for (const [key, test] of [["전체", () => true], ...Object.entries(subs)]) {
+      const count = matches.filter(test).length;
+      if (!count && key !== "전체" && key !== sub) continue;
+      subTabs.append(eventChip(`${key} ${count}`, "event-sub-" + key, sub === key, () => { eventSub = key; }));
+    }
+    if (sub !== "전체") matches.splice(0, matches.length, ...matches.filter(subs[sub]));
+  }
+  const tabs = [categories, subTabs].filter(Boolean);
 
   const compare = eventFilter === "apply" ? (a, b) => compareApplicationStarts(b, a)
     : (a, b) => Number(yearLongEvent(a)) - Number(yearLongEvent(b)) || a.startDay - b.startDay;
@@ -1746,7 +1777,7 @@ function eventResults(events, today, now, region, near, family) {
   if (eventFilter === "all" && !terms.length && matches.length) {
     const shelves = posterShelves(matches, today);
     if (!eventShelf && Object.values(shelves).some(shelf => shelf.items.length)) {
-      return [categories, ...posterHome(shelves, matches.length, today)];
+      return [...tabs, ...posterHome(shelves, matches.length, today)];
     }
     if (eventShelf) {
       const shelf = shelves[eventShelf];
@@ -1754,7 +1785,7 @@ function eventResults(events, today, now, region, near, family) {
       shelfHead = el("div", "poster-head shelf-head", el("h2", null, (shelf?.title ?? "날짜순") + " " + count),
         button("포스터 첫 화면", "quiet-button text-button", () => openShelf(null)));
       if (shelf) {
-        return [categories, shelfHead, ...(count ? posterWall(shelf.items, today)
+        return [...tabs, shelfHead, ...(count ? posterWall(shelf.items, today)
           : [el("p", "state", "이 분야에는 아직 없어요")])];
       }
     }
@@ -1777,11 +1808,12 @@ function eventResults(events, today, now, region, near, family) {
         eventFilter = "all";
         eventFamilyFilter = true;
         eventCategory = "전체";
+        eventSub = "전체";
         eventRegion = ["", ""];
         eventQuery = "";
         render({ focusFilter: "event-condition-all" });
       }));
-  return [categories, shelfHead, results].filter(Boolean);
+  return [...tabs, shelfHead, results].filter(Boolean);
 }
 
 // 시트 · 상세 정보와 프로필은 같은 하단 대화상자를 사용한다.
