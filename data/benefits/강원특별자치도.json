@@ -909,7 +909,7 @@
     "summary": "강릉시로 전입한 세대 대상 전입 인센티브(지역화폐) 제공",
     "target": "○ 전입일 기준으로 6개월 이상 타 시·군·구에 주민등록을 두고 있다가 2025년 이후 강릉시로 전입한 세대\r\n○ 세대구성 및",
     "amount": "○ 신청방법 : 정부24(혜택알리미) 또는 주소지 관할 읍·면·동사무소 방문\r\n - (온라인) 전입세대 세대",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2133718&bnefType=all&svcId=420100000006",
     "amountWon": 30000,
     "amountText": "3만 원",

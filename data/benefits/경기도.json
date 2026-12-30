@@ -54,6 +54,31 @@
     }
   },
   {
+    "id": "406000000543",
+    "name": "파주놀이구름 다회권 반환금 지급",
+    "org": "경기도 파주시",
+    "summary": "파주놀이구름 운영 종료에 따른 다회권 잔여 횟수에 따라 반환금 지급",
+    "target": "○파주놀이구름 다회권(10회권)을 소지한 사람 중 2027. 1. 1. 기준 유효기간(2년)이 지나지 않은 사람",
+    "amount": "○ 파주놀이구름 운영 종료에 따른 다회권(10회권) 잔여 횟수 반환금 지급\r\n  - 다회권 잔여 횟수(포인트",
+    "how": "정부24온라인신청||직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192520&bnefType=all&svcId=406000000543",
+    "amountWon": 60000,
+    "amountText": "60,000 원",
+    "plain": "파주놀이구름 운영 종료에 따른 다회권 잔여 횟수에 따라 반환금 지급",
+    "who": "파주놀이구름 다회권(10회권)을 소지한 사람 중 2027",
+    "deadline": "2027-02-28",
+    "deadlineText": "2026.12.30~2027.02.28",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "파주시",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "402000000142",
     "name": "취약계층 무료 독감 예방접종 서비스",
     "org": "경기도 군포시",
@@ -7331,34 +7356,6 @@
     }
   },
   {
-    "id": "401000000112",
-    "name": "대안교육기관 등 신입생 교복비 지원",
-    "org": "경기도 시흥시",
-    "summary": "경기도, 타시도 소재 대안교육기관 및 타시도 소재 중고등학교 신입생(시흥시민) 교복비 지원",
-    "target": "○ 경기도 대안교육기관  및 타 시·도 중·고등학교 신입생 교복(학칙에 규정된 단체복)지원\r\n- 입학일 기준 시흥시에 주소를 ",
-    "amount": "○ 경기도 대안교육기관  및 타 시·도 중·고등학교 신입생 교복(학칙에 규정된 단체복)지원\r\n- 입학일 기준",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1003801&bnefType=all&svcId=401000000112",
-    "amountWon": 400000,
-    "amountText": "최대 40만 원",
-    "plain": "경기도, 타시도 소재 대안교육기관 및 타시도 소재 중고등학교 신입생(시흥시민) 교복비 지원",
-    "who": "경기도 대안교육기관 및 타 시·도 중·고등학교 신입생 교복(학칙에 규정된 단체복)지원",
-    "deadline": null,
-    "deadlineText": "2025. 3. 3. ~ 12. 5.",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "시흥시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "중학생",
-        "고등학생"
-      ]
-    }
-  },
-  {
     "id": "397000000101",
     "name": "대안교육기관 및 타시도 중·고등학교 신입생 교복 지원",
     "org": "경기도 과천시",
@@ -11318,33 +11315,6 @@
         "JA0203"
       ],
       "need": []
-    }
-  },
-  {
-    "id": "401000000485",
-    "name": "시흥시 구직 청년 면접정장 대여사업「면접 흥하시흥」 운영",
-    "org": "경기도 시흥시",
-    "summary": "시흥시 청년들에게 면접정장 무료대여 서비스 제공",
-    "target": "신청일 현재 주민등록 상 시흥시에 거주 중인 19~39세 청년 구직자 [관내 고등학교 졸업생, 관내 대학교 재(휴)학생 및 졸",
-    "amount": "1. 신청개요\r\n  ○ 신청기간 : 2026년 2월 중 ~ 12. 31.(예산 소진 시까지)\r\n  ○ 신청자",
-    "how": "기타 온라인신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128449&bnefType=all&svcId=401000000485",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "시흥시 청년들에게 면접정장 무료대여 서비스 제공",
-    "who": "신청일 현재 주민등록 상 시흥시에 거주 중인 19~39세 청년 구직자 [관내 고등학교 졸업생",
-    "deadline": null,
-    "deadlineText": "2026년 2월 중(정확한 시기 미정) ~ 12월 / (예산 소진 시 사업 종료)",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "시흥시",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
     }
   },
   {
@@ -17097,35 +17067,6 @@
     }
   },
   {
-    "id": "401000000503",
-    "name": "자활참여자 건강검진 지원사업",
-    "org": "경기도 시흥시",
-    "summary": "자활참여자 건강검진 협약기관에서 건강검진실시 후 비용지급(2025년도 기준 40만원)",
-    "target": "- 자활참여자 중 일정요건충족 자\r\n <대상자 우선선정 기준>\r\n    - 1순위 : 당해연도 국가검진 비대상자 중 건강 취약",
-    "amount": "관내 건강검진 협약기관에서 종합건강검진실시 후 비용지급(2025년도 기준 40만원)\r\n\r\n - 일정요건충족 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169625&bnefType=all&svcId=401000000503",
-    "amountWon": 400000,
-    "amountText": "40만 원",
-    "plain": "자활참여자 건강검진 협약기관에서 건강검진실시 후 비용지급(2025년도 기준 40만원)",
-    "who": "자활참여자 중 일정요건충족 자",
-    "deadline": null,
-    "deadlineText": "사업개시 알림 후 연초 신청",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "시흥시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": [
-        "JA0201"
-      ],
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
     "id": "554000000135",
     "name": "작물재배용 상토지원 사업",
     "org": "경기도 광주시",
@@ -19043,6 +18984,36 @@
       "ageMax": 64,
       "income": null,
       "need": [
+        "장애인"
+      ]
+    }
+  },
+  {
+    "id": "401000000505",
+    "name": "장애학생 교내활동지원",
+    "org": "경기도 시흥시",
+    "summary": "장애학생에게 학교 내 활동지원서비스 시간 지원",
+    "target": "○ 지원대상 : 장애인활동지원 서비스를 받고 있으면서 추가적인 교내활동 지원이 필요한 초·중·고등학생",
+    "amount": "○ 지원내용\r\n    - 초등생 : 월 최대 60시간 지원\r\n    - 중고등학생 : 월 최대 120시간 지",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169627&bnefType=all&svcId=401000000505",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "장애학생에게 학교 내 활동지원서비스 시간 지원",
+    "who": "지원대상 : 장애인활동지원 서비스를 받고 있으면서 추가적인 교내활동 지원이 필요한 초·중·고등학생",
+    "deadline": null,
+    "deadlineText": "○ 매년 1월경 공고",
+    "field": "보호·돌봄",
+    "emoji": "🤝",
+    "sigungu": "시흥시",
+    "cond": {
+      "ageMin": 6,
+      "ageMax": 18,
+      "income": null,
+      "need": [
+        "초등학생",
+        "중학생",
+        "고등학생",
         "장애인"
       ]
     }
@@ -21261,33 +21232,6 @@
     "field": "보호·돌봄",
     "emoji": "🤝",
     "sigungu": "포천시",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "장애인"
-      ]
-    }
-  },
-  {
-    "id": "401000000116",
-    "name": "중증장애인 활동 지원(자체)",
-    "org": "경기도 시흥시",
-    "summary": "중증장애인 활동지원급여 이용자에게 서비스 지원",
-    "target": "○ 만6세이상 중증장애인 중 국도비 활동지원급여 이용자",
-    "amount": "○ 바우처비용 지원 : \r\n독거 가구 : 10시간 지원\r\n맞벌이 가구 : 20시간 지원\r\n하지마비 : 30시",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005731&bnefType=all&svcId=401000000116",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "중증장애인 활동지원급여 이용자에게 서비스 지원",
-    "who": "만6세이상 중증장애인 중 국도비 활동지원급여 이용자",
-    "deadline": null,
-    "deadlineText": "신청 재개 시 안내 예정",
-    "field": "보호·돌봄",
-    "emoji": "🤝",
-    "sigungu": "시흥시",
     "cond": {
       "ageMin": 0,
       "ageMax": 120,
@@ -24494,6 +24438,31 @@
     }
   },
   {
+    "id": "406000000544",
+    "name": "파주시 백일해 예방접종 지원",
+    "org": "경기도 파주시",
+    "summary": "파주시 임산부 백일해 예방접종 지원",
+    "target": "○ (지원대상) 파주시에 주민등록을 둔 임산부\r\n    - 임신 27~36주까지 또는 출산 후 60일 이내의 임산부\r\n    ",
+    "amount": "○ (지원대상) 파주시에 주민등록을 둔 임산부\r\n    - 임신 27~36주까지 또는 출산 후 60일 이내의",
+    "how": "정부24온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2192523&bnefType=all&svcId=406000000544",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "파주시 임산부 백일해 예방접종 지원",
+    "who": "(지원대상) 파주시에 주민등록을 둔 임산부",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "파주시",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "406000000114",
     "name": "파주시 북한이탈주민 정착 지원",
     "org": "경기도 파주시",
@@ -24656,6 +24625,33 @@
       ],
       "need": [
         "무주택세대"
+      ]
+    }
+  },
+  {
+    "id": "406000000532",
+    "name": "파주시 초등학교 입학축하금 지원",
+    "org": "경기도 파주시",
+    "summary": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
+    "target": "2026. 3. 1. 기준으로 파주시에 주민등록을 두고 초등학교 등에 최초로 입학하는 신입생(대안교육기관 초등과정 포함)\r\n*",
+    "amount": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
+    "how": "기타 온라인신청||방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168940&bnefType=all&svcId=406000000532",
+    "amountWon": 100000,
+    "amountText": "10만 원",
+    "plain": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
+    "who": "2026",
+    "deadline": null,
+    "deadlineText": "온라인: 2026. 3. 1. ~ 8. 31. 오프라인: 2026.4. 16. ~ 8. 31.",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "파주시",
+    "cond": {
+      "ageMin": 7,
+      "ageMax": 8,
+      "income": null,
+      "need": [
+        "초등학생"
       ]
     }
   },

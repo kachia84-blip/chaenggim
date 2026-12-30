@@ -2329,6 +2329,31 @@
     }
   },
   {
+    "id": "315000000263",
+    "name": "강서 생활민원기동대 서비스",
+    "org": "서울특별시 강서구",
+    "summary": "지원내용: 소규모 주거불편사항 수리 및 교체\r\n지원규모: 1가구당 연4회 이내(1회 5만원)",
+    "target": "○ 지원대상: 사회적 취약계층 지원\r\n\r\n    - 재료비 지원대상자: 국민기초생활보장법에 따른 수급자. 법정차상위계층, 장애",
+    "amount": "○ 지원대상: 사회적 취약계층 지원\r\n\r\n    - 재료비 지원대상자: 국민기초생활보장법에 따른 수급자. 법",
+    "how": "기타 온라인신청||직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2112702&bnefType=all&svcId=315000000263",
+    "amountWon": 50000,
+    "amountText": "5만 원 상당",
+    "plain": "지원내용: 소규모 주거불편사항 수리 및 교체 지원규모: 1가구당 연4회 이내(1회 5만원)",
+    "who": "지원대상: 사회적 취약계층 지원",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "주거·자립",
+    "emoji": "🏠",
+    "sigungu": "강서구",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "315000000106",
     "name": "강서구 국가보훈대상 보훈예우수당 지급",
     "org": "서울특별시 강서구",
@@ -13053,6 +13078,31 @@
     "field": "행정·안전",
     "emoji": "🏛️",
     "sigungu": "은평구",
+    "cond": {
+      "ageMin": 0,
+      "ageMax": 120,
+      "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "315000000291",
+    "name": "안심장비 지원",
+    "org": "서울특별시 강서구",
+    "summary": "1인가구, 스토킹범죄피해자 등 주거안전 취약가구에 안심 장비 지원",
+    "target": "1인거주가구\r\n스토킹범죄피해자\r\n주거안전취약가구 (주거침입범죄 피해자, 여성, 노인, 아동 등)",
+    "amount": "안심장비 지원\r\n-스마트홈카메라\r\n-도어락지문방지필름\r\n-스마트문열림센서\r\n-창문잠금장치 등",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168596&bnefType=all&svcId=315000000291",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "1인가구, 스토킹범죄피해자 등 주거안전 취약가구에 안심 장비 지원",
+    "who": "1인거주가구",
+    "deadline": null,
+    "deadlineText": "접수기관 별 상이",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "강서구",
     "cond": {
       "ageMin": 0,
       "ageMax": 120,

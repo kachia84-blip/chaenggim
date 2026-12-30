@@ -3234,6 +3234,31 @@
     }
   },
   {
+    "id": "344000000121",
+    "name": "신혼부부 주택자금 대출이자 지원사업",
+    "org": "대구광역시 남구",
+    "summary": "대구광역시 남구에 거주중인 신혼부부에게 주택자금(구입·전세) 대출이자를 지원",
+    "target": "대구광역시 남구에 거주 목적으로 금융권에서 주택자금 대출 받은 신혼부부",
+    "amount": "○ 신청일 기준 대출잔액(1억 한도)의 3% 이내 대출이자 지원\r\n  - 연 최대 300만원(월 25만원 한",
+    "how": "기타 온라인신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2193524&bnefType=all&svcId=344000000121",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "대구광역시 남구에 거주중인 신혼부부에게 주택자금(구입·전세) 대출이자를 지원",
+    "who": "대구광역시 남구에 거주 목적으로 금융권에서 주택자금 대출 받은 신혼부부",
+    "deadline": null,
+    "deadlineText": "매월 1일~15일 / 이자청구월(5, 11월) 제외",
+    "field": "주거·자립",
+    "emoji": "🏠",
+    "sigungu": "남구",
+    "cond": {
+      "ageMin": 20,
+      "ageMax": 60,
+      "income": null,
+      "need": []
+    }
+  },
+  {
     "id": "348000000369",
     "name": "아기사랑 유모차 대여 서비스",
     "org": "대구광역시 달성군",
