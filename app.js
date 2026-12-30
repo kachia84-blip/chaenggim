@@ -1391,7 +1391,7 @@ function eventOpenings(item, today = seoulDay(), now = Date.now()) {
 
 function upcomingEvents(today) {
   return eventDataKeys.flatMap(key => data[key]).map(item => ({
-    ...item, startDay: dayNumber(item.start), endDay: dayNumber(item.end),
+    ...item, url: item.url?.replaceAll("&amp;", "&"), startDay: dayNumber(item.start), endDay: dayNumber(item.end),
     applyDay: dayNumber(item.applyEnd), applyOpening: applicationStart(item)
   })).filter(item => item.endDay >= today || item.applyDay >= today)
     .sort((first, second) => first.startDay - second.startDay);
@@ -1496,6 +1496,19 @@ function calendarEvent(item, deadline) {
   }
 }
 
+// 유료 공연은 예매처 검색으로도 연결한다. 이미 그 예매처로 가는 안내 버튼이 있으면 겹치지 않게 뺀다.
+const ticketSites = [
+  ["인터파크(NOL)에서 찾기", /interpark|yanolja/, "https://nol.yanolja.com/discovery/list/search/PRODUCT_CATEGORY_ENTERTAINMENT?q="],
+  ["티켓링크에서 찾기", /ticketlink/, "https://www.ticketlink.co.kr/search?query="]
+];
+function ticketSearch(item) {
+  const realms = [...eventRealms["뮤지컬"], ...eventRealms["콘서트"], ...eventRealms["연극"], "아동/가족"];
+  if (item.free || item.sample || !realms.includes(item.realm)) return null;
+  const name = item.title.match(/[<〈《]([^<>〈〉《》]+)[>〉》]/)?.[1] ?? item.title.replace(/^\s*\[[^\]]*\]\s*/, "");
+  return el("div", "sheet-actions event-actions", ...ticketSites.filter(([, host]) => !host.test(item.url ?? ""))
+    .map(([label, , base]) => officialLink(base + encodeURIComponent(name.trim()), label, "quiet-button sheet-button")));
+}
+
 function openEvent(item) {
   const now = Date.now();
   const today = seoulDay(now);
@@ -1547,7 +1560,7 @@ function openEvent(item) {
     });
   }
   showSheet(item.title, sampleLabel(item), list,
-    el("div", "sheet-actions event-actions", link, calendar, saved, share));
+    el("div", "sheet-actions event-actions", link, calendar, saved, share), ticketSearch(item));
 }
 
 function eventRow(item, today, now) {
