@@ -15162,7 +15162,7 @@
     "summary": "신생아를 위해 출산지원금 지급",
     "target": "○ 신생아의 출생일 기준으로 부 또는 모가 1년 이상 군산시에 거주하고 출생일 기준 1년 이내에 신청한 신생아",
     "amount": "○ 출산지원금 지원\r\n - 지원액(출생순위별 지원금액 상이) 계좌입금\r\n  ㆍ첫째아 : 100만원\r\n  ㆍ둘",
-    "how": "방문신청",
+    "how": "직접입력",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1002496&bnefType=all&svcId=467000000114",
     "amountWon": 15000000,
     "amountText": "1,500만 원",

@@ -1,59 +1,5 @@
 [
   {
-    "id": "408000000527",
-    "name": "북한이탈주민 정착 지원사업",
-    "org": "경기도 안성시",
-    "summary": "북한이탈주민 자녀들에게 방문학습지 지원",
-    "target": "○ 안성시 거주 만4세이상(2021.1.1.이전 출생)부터 초등학교 재학생까지의 북한이탈주민 자녀",
-    "amount": "○ 지원 금액 : 70,000원(2과목)\r\n\r\n○ 지원 과목 : 국어, 영어, 수학, 한글 등",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001256&bnefType=all&svcId=408000000527",
-    "amountWon": 70000,
-    "amountText": "70,000 원",
-    "plain": "북한이탈주민 자녀들에게 방문학습지 지원",
-    "who": "안성시 거주 만4세이상(2021.1.1.이전 출생)부터 초등학교 재학생까지의 북한이탈주민 자녀",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.01.01~2026.12.31",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "안성시",
-    "cond": {
-      "ageMin": 4,
-      "ageMax": 12,
-      "income": null,
-      "need": [
-        "북한이탈주민"
-      ]
-    }
-  },
-  {
-    "id": "570000000135",
-    "name": "여주시 초등학생 입학축하금 지원",
-    "org": "경기도 여주시",
-    "summary": "초등학교 입학생 1명당 10만원 지급(지역화폐)",
-    "target": "입학일 기준 보호자와 함께 여주시에 주민(외국인)등록을 둔 초등학교 최초 입학자",
-    "amount": "초등학교 입학생 1명당 10만원 지급(지역화폐)",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2121202&bnefType=all&svcId=570000000135",
-    "amountWon": 100000,
-    "amountText": "10만 원",
-    "plain": "초등학교 입학생 1명당 10만원 지급(지역화폐)",
-    "who": "입학일 기준 보호자와 함께 여주시에 주민(외국인)등록을 둔 초등학교 최초 입학자",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.03.02~2026.12.31",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "여주시",
-    "cond": {
-      "ageMin": 6,
-      "ageMax": 13,
-      "income": null,
-      "need": [
-        "초등학생"
-      ]
-    }
-  },
-  {
     "id": "406000000543",
     "name": "파주놀이구름 다회권 반환금 지급",
     "org": "경기도 파주시",
@@ -577,6 +523,33 @@
       "ageMax": 120,
       "income": null,
       "need": []
+    }
+  },
+  {
+    "id": "383000000209",
+    "name": "2026년 청년 어학·자격시험 응시료 지원",
+    "org": "경기도 안양시",
+    "summary": "미취업 청년 대상 어학·자격시험 응시료 지원",
+    "target": "❍ 지원대상 : 아래 요건을 충족하는 안양시 미취업 청년(19~39세)\r\n    ▸ 거주요건 : 신청일 기준 안양시 거주\r\n ",
+    "amount": "❍ 지원내용 : 청년 어학·자격시험 응시료 지원\r\n    ▸ 1인당 연간 최대 30만원 실비 지원(지원횟수,",
+    "how": "직접입력",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2104220&bnefType=all&svcId=383000000209",
+    "amountWon": 300000,
+    "amountText": "1인당 연간 최대 30만 원",
+    "plain": "미취업 청년 대상 어학·자격시험 응시료 지원",
+    "who": "❍ 지원대상 : 아래 요건을 충족하는 안양시 미취업 청년(19~39세)",
+    "deadline": null,
+    "deadlineText": "2026. 5.11.(월) 09:00~2026. 12. 4.(금) 18:00",
+    "field": "행정·안전",
+    "emoji": "🏛️",
+    "sigungu": "안양시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 39,
+      "income": null,
+      "need": [
+        "구직자/실업자"
+      ]
     }
   },
   {
@@ -3997,7 +3970,7 @@
     "summary": "2027년 이후 출산 가정에 산후조리비 50만원을 광주사랑카드로 지원",
     "target": "○ 지원대상\r\n  • 2027. 1. 1. 이후 출생아를 광주시에 출생등록하고, 출생일부터 신청일까지 계속하여 광주시에 주민등",
     "amount": "○ 광주시 산후조리비 지원\r\n - 광주시 출산가정 대상으로 2027년 1월 1일 이후 출산 1회에 대하여 산",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191426&bnefType=all&svcId=554000000209",
     "amountWon": 500000,
     "amountText": "50만 원",
@@ -4024,7 +3997,7 @@
     "summary": "2027.1.1 이후 임신확인한 관내 임산부에게  임신 1회당 20만원(광주사랑카드) 지원",
     "target": "○ 지원대상\r\n  • 2027. 1. 1. 이후 임신 확인을 받은 임산부로서, 신청일 현재 광주시에 주민등록을 두고 실제 거주",
     "amount": "○ 광주시 임신축하금 지원\r\n - 2027. 1. 1. 이후 임신 확인을 받은 광주시 거주 임산부에게 임신 ",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191425&bnefType=all&svcId=554000000208",
     "amountWon": 200000,
     "amountText": "20만 원",
@@ -12619,6 +12592,38 @@
     }
   },
   {
+    "id": "383000000553",
+    "name": "안양시 청년 이사비 지원",
+    "org": "경기도 안양시",
+    "summary": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
+    "target": "○ 기간 내 안양시로 전입 또는 안양시 내에서 이사 후 전입신고 완료한 청년가구\r\n - {주민등록등본상 동거인(가족 등)이 있",
+    "amount": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
+    "how": "기타 온라인신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128512&bnefType=all&svcId=383000000553",
+    "amountWon": 500000,
+    "amountText": "1인당 최대 50만 원",
+    "plain": "이사비 및 중개보수비 포함하여 1인당 최대 50만원 한도내 실비 지원(생애 1회)",
+    "who": "기간 내 안양시로 전입 또는 안양시 내에서 이사 후 전입신고 완료한 청년가구",
+    "deadline": null,
+    "deadlineText": "(상반기) 3월  (하반기) 7월 예정",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "안양시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 39,
+      "income": [
+        "JA0201",
+        "JA0202",
+        "JA0203",
+        "JA0204"
+      ],
+      "need": [
+        "신규전입"
+      ]
+    }
+  },
+  {
     "id": "383000000137",
     "name": "안양시 청소년의 날 기념 9세 축하이용권 지급(청소년증 발급시)",
     "org": "경기도 안양시",
@@ -15526,14 +15531,14 @@
     "name": "의왕시 산후조리비 지원",
     "org": "경기도 의왕시",
     "summary": "출산가정에 의왕시 산후조리비 지급",
-    "target": "부 또는 모가 출산일 이전부터 6개월 이상 시에 주민등록이 되어 있고  출생신고를 한 출산가정",
+    "target": "출산일 이전부터 시에 6개월 이상 주민등록을 두고 거주한 부 또는 모가 자녀를 시에 출생신고하면서 동일세대원이 되는 경우",
     "amount": "산모 1인당 현금 50만원 지원",
     "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2114706&bnefType=all&svcId=403000000151",
     "amountWon": 500000,
     "amountText": "50만 원",
     "plain": "출산가정에 의왕시 산후조리비 지급",
-    "who": "부 또는 모가 출산일 이전부터 6개월 이상 시에 주민등록이 되어 있고 출생신고를 한 출산가정",
+    "who": "출산일 이전부터 시에 6개월 이상 주민등록을 두고 거주한 부 또는 모가 자녀를 시에 출생신고하면서",
     "deadline": null,
     "deadlineText": "출산일로부터 1년 이내",
     "field": "임신·출산",
@@ -16468,7 +16473,7 @@
     "name": "임신축하금 지원",
     "org": "경기도 의왕시",
     "summary": "○ 임신시 임신축하금 10만원(지역화폐) 지급",
-    "target": "○신청일 기준, 의왕시 주민등록 임신부",
+    "target": "○신청일 기준, 3개월 이상 의왕시에 주민등록이 된 임신부",
     "amount": "○ 임신을 축하하고 출산장려 분위기를 조성하고자 축하금 지급 \r\n○ 지역화폐(의왕사랑상품권) 10만원 카드형",
     "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=809952&bnefType=all&svcId=403000000130",
@@ -17063,6 +17068,35 @@
       ],
       "need": [
         "근로자/직장인"
+      ]
+    }
+  },
+  {
+    "id": "401000000503",
+    "name": "자활참여자 건강검진 지원사업",
+    "org": "경기도 시흥시",
+    "summary": "자활참여자 건강검진 협약기관에서 건강검진실시 후 비용지급(2027년도 기준 40만원)",
+    "target": "- 자활참여자 중 일정요건충족 자\r\n <대상자 우선선정 기준>\r\n    - 1순위 : 당해연도 국가검진 비대상자 중 건강 취약",
+    "amount": "관내 건강검진 협약기관에서 종합건강검진실시 후 비용지급(2027년도 기준 40만원)\r\n\r\n - 일정요건충족 ",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2169625&bnefType=all&svcId=401000000503",
+    "amountWon": 400000,
+    "amountText": "40만 원",
+    "plain": "자활참여자 건강검진 협약기관에서 건강검진실시 후 비용지급(2027년도 기준 40만원)",
+    "who": "자활참여자 중 일정요건충족 자",
+    "deadline": null,
+    "deadlineText": "사업개시 알림 후 연초 신청",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "시흥시",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 120,
+      "income": [
+        "JA0201"
+      ],
+      "need": [
+        "구직자/실업자"
       ]
     }
   },
@@ -20327,6 +20361,37 @@
     }
   },
   {
+    "id": "402000000122",
+    "name": "저소득층 교육바우처 지원",
+    "org": "경기도 군포시",
+    "summary": "저소득층 학생수요에 맞는 각종 교과목 및 예체능, 평생교육 등 학원수강료및 도서비 지원",
+    "target": "- 군포시 주민등록이 되어 있는 초,중,고등학생\r\n- 국민기초생활수급자, 차상위계층, 한부모가족\r\n- 1세대 1명 지원, 전년",
+    "amount": "❍ 사업기간 : 2027. 1. ~ 12.\r\n  ❍ 대    상 : 300명 (초·중·고 각 100명)\r\n ",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=810367&bnefType=all&svcId=402000000122",
+    "amountWon": 432000000,
+    "amountText": "432백만 원",
+    "plain": "저소득층 학생수요에 맞는 각종 교과목 및 예체능, 평생교육 등 학원수강료및 도서비 지원",
+    "who": "군포시 주민등록이 되어 있는 초",
+    "deadline": null,
+    "deadlineText": "2026.1.2. ~ 2026. 1. 9.",
+    "field": "생활안정",
+    "emoji": "💰",
+    "sigungu": "군포시",
+    "cond": {
+      "ageMin": 6,
+      "ageMax": 19,
+      "income": [
+        "JA0201"
+      ],
+      "need": [
+        "초등학생",
+        "중학생",
+        "고등학생"
+      ]
+    }
+  },
+  {
     "id": "403000000116",
     "name": "저소득층 국민건강보험료 지원",
     "org": "경기도 의왕시",
@@ -22208,6 +22273,61 @@
     }
   },
   {
+    "id": "402000000147",
+    "name": "청년 학자금대출 장기연체자 신용회복 지원",
+    "org": "경기도 군포시",
+    "summary": "청년 학자금대출 장기연체자 신용회복을 지원합니다.",
+    "target": "□ 장기연체자 신용회복 지원\r\n  - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n  - 학",
+    "amount": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진",
+    "how": "기타 온라인신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170519&bnefType=all&svcId=402000000147",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "청년 학자금대출 장기연체자 신용회복을 지원합니다.",
+    "who": "장기연체자 신용회복 지원",
+    "deadline": null,
+    "deadlineText": "2026년 상반기 예정",
+    "field": "주거·자립",
+    "emoji": "🏠",
+    "sigungu": "군포시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 39,
+      "income": null,
+      "need": []
+    }
+  },
+  {
+    "id": "402000000146",
+    "name": "청년 학자금대출 장기연체자 학자금상환 지원",
+    "org": "경기도 군포시",
+    "summary": "학자금대출 조기상환을 위한 납입금 일부를 지원합니다.",
+    "target": "□ 장기연체자 학자금상환 지원\r\n - 군포시에 1년 이상 주민등록을 두고 계속 거주중인 만19세 – 만39세 청년\r\n - 분활",
+    "amount": "❍ 사 업 명: 청년 학자금대출 장기연체자 지원사업\r\n  ❍ 사업기간: 2026년 상반기 예정\r\n  ❍ 추진",
+    "how": "기타 온라인신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2170518&bnefType=all&svcId=402000000146",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "학자금대출 조기상환을 위한 납입금 일부를 지원합니다.",
+    "who": "장기연체자 학자금상환 지원",
+    "deadline": null,
+    "deadlineText": "2026년 상반기 예정",
+    "field": "보육·교육",
+    "emoji": "🎒",
+    "sigungu": "군포시",
+    "cond": {
+      "ageMin": 19,
+      "ageMax": 39,
+      "income": [
+        "JA0201",
+        "JA0202",
+        "JA0203",
+        "JA0204"
+      ],
+      "need": []
+    }
+  },
+  {
     "id": "392000000105",
     "name": "청년 합격지원세트 지원",
     "org": "경기도 동두천시",
@@ -22852,14 +22972,14 @@
     "name": "출산장려금 지원",
     "org": "경기도 의왕시",
     "summary": "출산가정에 출산장려금 지급",
-    "target": "부 또는 모가 출산일 이전부터 6개월 이상 시에 주민등록이 되어 있고  출생신고를 한 출산가정",
-    "amount": "출생순위별 출산장려금 지급\r\n(첫째 100만원, 둘째 200만원, 셋째 300만원, 넷째 이상 500만원)",
+    "target": "출산일 이전부터 시에 6개월 이상 주민등록을 두고 거주한 부 또는 모가 자녀를 시에 출생신고하면서 동일세대원이 되는 경우",
+    "amount": "출생순위별 출산장려금 지급\r\n- 2027.1.1. 이후 출생아부터: (3년간 분할지급) 첫째아 300만원, ",
     "how": "방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1001638&bnefType=all&svcId=403000000105",
-    "amountWon": 5000000,
-    "amountText": "500만 원",
+    "amountWon": 10000000,
+    "amountText": "1,000만 원",
     "plain": "출산가정에 출산장려금 지급",
-    "who": "부 또는 모가 출산일 이전부터 6개월 이상 시에 주민등록이 되어 있고 출생신고를 한 출산가정",
+    "who": "출산일 이전부터 시에 6개월 이상 주민등록을 두고 거주한 부 또는 모가 자녀를 시에 출생신고하면서",
     "deadline": null,
     "deadlineText": "출산일로부터 1년 이내",
     "field": "임신·출산",
@@ -24625,33 +24745,6 @@
       ],
       "need": [
         "무주택세대"
-      ]
-    }
-  },
-  {
-    "id": "406000000532",
-    "name": "파주시 초등학교 입학축하금 지원",
-    "org": "경기도 파주시",
-    "summary": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
-    "target": "2026. 3. 1. 기준으로 파주시에 주민등록을 두고 초등학교 등에 최초로 입학하는 신입생(대안교육기관 초등과정 포함)\r\n*",
-    "amount": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168940&bnefType=all&svcId=406000000532",
-    "amountWon": 100000,
-    "amountText": "10만 원",
-    "plain": "초등학교 1학년 최초 입학아동이 있는 가정에 아동1인당 지역화폐 10만원을 지원",
-    "who": "2026",
-    "deadline": null,
-    "deadlineText": "온라인: 2026. 3. 1. ~ 8. 31. 오프라인: 2026.4. 16. ~ 8. 31.",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "파주시",
-    "cond": {
-      "ageMin": 7,
-      "ageMax": 8,
-      "income": null,
-      "need": [
-        "초등학생"
       ]
     }
   },

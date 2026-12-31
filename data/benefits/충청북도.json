@@ -1,32 +1,5 @@
 [
   {
-    "id": "571000000202",
-    "name": "젊은 농부 육성",
-    "org": "충청북도 청주시",
-    "summary": "젊은 농업인 인재 양성을 위한 교육 및 포럼 실시",
-    "target": "청주시 만 39세 이하 청년농업인, 농업관련 선도경영체",
-    "amount": "- 사업기간 : 연중\r\n- 대 상 : 청주시 만 39세 이하 청년농업인 / 농업 및 농관련 분야에서 선도적으",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166944&bnefType=all&svcId=571000000202",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "젊은 농업인 인재 양성을 위한 교육 및 포럼 실시",
-    "who": "청주시 만 39세 이하 청년농업인",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.02.01~2026.12.31",
-    "field": "농림축산어업",
-    "emoji": "🌾",
-    "sigungu": "청주시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 39,
-      "income": null,
-      "need": [
-        "농업인"
-      ]
-    }
-  },
-  {
     "id": "445000000256",
     "name": "진천군 어린이집 졸업앨범비 지원",
     "org": "충청북도 진천군",

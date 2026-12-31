@@ -1,143 +1,5 @@
 [
   {
-    "id": "320000000311",
-    "name": "국가유공자 인플루엔자 백신 및 접종 지원",
-    "org": "서울특별시 관악구",
-    "summary": "국가유공자 인플루엔자 예방접종 지원",
-    "target": "1. 지원대상: 관악구에 주민등록을 둔 국가유공자 본인 중 1962년 1월 1일부터 1976년 12월 31일 사이 출생자\r\n2",
-    "amount": "관악구에 주민등록을 둔 50~64세 국가유공자 본인에게 인플루엔자(독감) 예방접종을 무료로 제공하여 독감 예",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166918&bnefType=all&svcId=320000000311",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "국가유공자 인플루엔자 예방접종 지원",
-    "who": "1",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.10.6.~2026.12.31.",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "관악구",
-    "cond": {
-      "ageMin": 50,
-      "ageMax": 64,
-      "income": null,
-      "need": [
-        "국가보훈대상자"
-      ]
-    }
-  },
-  {
-    "id": "322000000125",
-    "name": "아빠 육아휴직장려금 지원",
-    "org": "서울특별시 강남구",
-    "summary": "휴직기간당 월 30만원, 최대 1년\r\n1개월 미만 기간은 일할계산(1일 지급액=1만원 기준)",
-    "target": "○ 신청일 기준 1년 이상 계속하여 강남구에 주민등록이 되어있는 남성 육아휴직자(대상 자녀는 강남구에 주민등록이 된 경우)\r\n",
-    "amount": "○ 아빠 육아휴직 장려금\r\n - 신청일 기준 1년 이상 계속하여 강남구에 주민등록이 되어있는 남성 육아휴직자",
-    "how": "정부24온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163816&bnefType=all&svcId=322000000125",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "휴직기간당 월 30만원, 최대 1년 1개월 미만 기간은 일할계산(1일 지급액=1만원 기준)",
-    "who": "신청일 기준 1년 이상 계속하여 강남구에 주민등록이 되어있는 남성 육아휴직자(대상 자녀는 강남구에 주민등록이",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.01.01~2026.12.31",
-    "field": "보육·교육",
-    "emoji": "🎒",
-    "sigungu": "강남구",
-    "cond": {
-      "ageMin": 19,
-      "ageMax": 64,
-      "income": null,
-      "need": [
-        "근로자/직장인"
-      ]
-    }
-  },
-  {
-    "id": "320000000310",
-    "name": "장애인 인플루엔자 백신 및 접종 지원",
-    "org": "서울특별시 관악구",
-    "summary": "장애인 인플루엔자 예방접종 지원",
-    "target": "1. 지원대상: 관악구에 주민등록을 둔 장애정도가 심한 장애인 중 1962년 1월 1일부터 2012년 12월 31일 사이 출생",
-    "amount": "관악구에 주민등록을 둔 14~64세 장애정도가 심한 장애인에게 인플루엔자(독감) 예방접종을 무료로 제공하여 ",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2166917&bnefType=all&svcId=320000000310",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "장애인 인플루엔자 예방접종 지원",
-    "who": "1",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.10.6.~2026.12.31.",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "관악구",
-    "cond": {
-      "ageMin": 14,
-      "ageMax": 64,
-      "income": null,
-      "need": [
-        "장애인"
-      ]
-    }
-  },
-  {
-    "id": "314000000258",
-    "name": "취약계층 세탁서비스 지원사업",
-    "org": "서울특별시 양천구",
-    "summary": "취약계층 대형세탁물 수거·세탁·배달서비스 제공해 주거환경 개선 및 삶의 질 향상에 기여",
-    "target": "□ 사업대상 : 기초생활수급자 또는 차상위계층 약 800가구\r\n     ① 65세이상 독거 어르신, 부부노인  ② 중증장애인\r",
-    "amount": "□ 사업대상 : 기초생활수급자 또는 차상위계층 약 800가구\r\n     ① 65세이상 독거 어르신, 부부노인",
-    "how": "신청불필요",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2163818&bnefType=all&svcId=314000000258",
-    "amountWon": 50000,
-    "amountText": "최대 5만 원",
-    "plain": "취약계층 대형세탁물 수거·세탁·배달서비스 제공해 주거환경 개선 및 삶의 질 향상에 기여",
-    "who": "사업대상 : 기초생활수급자 또는 차상위계층 약 800가구",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.02.01~2026.12.31",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "양천구",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": [
-        "JA0201",
-        "JA0202"
-      ],
-      "need": []
-    }
-  },
-  {
-    "id": "320000000110",
-    "name": "취약계층 인플루엔자 백신 및 접종 지원",
-    "org": "서울특별시 관악구",
-    "summary": "취약계층 인플루엔자 예방접종 지원",
-    "target": "1. 지원대상: 관악구에 주민등록을 둔 사람 중 다음 중 하나에 해당하는 사람\r\n 가. 1962년 1월 1일부터 1976년 1",
-    "amount": "관악구에 주민등록을 둔 50~64세 의료급여수급자와 14~64세 아동시설·정신시설 입소자에게 인플루엔자(독감",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005836&bnefType=all&svcId=320000000110",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "취약계층 인플루엔자 예방접종 지원",
-    "who": "1",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.10.6.~2026.12.31.",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "관악구",
-    "cond": {
-      "ageMin": 14,
-      "ageMax": 64,
-      "income": [
-        "JA0201"
-      ],
-      "need": [
-        "질병/질환자"
-      ]
-    }
-  },
-  {
     "id": "315000000268",
     "name": "강서구 전세피해지원금(보증료) 지원",
     "org": "서울특별시 강서구",
@@ -252,7 +114,7 @@
     "summary": "강북구 임산부·배우자·산후조리원 종사자 대상 백일해(Tdap) 무료 예방접종 안내",
     "target": "-  임신부: 강북구에 주민등록을 둔 임신 27~36주(36주+6일) 임신부\r\n-  산모: 강북구에 주민등록을 둔 분만 후 2",
     "amount": "○ 접종대상  \r\n-  임신부: 강북구에 주민등록을 둔 임신 27~36주(36주+6일) 임신부\r\n-  산모:",
-    "how": "방문신청",
+    "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2191321&bnefType=all&svcId=308000000268",
     "amountWon": null,
     "amountText": "",
@@ -2441,7 +2303,7 @@
     "org": "서울특별시 강서구",
     "summary": "각종 법률문제에 대해 정기적인 대면 상담과 수시 유선 상담을 통해 무료 법률상담서비스 제공",
     "target": "○ 거주지 및 직장 소재지가 강서구인 사람",
-    "amount": "○ 상담분야: 행정, 민사, 형사, 가사 등 법률 분야 전반\r\n○ 상담일시\r\n   - (대면) 매월 둘째,넷",
+    "amount": "○ 상담일시 및 상담내용\r\n   - (변호사) 매월 첫째·셋째 월요일 오후 2시~4시 (민사, 형사, 가사,",
     "how": "기타 온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2112604&bnefType=all&svcId=315000000261",
     "amountWon": null,
@@ -10636,8 +10498,8 @@
     "amount": "실손의료보험 미가입자 대상 상해의료비 최대 50만원 지원\r\n실손의료보험 가입자 대상 상해의료비 최대 30만원",
     "how": "기타 온라인신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128730&bnefType=all&svcId=301000000141",
-    "amountWon": 20000000,
-    "amountText": "최대 2,000만 원",
+    "amountWon": 10000000,
+    "amountText": "1,000만 원",
     "plain": "재난이나 그밖의 각종 사고로 피해가 발생한 경우 그 피해를 보상",
     "who": "주민등록 된 주민(등록외국인 포함)",
     "deadline": null,
@@ -13078,31 +12940,6 @@
     "field": "행정·안전",
     "emoji": "🏛️",
     "sigungu": "은평구",
-    "cond": {
-      "ageMin": 0,
-      "ageMax": 120,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "315000000291",
-    "name": "안심장비 지원",
-    "org": "서울특별시 강서구",
-    "summary": "1인가구, 스토킹범죄피해자 등 주거안전 취약가구에 안심 장비 지원",
-    "target": "1인거주가구\r\n스토킹범죄피해자\r\n주거안전취약가구 (주거침입범죄 피해자, 여성, 노인, 아동 등)",
-    "amount": "안심장비 지원\r\n-스마트홈카메라\r\n-도어락지문방지필름\r\n-스마트문열림센서\r\n-창문잠금장치 등",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2168596&bnefType=all&svcId=315000000291",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "1인가구, 스토킹범죄피해자 등 주거안전 취약가구에 안심 장비 지원",
-    "who": "1인거주가구",
-    "deadline": null,
-    "deadlineText": "접수기관 별 상이",
-    "field": "생활안정",
-    "emoji": "💰",
-    "sigungu": "강서구",
     "cond": {
       "ageMin": 0,
       "ageMax": 120,

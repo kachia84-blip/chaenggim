@@ -1,83 +1,5 @@
 [
   {
-    "id": "628000000160",
-    "name": "고령운전자 운전면허 자진반납 지원",
-    "org": "인천광역시",
-    "summary": "인천시 거주 만 65세 이상 운전면허증 자진반납자에게  지원",
-    "target": "○ 만65세 이상",
-    "amount": "○ 운전면허증 자진반납 고령운전자(만 65세 이상)에게 최초 1회에 한해 10만원이 충전된 인천e음카드 제공",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1005781&bnefType=all&svcId=628000000160",
-    "amountWon": 200000,
-    "amountText": "20만 원",
-    "plain": "인천시 거주 만 65세 이상 운전면허증 자진반납자에게 지원",
-    "who": "만65세 이상",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.01.01~2026.12.31",
-    "field": "행정·안전",
-    "emoji": "🏛️",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 65,
-      "ageMax": 120,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "628000000746",
-    "name": "군복무 인천청년 상해보험 지원",
-    "org": "인천광역시",
-    "summary": "군복무(휴가·외출 포함) 중 사망, 상해, 질병 및 후유장해 등 피해발생시 보험지원",
-    "target": "인천시에 주민등록을 둔 현역 군복무(현역병, 상근예비역) 청년\r\n* 육군·해군·공군·해병대, 상근예비역",
-    "amount": "군복무(휴가·외출 포함) 중 사망, 상해, 질병 및 후유장해 등 피해발생시 보험지원\r\n(보험 적용기간 : 2",
-    "how": "직접입력",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2128009&bnefType=all&svcId=628000000746",
-    "amountWon": 10000000,
-    "amountText": "1,000만 원",
-    "plain": "군복무(휴가·외출 포함) 중 사망, 상해, 질병 및 후유장해 등 피해발생시 보험지원",
-    "who": "인천시에 주민등록을 둔 현역 군복무(현역병",
-    "deadline": "2026-12-31",
-    "deadlineText": "보험기간 2024.3.1. ~  2026.12.31.(보험 청구기간 3년 내 보험사로 청구(3년 내 미청구시",
-    "field": "보건·의료",
-    "emoji": "🏥",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 65,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "352000000123",
-    "name": "여성장애인 출산비용 지원",
-    "org": "인천광역시 연수구",
-    "summary": "26년 1월1일 출산(유산,사산포함) 시 태아 1인기준 120만원 지원",
-    "target": "* 장애인복지법 제32조에 따른 등록 여성장애인(외국인 등록장애인 포함)\r\n* 2026년 1월1일 출산한 자 또는 임신기간 4",
-    "amount": "* 대상\r\n등록 여성장애인 중 2026년 1월 1일 이후 출산한 자  및 임신기간 4개월 이상의 태아를 유산",
-    "how": "정부24온라인신청||기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2142317&bnefType=all&svcId=352000000123",
-    "amountWon": 1200000,
-    "amountText": "120만 원",
-    "plain": "26년 1월1일 출산(유산,사산포함) 시 태아 1인기준 120만원 지원",
-    "who": "* 장애인복지법 제32조에 따른 등록 여성장애인(외국인 등록장애인 포함)",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.1.1. ~2026.12.31.",
-    "field": "임신·출산",
-    "emoji": "🍼",
-    "sigungu": "연수구",
-    "cond": {
-      "ageMin": 15,
-      "ageMax": 49,
-      "income": null,
-      "need": [
-        "출산/입양",
-        "장애인"
-      ]
-    }
-  },
-  {
     "id": "628000000743",
     "name": "인천 전세사기 피해자 주거안정 지원사업(긴급생계비)",
     "org": "인천광역시",
@@ -239,31 +161,6 @@
     "deadlineText": "아동의 생일 이후 120일 이내(신청 기간이 지나면 당해연도 천사지원금 지원불가)",
     "field": "임신·출산",
     "emoji": "🍼",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 1,
-      "ageMax": 7,
-      "income": null,
-      "need": []
-    }
-  },
-  {
-    "id": "628000000786",
-    "name": "2027년도 천사지원금 지급",
-    "org": "인천광역시",
-    "summary": "2027년 천사지원금 지급",
-    "target": "- 대상: 2023. 1. 1. 이후 출생한 1세~7세 아동('27년 대상자: '23~'26년생)  * 소득수준 무관\r\n ※ ",
-    "amount": "- 지 원 액: 천사지원금 120만원(지역화폐 인천e음 포인트)\r\n- 지급시기: 신청익월 말일 전\r\n * 인",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2193526&bnefType=all&svcId=628000000786",
-    "amountWon": 1200000,
-    "amountText": "120만 원",
-    "plain": "2027년 천사지원금 지급",
-    "who": "대상: 2023",
-    "deadline": null,
-    "deadlineText": "아동의 생일 이후 120일 이내(신청 기간이 지나면 당해연도 천사지원금 지원불가)",
-    "field": "생활안정",
-    "emoji": "💰",
     "sigungu": "",
     "cond": {
       "ageMin": 1,

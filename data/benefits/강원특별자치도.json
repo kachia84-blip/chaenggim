@@ -3824,14 +3824,14 @@
     "id": "421100000005",
     "name": "동해시 산후조리비 지원",
     "org": "강원특별자치도 동해시",
-    "summary": "동해시 산모에게 산후조리비 최대 50만원 지역화폐로 지원",
+    "summary": "동해시 산모에게 산후조리비 최대 100만원 지역화폐로 지원",
     "target": "○ 출산한 산모 가정(소득 제한 없음)\r\n - 신생아는 출생신고를 통해 동해시에 주민등록이 되었을 것\r\n - 임산부가 신청일 ",
-    "amount": "○ 출산 후 산후조리 관련 업종 이용에 대한 비용을 산모 1인당 최대 50만원 지역화폐로 지급\r\n※ 산후조리",
+    "amount": "○ 출산 후 산후조리 관련 업종 이용에 대한 비용을 산모 1인당 최대 100만원 지역화폐로 실비 지급\r\n- ",
     "how": "정부24온라인신청||방문신청",
     "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2146216&bnefType=all&svcId=421100000005",
-    "amountWon": 500000,
-    "amountText": "1인당 최대 50만 원",
-    "plain": "동해시 산모에게 산후조리비 최대 50만원 지역화폐로 지원",
+    "amountWon": 1000000,
+    "amountText": "1인당 최대 100만 원",
+    "plain": "동해시 산모에게 산후조리비 최대 100만원 지역화폐로 지원",
     "who": "출산한 산모 가정(소득 제한 없음)",
     "deadline": null,
     "deadlineText": "상시신청",
@@ -7625,6 +7625,33 @@
     "sigungu": "영월군",
     "cond": {
       "ageMin": 19,
+      "ageMax": 120,
+      "income": null,
+      "need": [
+        "농업인"
+      ]
+    }
+  },
+  {
+    "id": "430000000156",
+    "name": "인삼농가 해가림시설 지원",
+    "org": "강원특별자치도 철원군",
+    "summary": "인삼재배 농가에 차광막, 차광지, 은박차광지, 거치 지원",
+    "target": "○ 관내 인삼재배 농가",
+    "amount": "○ 인삼재배 농가에 인삼재배용 차광막, 차광지, 은박차광지, 거치 지원(품목별 단가 상이함)",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=1006551&bnefType=all&svcId=430000000156",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "인삼재배 농가에 차광막, 차광지, 은박차광지, 거치 지원",
+    "who": "관내 인삼재배 농가",
+    "deadline": null,
+    "deadlineText": "상시신청",
+    "field": "농림축산어업",
+    "emoji": "🌾",
+    "sigungu": "철원군",
+    "cond": {
+      "ageMin": 18,
       "ageMax": 120,
       "income": null,
       "need": [

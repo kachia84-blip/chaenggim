@@ -30,6 +30,34 @@
     }
   },
   {
+    "id": "631000000726",
+    "name": "(울산광역시) 임신부부 백일해 예방접종 지원",
+    "org": "울산광역시",
+    "summary": "임신 27~36주, 분만 1개월 이내 임산부 및 배우자에게 백일해 예방접종(Tdap) 지원",
+    "target": "(임산부) 임신 27~36주 및 분만 1개월 이내 \r\n(배우자) 임산부의 배우자",
+    "amount": "(대 상) 임신 27~36주, 분만 1개월 이내 임산부 및 배우자 \r\n- 신청일 기준 울산광역시에 주민등록을",
+    "how": "방문신청",
+    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2167621&bnefType=all&svcId=631000000726",
+    "amountWon": null,
+    "amountText": "",
+    "plain": "임신 27~36주, 분만 1개월 이내 임산부 및 배우자에게 백일해 예방접종(Tdap) 지원",
+    "who": "(임산부) 임신 27~36주 및 분만 1개월 이내",
+    "deadline": null,
+    "deadlineText": "2026.02.02 ~  예산 소진시까지",
+    "field": "보건·의료",
+    "emoji": "🏥",
+    "sigungu": "",
+    "cond": {
+      "ageMin": 18,
+      "ageMax": 60,
+      "income": null,
+      "need": [
+        "임산부",
+        "출산/입양"
+      ]
+    }
+  },
+  {
     "id": "370000000114",
     "name": "(재)울산남구장학재단 장학금 지원",
     "org": "울산광역시 남구",

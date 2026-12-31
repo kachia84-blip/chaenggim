@@ -1,57 +1,5 @@
 [
   {
-    "id": "648000001141",
-    "name": "경력보유여성 면접 정장 대여 지원",
-    "org": "경상남도",
-    "summary": "경력보유여성 등의 취업지원을 위한 면접 정장 대여 지원",
-    "target": "경남도내 여성 구직자",
-    "amount": "○ 경력보유여성 등의 취업지원을 위한 면접 정장 대여 지원\r\n - 지정 대여업체 방문 또는 택배를 통한 대여",
-    "how": "기타 온라인신청||방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149026&bnefType=all&svcId=648000001141",
-    "amountWon": null,
-    "amountText": "",
-    "plain": "경력보유여성 등의 취업지원을 위한 면접 정장 대여 지원",
-    "who": "경남도내 여성 구직자",
-    "deadline": "2026-12-31",
-    "deadlineText": "2025.02.01~2026.12.31",
-    "field": "고용·창업",
-    "emoji": "💼",
-    "sigungu": "",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": [
-        "구직자/실업자"
-      ]
-    }
-  },
-  {
-    "id": "535000000608",
-    "name": "신혼부부 및 다자녀가구 주택 리모델링 지원",
-    "org": "경상남도 김해시",
-    "summary": "신혼부부 및 다자녀가구에 리모델링 공사 비용 일부를 지원",
-    "target": "○ 10년 이상된 노후주택을 구입하여 리모델링 하고자 하는 1주택자 신혼부부 및 다자녀가구\r\n  - 신혼부부 : 혼인신고일 기",
-    "amount": "○ 지원내용: 주택 리모델링 공사비 일부 지원(최초1회)\r\n○ 지원금액: 리모델링 공사비의 50%, 최대 5",
-    "how": "방문신청",
-    "url": "https://plus.gov.kr/portal/benefitV2/benefitTotalSrvcList/benefitSrvcDtl?svcSeq=2149037&bnefType=all&svcId=535000000608",
-    "amountWon": 5000000,
-    "amountText": "최대 5백만 원",
-    "plain": "신혼부부 및 다자녀가구에 리모델링 공사 비용 일부를 지원",
-    "who": "10년 이상된 노후주택을 구입하여 리모델링 하고자 하는 1주택자 신혼부부 및 다자녀가구",
-    "deadline": "2026-12-31",
-    "deadlineText": "2026.01.29~2026.12.31",
-    "field": "주거·자립",
-    "emoji": "🏠",
-    "sigungu": "김해시",
-    "cond": {
-      "ageMin": 18,
-      "ageMax": 120,
-      "income": null,
-      "need": []
-    }
-  },
-  {
     "id": "536000000617",
     "name": "4~6세 아동 대상 수두 추가 예방접종 무료 지원",
     "org": "경상남도 밀양시",
